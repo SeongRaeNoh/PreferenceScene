@@ -1,0 +1,325 @@
+{
+ "scene_type": "bedroom",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "bedroom_g1",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Hardwood",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Crisp White",
+    "storage_solution": "Built-in Wardrobe Wall",
+    "furniture_layout": "Centred Symmetrical",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Soft Nordic: A pared-back Scandinavian room with light, airy finishes and a quiet sense of order.",
+    "target mood": "Calm Reset: The bedroom feels serene, uncluttered, and restorative at the end of a busy day."
+   },
+   "reasons": {
+    "wall_color": "Warm White keeps the room bright and gentle, which suits the quiet Scandinavian palette and the restful mood.",
+    "feature_wall": "Plain Paint preserves the seamless, minimal look and avoids breaking the calm visual field.",
+    "flooring_type": "Hardwood adds natural warmth under the light walls and keeps the room feeling airy rather than heavy.",
+    "bed_frame_material": "Upholstered Fabric softens the simple architecture and makes the bed feel comfortable and inviting.",
+    "bedding": "Crisp White reinforces the clean, fresh feeling and keeps the bed visually light.",
+    "storage_solution": "Built-in Wardrobe Wall hides clutter so the room stays composed and minimal.",
+    "furniture_layout": "Centred Symmetrical matches the orderly style and gives the bed a calm, balanced focal point.",
+    "lighting_scheme": "Warm Lamp Glow adds cozy evening softness without disturbing the room's understated mood.",
+    "window_treatment": "Sheer Curtains filter daylight gently and keep the space feeling open and peaceful.",
+    "decor_theme": "Bare Surfaces fit the restrained aesthetic and let the room feel uncluttered and restful."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bedroom_g2",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "bed_frame_material": "Solid Wood",
+    "bedding": "Sage Green",
+    "storage_solution": "Freestanding Dresser",
+    "furniture_layout": "Sideways by the Window",
+    "lighting_scheme": "Bedside Reading Lights",
+    "window_treatment": "Linen Side Panels",
+    "decor_theme": "Statement Art"
+   },
+   "style_note": {
+    "design style": "Mid-Century Nest: A tailored mid-century bedroom with wood, texture, and a collected but disciplined feel.",
+    "target mood": "Evening Sophistication: The room feels intimate, polished, and slightly moody without becoming dark."
+   },
+   "reasons": {
+    "wall_color": "Dusty Blue brings a cool, tailored softness that complements the mid-century palette.",
+    "feature_wall": "Wood Panelling adds the warm retro character that anchors this style.",
+    "flooring_type": "Herringbone Parquet gives the room a crafted, period-inspired detail that feels upscale.",
+    "bed_frame_material": "Solid Wood suits the mid-century look and gives the bed a strong, grounded presence.",
+    "bedding": "Sage Green adds an earthy note that works naturally with the wood tones and blue walls.",
+    "storage_solution": "Freestanding Dresser keeps the room feeling furnished and collected rather than built-in and modern.",
+    "furniture_layout": "Sideways by the Window creates a relaxed, asymmetric layout that fits a lived-in designer bedroom.",
+    "lighting_scheme": "Bedside Reading Lights provide focused task light and a crisp evening atmosphere.",
+    "window_treatment": "Linen Side Panels frame the window softly and echo the room's tailored, textured materials.",
+    "decor_theme": "Statement Art adds a single bold focal point, which suits the curated mid-century mood."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bedroom_g3",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Polished Concrete",
+    "bed_frame_material": "Metal Frame",
+    "bedding": "Slate Grey",
+    "storage_solution": "Open Clothes Rail",
+    "furniture_layout": "Corner Bed",
+    "lighting_scheme": "Hidden Cove Glow",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Urban Concrete: A spare industrial bedroom that celebrates raw materials and a loft-like edge.",
+    "target mood": "Moody Refuge: The room feels cool, private, and slightly dramatic, like a quiet city hideaway."
+   },
+   "reasons": {
+    "wall_color": "Charcoal deepens the industrial atmosphere and makes the room feel intimate.",
+    "feature_wall": "Raw Concrete gives the room an authentic loft surface and reinforces the unfinished aesthetic.",
+    "flooring_type": "Polished Concrete extends the industrial language and keeps the floor sleek and practical.",
+    "bed_frame_material": "Metal Frame feels lean and urban, matching the raw materials around it.",
+    "bedding": "Slate Grey stays within the restrained monochrome palette and keeps the bed understated.",
+    "storage_solution": "Open Clothes Rail suits a minimal loft setup and leaves the storage visually honest.",
+    "furniture_layout": "Corner Bed makes the room feel less formal and more like a compact studio retreat.",
+    "lighting_scheme": "Hidden Cove Glow adds atmospheric light without introducing decorative fixtures that would soften the industrial feel too much.",
+    "window_treatment": "Venetian Blinds reinforce the urban look and control light with a crisp, functional edge.",
+    "decor_theme": "Bare Surfaces preserve the raw, architectural feeling and keep the room uncompromising."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bedroom_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Terracotta",
+    "feature_wall": "Patterned Wallpaper",
+    "flooring_type": "Hardwood",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Patterned Quilt",
+    "storage_solution": "Open Bookshelves",
+    "furniture_layout": "Raised Platform",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Bamboo Roman Shades",
+    "decor_theme": "Indoor Jungle"
+   },
+   "style_note": {
+    "design style": "Earthy Boho: A warm, layered bedroom with handcrafted character, relaxed texture, and a personal, collected look.",
+    "target mood": "Sunlit Escape: The room feels easygoing, welcoming, and alive with natural warmth."
+   },
+   "reasons": {
+    "wall_color": "Terracotta creates the warm, sun-baked backdrop that this boho palette needs.",
+    "feature_wall": "Patterned Wallpaper adds the layered personality and visual richness that define the style.",
+    "flooring_type": "Hardwood keeps the room grounded in natural materials and works well with the earthy tones.",
+    "bed_frame_material": "Upholstered Fabric makes the bed feel soft and lounge-like, which fits the relaxed mood.",
+    "bedding": "Patterned Quilt adds the eclectic, handmade quality that gives the room its bohemian charm.",
+    "storage_solution": "Open Bookshelves make the room feel collected and personal while leaving room for books and finds.",
+    "furniture_layout": "Raised Platform gives the bed a crafted, slightly meditative presence that suits the boho composition.",
+    "lighting_scheme": "Warm Lamp Glow creates a cozy, amber evening mood that flatters the warm colours.",
+    "window_treatment": "Bamboo Roman Shades bring in a natural woven texture that feels right for a laid-back boho bedroom.",
+    "decor_theme": "Indoor Jungle completes the relaxed, nature-filled atmosphere with abundant greenery."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bedroom_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Blush Pink",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Plush Carpet",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Navy Blue",
+    "storage_solution": "Built-in Wardrobe Wall",
+    "furniture_layout": "Centred Symmetrical",
+    "lighting_scheme": "Statement Chandelier",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Statement Art"
+   },
+   "style_note": {
+    "design style": "Modern Glam: A polished bedroom with a touch of hotel luxury, using soft colour and rich finishes.",
+    "target mood": "Dressy Comfort: The room feels elegant, pampering, and intentionally put together."
+   },
+   "reasons": {
+    "wall_color": "Blush Pink gives the room a soft, flattering glow that suits a glamorous but gentle palette.",
+    "feature_wall": "Wood Panelling adds depth and a refined backdrop that feels more luxurious than plain walls.",
+    "flooring_type": "Plush Carpet supports the hotel-like comfort and makes the room feel indulgent underfoot.",
+    "bed_frame_material": "Upholstered Fabric gives the bed a plush, upholstered presence that belongs in a glam suite.",
+    "bedding": "Navy Blue adds rich contrast and keeps the soft pink scheme from feeling too sugary.",
+    "storage_solution": "Built-in Wardrobe Wall keeps storage sleek and hidden, which is essential for a clean luxe look.",
+    "furniture_layout": "Centred Symmetrical creates the formal balance that suits a polished, hotel-inspired room.",
+    "lighting_scheme": "Statement Chandelier acts as the room's jewelry and gives the space a dressed-up focal point.",
+    "window_treatment": "Sheer Curtains soften the light while preserving the airy, elegant feel.",
+    "decor_theme": "Statement Art adds one confident flourish and keeps the room sophisticated rather than crowded."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bedroom_g6",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Polished Concrete",
+    "bed_frame_material": "Solid Wood",
+    "bedding": "Crisp White",
+    "storage_solution": "Under-Bed Drawers",
+    "furniture_layout": "Raised Platform",
+    "lighting_scheme": "Hidden Cove Glow",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Zen Minimal: A serene, architectural bedroom with Japanese-inspired restraint and a strong sense of calm.",
+    "target mood": "Quiet Focus: The room feels meditative, uncluttered, and intentionally sparse."
+   },
+   "reasons": {
+    "wall_color": "Warm White keeps the room calm and luminous without feeling stark.",
+    "feature_wall": "Plain Paint preserves the quiet simplicity that this minimal scheme depends on.",
+    "flooring_type": "Polished Concrete gives the room a cool, serene surface that feels architectural and uncluttered.",
+    "bed_frame_material": "Solid Wood brings a natural, tactile element that balances the concrete and keeps the room grounded.",
+    "bedding": "Crisp White supports the meditative palette and keeps the bed feeling clean and fresh.",
+    "storage_solution": "Under-Bed Drawers hide everything away while maintaining the room's stripped-back simplicity.",
+    "furniture_layout": "Raised Platform creates a subtle architectural gesture that suits the zen-inspired design.",
+    "lighting_scheme": "Hidden Cove Glow gives the room a soft, diffuse light that feels calm and contemplative.",
+    "window_treatment": "Wooden Shutters add quiet texture and precise light control without visual clutter.",
+    "decor_theme": "Bare Surfaces match the disciplined minimalism and keep the room intentionally uncluttered."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bedroom_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Hardwood",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Sage Green",
+    "storage_solution": "Built-in Wardrobe Wall",
+    "furniture_layout": "Sideways by the Window",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Statement Art"
+   },
+   "style_note": {
+    "design style": "Coastal Air: A breezy bedroom inspired by seaside light, clean lines, and relaxed livability.",
+    "target mood": "Bright Morning: The room feels fresh, open, and easy to wake up in."
+   },
+   "reasons": {
+    "wall_color": "Dusty Blue echoes the sea and sky without becoming overly vivid, which suits the coastal mood.",
+    "feature_wall": "Plain Paint keeps the room light and uncomplicated so the blue walls stay the focus.",
+    "flooring_type": "Hardwood adds warmth and a natural beach-house feeling under the cooler wall colour.",
+    "bed_frame_material": "Upholstered Fabric softens the room and keeps the bed comfortable and inviting.",
+    "bedding": "Sage Green brings a gentle, coastal-earth tone that feels calm beside the blue walls.",
+    "storage_solution": "Built-in Wardrobe Wall keeps the room uncluttered, which supports the airy coastal look.",
+    "furniture_layout": "Sideways by the Window lets the daylight play across the bed and makes the room feel casual and bright.",
+    "lighting_scheme": "Bright Daylight is the most natural match for a fresh coastal bedroom and keeps it lively by day.",
+    "window_treatment": "Sheer Curtains soften the light without blocking the bright, breezy effect.",
+    "decor_theme": "Statement Art gives the room a single seaside-inspired focal point without making it busy."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bedroom_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Deep Green",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "bed_frame_material": "Solid Wood",
+    "bedding": "Slate Grey",
+    "storage_solution": "Freestanding Dresser",
+    "furniture_layout": "Centred Symmetrical",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Gallery Wall"
+   },
+   "style_note": {
+    "design style": "Classic Heritage: A traditional bedroom with a rich, tailored feel and a sense of enduring elegance.",
+    "target mood": "Composed Elegance: The room feels formal, settled, and quietly luxurious."
+   },
+   "reasons": {
+    "wall_color": "Deep Green gives the room depth and a classic enveloping quality.",
+    "feature_wall": "Wood Panelling adds traditional character and makes the room feel established and refined.",
+    "flooring_type": "Herringbone Parquet brings in a timeless, upscale detail that suits the heritage look.",
+    "bed_frame_material": "Solid Wood matches the classic furniture language and gives the bed a substantial presence.",
+    "bedding": "Slate Grey keeps the bedding restrained so the richer walls and woodwork stay elegant rather than overpowering.",
+    "storage_solution": "Freestanding Dresser adds a period furniture note that feels more traditional than built-in storage.",
+    "furniture_layout": "Centred Symmetrical reinforces the formal balance that this classic style depends on.",
+    "lighting_scheme": "Warm Lamp Glow creates an evening atmosphere that is stately but still comfortable.",
+    "window_treatment": "Wooden Shutters feel architectural and classic, matching the room's traditional character.",
+    "decor_theme": "Gallery Wall gives the room a cultivated, heritage feel with a collected display of framed art."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bedroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

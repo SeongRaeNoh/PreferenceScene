@@ -1,0 +1,204 @@
+{
+ "instance_id": "library_g7_p2",
+ "room_type": "library",
+ "split": "test",
+ "profile_id": "library_g7",
+ "query": "I’d like a library that feels inward-looking and calm, with strong privacy and a sense of order. Dark walls, paneled wood, floor-to-ceiling shelves, and a quiet corner seat would suit it well.",
+ "persona": {
+  "name": "Margot Ellis",
+  "age": 63,
+  "occupation": "Retired headteacher and memoir writer",
+  "lifestyle": "She rises early, writes by hand for an hour, and then reads the paper before tending to the house. She is disciplined but not rigid, and she likes the quiet satisfaction of keeping things in their proper place. Her style leans classic and thoughtful, with a preference for rooms that reward patience.",
+  "personality_traits": [
+   "disciplined",
+   "thoughtful",
+   "self-contained"
+  ],
+  "living_situation": "She lives alone in an old stone house and uses the front room as a private retreat.",
+  "desires": [
+   "She wants a room with a strong sense of privacy, dark walls, and a back wall finished in paneled wood.",
+   "She likes a corner seat, a row of individual study niches, and shelves that run from floor to ceiling.",
+   "She prefers subtle greenery and a calm, inward-looking mood rather than anything social or flashy."
+  ],
+  "dislikes": [
+   "She dislikes open, showy rooms that feel too public.",
+   "She is not fond of crowded seating arrangements or decorative excess.",
+   "She avoids rooms that feel noisy in color, too bright, or lacking in repose."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Scandinavian",
+  "wall_color": "Deep Green",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Cork Tiles",
+  "upholstery": "Navy Blue",
+  "shelving_configuration": "Floor-to-Ceiling Built-ins",
+  "seating_arrangement": "Reading Corner",
+  "workspace_integration": "Study Carrels",
+  "lighting_scheme": "Lit Bookshelves",
+  "decor_theme": "Indoor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want my library to feel quiet and steady, with pale blond wood furniture on slim, round tapered legs and simple shapes that never fuss. The painted walls should be a dark forest green, but the back wall should be clad in raised wooden panels. Underfoot, I want a speckled light-brown cork floor, and the seats should be covered in dark blue fabric. I like full-height built-in shelves with a rolling ladder, one armchair with a footstool and side table tucked into a corner, and a row of three small desks divided by tall side panels. In the evening, shelf lighting should pick out the books while the rest stays dim, and I want many potted plants placed on the shelves, tables, and floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4",
+   "v4_write_library_c6",
+   "v4_write_library_c7",
+   "v4_narratives_library_c6"
+  ],
+  "revisions": 3,
+  "query_call": "v4_q_library_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 3,
+   "results": {
+    "furniture_style": {
+     "pred": "Scandinavian",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 1.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Cork Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 0.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 1.0
+     }
+    },
+    "upholstery": {
+     "pred": "Navy Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 1.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Floor-to-Ceiling Built-ins",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 1.0,
+      "Freestanding Bookcases": 0.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Reading Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 0.0,
+      "Reading Corner": 1.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "Study Carrels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 0.0,
+      "Long Shared Table": 0.0,
+      "Study Carrels": 1.0,
+      "No Desk": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Lit Bookshelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Lit Bookshelves": 1.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Indoor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 0.0,
+      "Indoor Plants": 1.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 0.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2590
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Margot wants privacy, dark walls, paneled wood, and a room that feels inward-looking rather than social. The deep green, floor-to-ceiling storage, study carrels, and subtle greenery fit her disciplined reading and writing routine very well.",
+  "persona_index": 13,
+  "call": "v4_assign_library_c2"
+ }
+}

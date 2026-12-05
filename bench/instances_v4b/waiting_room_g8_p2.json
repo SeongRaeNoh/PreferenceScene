@@ -1,0 +1,205 @@
+{
+ "instance_id": "waiting_room_g8_p2",
+ "room_type": "waiting_room",
+ "split": "test",
+ "profile_id": "waiting_room_g8",
+ "query": "Can you design this waiting room to feel layered, substantial, and a little dramatic in a good way? I’d like it to have a rich, thoughtful atmosphere that feels intentional from the first glance.",
+ "persona": {
+  "name": "George Mensah",
+  "age": 61,
+  "occupation": "University dean and former theater producer",
+  "lifestyle": "He splits his time between campus meetings, public events, and writing notes in the evening with jazz playing in the background. He lives with his wife in a large apartment, collects art books, and favors interiors that feel mature, atmospheric, and substantial.",
+  "personality_traits": [
+   "cultivated",
+   "measured",
+   "socially confident"
+  ],
+  "living_situation": "He shares a spacious apartment with his spouse in an older building downtown.",
+  "desires": [
+   "He likes a waiting room that feels layered and a little dramatic, with rich materials, strong contrast, and the comfort of a well-appointed lounge.",
+   "He prefers a room that looks intentional and adult, with enough warmth to be inviting but enough depth to feel memorable.",
+   "He would enjoy magazine-style reading material, substantial seating, and a mood that suggests thoughtful hospitality."
+  ],
+  "dislikes": [
+   "He dislikes rooms that feel bland, overly bright, or lacking in character.",
+   "He is not a fan of cheap finishes or furniture that looks as if it was chosen only for convenience.",
+   "He also avoids spaces that feel too airy or playful, because he prefers a more grounded atmosphere."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Deep Green",
+  "upholstery": "Cognac Leather",
+  "seating_layout": "L-Shaped Sofa Corner",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Hidden Cove Glow",
+  "wall_decoration": "One Large Painting",
+  "accessory_theme": "Side Tables",
+  "acoustic_treatment": "Wood Slats",
+  "window_treatment": "Wooden Shutters"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I enjoy interiors that feel substantial, atmospheric, and quietly refined, the way a good lounge does. I want black steel frames with dark rough wood tops, dark forest green walls, and smooth tan-brown leather seats. The seating should be an L-shaped sofa around a coffee table, sitting on a smooth grey concrete floor with a little sheen. Soft warm light from concealed strips near the ceiling line should give the walls a glow while the windows remain dark. I want one oversized framed painting with open wall around it, several small extra side tables spread about, vertical wooden slats behind the desk, and white louvred shutter panels at the windows. It should feel confident and relaxed.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4",
+   "v4_write_waiting_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_waiting_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 1.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "L-Shaped Sofa Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 0.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 0.0,
+      "Bench Rows": 0.0,
+      "L-Shaped Sofa Corner": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Terrazzo": 0.0,
+      "Large Ceramic Tiles": 0.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Large Pendants": 0.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "One Large Painting",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 1.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 0.0,
+      "Living Green Wall": 0.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Side Tables",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 1.0,
+      "Digital Info Screen": 0.0,
+      "Pottery & Books Shelf": 0.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 1.0,
+      "Plain Wall": 0.0,
+      "Cork Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2654
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "George prefers layered, substantial, and slightly dramatic interiors, and this lounge-like industrial profile matches that maturity. The rich materials, strong contrast, and comfortable but composed seating create a room that feels thoughtfully hospitable and memorable.",
+  "persona_index": 19,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

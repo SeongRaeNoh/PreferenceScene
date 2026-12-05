@@ -1,0 +1,531 @@
+{
+ "instance_id": "children_room_g3_p1",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g3",
+ "query": "Could you give me pale soft pink walls with that dense flower wallpaper on the side wall, and make the window have opaque curtains with a bold bright print? I’d love the single canopy bed, the big chest at the foot of it, and a cozy bean bag corner so the room feels warm and storybook-like.",
+ "persona": {
+  "name": "Margaret O'Neill",
+  "age": 68,
+  "occupation": "Retired music teacher",
+  "lifestyle": "She spends her mornings gardening and her afternoons reading or helping with her grandchildren. She has a tender, nostalgic taste and likes rooms that feel comforting, storybook-like, and a little romantic at night.",
+  "personality_traits": [
+   "sentimental",
+   "gentle",
+   "nurturing"
+  ],
+  "living_situation": "She lives alone in a cottage and keeps a bedroom ready for her granddaughter’s visits.",
+  "desires": [
+   "I’d like the room to feel like a soft little storybook, with pale pink walls and that dense flower-print wallpaper on the side wall.",
+   "A single bed with a fabric canopy, plain white-painted furniture, and a big chest at the foot of the bed would make it feel tender and welcoming.",
+   "A cozy corner with a bean bag and floor cushions, plus lots of soft toys, would keep it gentle and comforting for my granddaughter."
+  ],
+  "dislikes": [
+   "I don’t care for rooms that feel cold or clinical.",
+   "Very modern spaces with no softness lose all their charm for me.",
+   "I also dislike rooms that are stripped back so far they stop feeling loving."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Floral Wallpaper",
+  "wall_color": "Blush Pink",
+  "flooring_type": "Wall-to-Wall Carpet",
+  "bed_type": "Canopy Bed",
+  "furniture_finish": "White Painted",
+  "storage_solution": "Toy Chest",
+  "activity_zone": "Reading Nook",
+  "lighting_scheme": "Fairy Lights",
+  "window_treatment": "Patterned Curtains",
+  "decor_theme": "Plush Toys"
+ },
+ "revealed_attributes": [
+  "wall_color",
+  "bed_type",
+  "storage_solution",
+  "activity_zone",
+  "window_treatment"
+ ],
+ "taste_narrative": "I have a tender heart for rooms that feel like a bedtime story. I’d like the long side wall covered in dense flower-print wallpaper, with the other walls in a pale pink tone. Soft carpet across the whole floor would make everything feel quiet and gentle. I want a bed for one child, with a fabric canopy draped above it, and furniture in plain white. At the foot of the bed, a large chest with a lift-up lid would be perfect. I love a cozy corner with a bean bag and floor cushions, tiny glowing bulbs along the walls at night, bold printed curtains, and lots of large soft toys resting on the bed and floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6",
+   "v4_write_children_room_c7"
+  ],
+  "revisions": 2
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "bed_type",
+    "value": "Single Bed",
+    "match": "single bed"
+   },
+   {
+    "attribute": "furniture_finish",
+    "value": "White Painted",
+    "match": "white-painted"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "bed_type",
+    "value": "Canopy Bed",
+    "match": "canopy bed"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 117,
+  "query_sentences": 2,
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Floral Wallpaper",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 1.0
+     }
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 1.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 1.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 1.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 1.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 1.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 1.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Fairy Lights",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 1.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 1.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2351
+  },
+  "stated_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1655
+  },
+  "narrative_qwen": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Floral Wallpaper",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Fairy Lights",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "2475bb8cda40a294",
+   "answer": {
+    "feature_wall": "Floral Wallpaper",
+    "wall_color": "Blush Pink",
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Canopy Bed",
+    "furniture_finish": "White Painted",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Reading Nook",
+    "lighting_scheme": "Fairy Lights",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Plush Toys"
+   },
+   "prompt_tokens": 1501,
+   "completion_tokens": 110
+  },
+  "stated_qwen": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "ccdd29f405c33f04",
+   "answer": {
+    "wall_color": "Blush Pink",
+    "bed_type": "Canopy Bed",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Reading Nook",
+    "window_treatment": "Patterned Curtains"
+   },
+   "prompt_tokens": 1130,
+   "completion_tokens": 55
+  },
+  "narrative_glm": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Floral Wallpaper",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Fairy Lights",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "2475bb8cda40a294",
+   "answer": {
+    "feature_wall": "Floral Wallpaper",
+    "wall_color": "Blush Pink",
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Canopy Bed",
+    "furniture_finish": "White Painted",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Reading Nook",
+    "lighting_scheme": "Fairy Lights",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Plush Toys"
+   },
+   "prompt_tokens": 1439,
+   "completion_tokens": 109
+  },
+  "stated_glm": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "ccdd29f405c33f04",
+   "answer": {
+    "wall_color": "Blush Pink",
+    "bed_type": "Canopy Bed",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Reading Nook",
+    "window_treatment": "Patterned Curtains"
+   },
+   "prompt_tokens": 1070,
+   "completion_tokens": 54
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 3,
+   "narrative_words": 117,
+   "query_sentences": 2,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Margaret wants a nostalgic, storybook room with floral details, softness, and a bedtime-friendly glow. g3 matches that dreamy nest feeling through blush tones, canopy bed, fairy lights, plush textures, and the cozy, romantic mood she prefers.",
+  "persona_index": 4,
+  "call": "v4_assign_children_room_c2"
+ }
+}

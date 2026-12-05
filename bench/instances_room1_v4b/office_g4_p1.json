@@ -1,0 +1,202 @@
+{
+ "instance_id": "office_g4_p1",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g4",
+ "query": "Could you make the office feel warm, welcoming, and good for conversation as well as work? I’d love a space where two people can sit down and sketch through ideas comfortably.",
+ "persona": {
+  "name": "Sofia Petrov",
+  "age": 33,
+  "occupation": "Brand designer and creative consultant",
+  "lifestyle": "She works from home most days, takes client calls from a shared studio, and hosts brainstorming sessions for a small circle of collaborators. She lives with her partner and likes a home that feels lively but still composed.",
+  "personality_traits": [
+   "warm",
+   "collaborative",
+   "style-savvy"
+  ],
+  "living_situation": "A city apartment where one room doubles as her working studio and meeting space.",
+  "desires": [
+   "She wants a room with a relaxed creative rhythm, a warm retro note, and enough seating for conversation.",
+   "She likes pairing work surfaces so two people can sketch or review ideas face to face.",
+   "She prefers art on the walls and a walnut-toned warmth that feels inviting rather than stiff."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too corporate, too cold, or too obviously temporary.",
+   "She avoids tiny cramped desks that make collaboration awkward.",
+   "She does not want a space that feels sterile or overcontrolled, because she uses it for ideation."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Wood Slats",
+  "flooring_type": "Wide Plank Hardwood",
+  "lighting_scheme": "Warm Lamp Glow",
+  "furniture_style": "Mid-Century Modern",
+  "desk_type": "Twin Facing Desks",
+  "storage_solution": "Low Credenza",
+  "seating_area": "Lounge Sofa",
+  "window_treatment": "Linen Side Panels",
+  "decor_theme": "Abstract Paintings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want my office to feel warm, creative, and easy to use with other people. The walls should be a soft grey-blue, and the back wall should be lined with narrow vertical wood slats. I like wide straight wood floorboards, with amber light from floor and table lamps in the evening and dark windows. The furniture should be walnut with angled tapered legs and that rich orange-brown tone I love. I need two desks pushed together face to face, each with its own chair, plus a long low cabinet against the wall. A two-seat sofa and low coffee table should sit away from the work area, beige linen panels can frame the windows, and big bright abstract paintings on the walls would give the room energy.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c2",
+   "v4_write_office_c6"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 1.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 1.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 1.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Twin Facing Desks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 1.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Credenza",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 1.0
+     }
+    },
+    "seating_area": {
+     "pred": "Lounge Sofa",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 1.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 1.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2645
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Sofia wants a warm, collaborative creative room with retro notes and comfortable conversation space. The mid-century furniture, walnut tones, sofa, and paired desks match her brainstorming style and her preference for a lively but composed studio feel.",
+  "persona_index": 6,
+  "call": "v4_assign_office_c1"
+ }
+}

@@ -1,0 +1,503 @@
+{
+ "instance_id": "library_g2_p1",
+ "room_type": "library",
+ "split": "test",
+ "profile_id": "library_g2",
+ "query": "I want the back wall left as bare brick, with the rest of the room kept very dark and grounded. Give me polished concrete underfoot, tan leather seating, and two double-sided bookcases standing back to back in the middle. It should feel like a serious place to work, not a bright or decorative one.",
+ "persona": {
+  "name": "Darius Bell",
+  "age": 38,
+  "occupation": "Copy editor for a publishing house",
+  "lifestyle": "He works late, proofreads on paper rather than on screen whenever possible, and keeps his weekends deliberately quiet. His home is organized around books, a record player, and a few old photographs that he never moves. He prefers a serious atmosphere and likes the feeling of being enclosed in a space that helps him focus.",
+  "personality_traits": [
+   "intense",
+   "methodical",
+   "private"
+  ],
+  "living_situation": "He lives alone in a converted loft with high ceilings and large windows he keeps covered after sunset.",
+  "desires": [
+   "He wants a room with dark surfaces, rougher textures, and a strong sense of containment.",
+   "He would choose a large desk, centered storage, and focused lighting that makes late-night work feel deliberate.",
+   "He likes brick, metal, and leather-toned finishes that make the room feel grounded and scholarly."
+  ],
+  "dislikes": [
+   "He dislikes bright, airy rooms that feel too cheerful to take seriously.",
+   "He does not want decorative clutter, glossy prettiness, or anything that softens the room too much.",
+   "He avoids spaces that feel casual, decorative, or built for display instead of concentration."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Polished Concrete",
+  "upholstery": "Cognac Leather",
+  "shelving_configuration": "Central Book Stacks",
+  "seating_arrangement": "Reading Corner",
+  "workspace_integration": "Writing Desk",
+  "lighting_scheme": "Green Banker's Lamps",
+  "decor_theme": "Books Only"
+ },
+ "revealed_attributes": [
+  "feature_wall",
+  "flooring_type",
+  "upholstery",
+  "shelving_configuration"
+ ],
+ "taste_narrative": "I want something severe and focused: furniture with black steel frames and dark, rough wood tops, walls in an almost-black grey, and a back wall of bare brick with visible mortar lines. The floor should be smooth concrete with a soft sheen, with smooth tan-brown leather seats to break the austerity. In the middle, two double-sided bookcases should stand back to back, and a single armchair with a footstool and side table should sit in a corner. I want one large desk with an office chair, brass lamps with green glass shades on the tables at evening, and only books, nothing decorative.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 102,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Panelling": 0.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 0.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 1.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 1.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Central Book Stacks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 0.0,
+      "Freestanding Bookcases": 0.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 1.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Reading Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 0.0,
+      "Reading Corner": 1.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "Writing Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 1.0,
+      "Long Shared Table": 0.0,
+      "Study Carrels": 0.0,
+      "No Desk": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Green Banker's Lamps",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 1.0,
+      "Lit Bookshelves": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Books Only",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 1.0,
+      "Indoor Plants": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 0.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2565
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "shelving_configuration": {
+     "pred": "Central Book Stacks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1540
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shelving_configuration": {
+     "pred": "Central Book Stacks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Reading Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "workspace_integration": {
+     "pred": "Writing Desk",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Green Banker's Lamps",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Books Only",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "636bf6595ce91a23",
+   "answer": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "upholstery": "Cognac Leather",
+    "shelving_configuration": "Central Book Stacks",
+    "seating_arrangement": "Reading Corner",
+    "workspace_integration": "Writing Desk",
+    "lighting_scheme": "Green Banker's Lamps",
+    "decor_theme": "Books Only"
+   },
+   "prompt_tokens": 1636,
+   "completion_tokens": 110
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shelving_configuration": {
+     "pred": "Central Book Stacks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "561cec734211d097",
+   "answer": {
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "upholstery": "Cognac Leather",
+    "shelving_configuration": "Central Book Stacks"
+   },
+   "prompt_tokens": 1044,
+   "completion_tokens": 49
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shelving_configuration": {
+     "pred": "Central Book Stacks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Reading Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "workspace_integration": {
+     "pred": "Writing Desk",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Green Banker's Lamps",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Books Only",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "636bf6595ce91a23",
+   "answer": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "upholstery": "Cognac Leather",
+    "shelving_configuration": "Central Book Stacks",
+    "seating_arrangement": "Reading Corner",
+    "workspace_integration": "Writing Desk",
+    "lighting_scheme": "Green Banker's Lamps",
+    "decor_theme": "Books Only"
+   },
+   "prompt_tokens": 1568,
+   "completion_tokens": 109
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shelving_configuration": {
+     "pred": "Central Book Stacks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "561cec734211d097",
+   "answer": {
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "upholstery": "Cognac Leather",
+    "shelving_configuration": "Central Book Stacks"
+   },
+   "prompt_tokens": 989,
+   "completion_tokens": 48
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 102,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 4,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Darius likes dark surfaces, containment, and a serious atmosphere for late-night proofing, along with brick, metal, and leather-toned finishes. The industrial dark scheme, exposed brick, desk, focused banker's lamps, and books-only decor align almost exactly with that preference.",
+  "persona_index": 2,
+  "call": "v4_assign_library_c2"
+ }
+}

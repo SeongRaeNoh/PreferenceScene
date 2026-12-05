@@ -1,0 +1,205 @@
+{
+ "instance_id": "waiting_room_g4_p1",
+ "room_type": "waiting_room",
+ "split": "test",
+ "profile_id": "waiting_room_g4",
+ "query": "I’d love this waiting room to feel lively and thoughtfully put together, with a little personality in the details. Something friendly and memorable would be nice, as long as it still feels comfortable to wait in.",
+ "persona": {
+  "name": "Sofia Morales",
+  "age": 31,
+  "occupation": "Museum educator and freelance printmaker",
+  "lifestyle": "She splits her week between school tours, studio time, and visiting independent galleries. Her apartment is full of sketches, secondhand furniture, and objects she has collected on trips with friends.",
+  "personality_traits": [
+   "curious",
+   "cheerful",
+   "stylistically adventurous"
+  ],
+  "living_situation": "She lives with a roommate in a walk-up apartment above a corner café.",
+  "desires": [
+   "She enjoys rooms with a lively, curated feel, where color and shape make the space memorable without becoming chaotic.",
+   "She likes warm wood furniture, a sense of retro charm, and a friendly atmosphere that invites conversation.",
+   "She would welcome a playful decorative scheme and a few comfortable gathering spots that feel intentionally arranged."
+  ],
+  "dislikes": [
+   "She dislikes bland corporate interiors that erase personality completely.",
+   "She is not drawn to spaces that feel too severe or overly clinical, since they make people sit rigidly and keep to themselves.",
+   "She also avoids rooms that look too sparse, because they feel unfinished rather than calm."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Mid-Century Modern",
+  "wall_color": "Dusty Blue",
+  "upholstery": "Cognac Leather",
+  "seating_layout": "Circle Around a Table",
+  "flooring_type": "Terrazzo",
+  "lighting_scheme": "Large Pendants",
+  "wall_decoration": "Geometric Colour Blocks",
+  "accessory_theme": "Pottery & Books Shelf",
+  "acoustic_treatment": "Cork Wall",
+  "window_treatment": "Bamboo Roman Shades"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I love a waiting room that feels stylish without trying too hard, warm and a little playful. I want orange-brown walnut furniture on angled tapered legs, soft greyish blue walls, and smooth tan-brown leather seats. The chairs should gather in a ring around a low round table in the middle, over a polished floor with tiny coloured stone chips. Low glowing pendant lamps should hang over the seating and make the room feel lively. On the back wall, I want bold geometric shapes painted in solid blocks of colour. An open shelf with handmade pottery and stacked books would suit me, and I like speckled brown cork behind the desk, with woven bamboo shades folded up at the windows.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4",
+   "v4_write_waiting_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_waiting_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 1.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 1.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "Circle Around a Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 1.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 0.0,
+      "Bench Rows": 0.0,
+      "L-Shaped Sofa Corner": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Terrazzo": 1.0,
+      "Large Ceramic Tiles": 0.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Large Pendants": 1.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 0.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 1.0,
+      "Living Green Wall": 0.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Pottery & Books Shelf",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 0.0,
+      "Digital Info Screen": 0.0,
+      "Pottery & Books Shelf": 1.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 0.0,
+      "Plain Wall": 0.0,
+      "Cork Wall": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2655
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Sofia likes rooms with personality, warmth, and a curated retro touch, and this mid-century profile gives her exactly that. The walnut furniture, cognac leather, and playful geometric accents create a lively but still design-savvy waiting room.",
+  "persona_index": 6,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

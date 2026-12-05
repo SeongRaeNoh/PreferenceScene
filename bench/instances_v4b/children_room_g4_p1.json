@@ -1,0 +1,194 @@
+{
+ "instance_id": "children_room_g4_p1",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g4",
+ "query": "Please design a children’s room that feels structured, calm, and good for everyday routines. I’d like it to have a tidy study area, simple storage, and a restful look overall.",
+ "persona": {
+  "name": "Noah Berg",
+  "age": 45,
+  "occupation": "Operations manager at a logistics firm",
+  "lifestyle": "He keeps a strict weekday routine and likes mornings to be efficient and calm. At home he is patient and grounded, and he prefers rooms that help his son settle into homework and bedtime without too much fuss.",
+  "personality_traits": [
+   "organized",
+   "quiet",
+   "reliable"
+  ],
+  "living_situation": "He is divorced and shares custody of his eight-year-old son, who has his own bedroom at Noah's apartment.",
+  "desires": [
+   "He wants the room to feel structured and quiet, with soft grey-green walls, a simple bed close to the floor, and solid closed storage that keeps things out of sight. He would like a proper work area for homework, plus a chalkboard and a world map to make the room feel purposeful. The room should support routines and independence without feeling stern.",
+   "He appreciates louvered shutters and daylight that can be controlled easily. He prefers calm furniture in pale wood tones and a layout that makes cleaning straightforward. He wants the room to feel restful, not overloaded.",
+   "He likes a room that feels sensible, clear, and reassuring."
+  ],
+  "dislikes": [
+   "He dislikes visual clutter, bright toy explosions, and furniture that seems flimsy or hard to maintain. He also dislikes rooms that make concentration difficult. A space that feels chaotic would quickly wear on him."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Plain Paint",
+  "wall_color": "Sage Green",
+  "flooring_type": "Cork Floor",
+  "bed_type": "Low Floor Bed",
+  "furniture_finish": "Natural Light Wood",
+  "storage_solution": "Closed Cupboards",
+  "activity_zone": "Study Desk Station",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Learning Props"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that helps the day run smoothly, with nothing extra to distract from rest or schoolwork. The long side wall should be plain like the others, and I’d paint the walls a soft grey-green. I want a speckled light-brown cork floor, a mattress on a very low frame just above the floor, and furniture in pale natural wood with visible grain. Storage should be a closed wardrobe and low cabinets with plain doors, plus a desk and chair for schoolwork. Strong daylight should fill the room, with angled louvered shutters at the window. I also like a large chalkboard and a world map on the walls, with no extra clutter.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c8"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 1.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Cork Floor",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 1.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 1.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Natural Light Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 1.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Closed Cupboards",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 1.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Study Desk Station",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 1.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Learning Props",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2359
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Noah values structure, quiet, and a room that supports homework and routines without visual clutter. g4 aligns with his need for closed storage, a proper desk, muted walls, shutters, and learning props like a chalkboard and map.",
+  "persona_index": 6,
+  "call": "v4_assign_children_room_c2"
+ }
+}

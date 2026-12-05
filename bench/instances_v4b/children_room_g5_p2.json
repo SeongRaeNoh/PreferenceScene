@@ -1,0 +1,194 @@
+{
+ "instance_id": "children_room_g5_p2",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g5",
+ "query": "I want a children’s room that feels open, calm, and connected to the outdoors. Please keep it simple but warm, with a natural mood and a place for sketching or quiet time.",
+ "persona": {
+  "name": "Idris Kone",
+  "age": 52,
+  "occupation": "Landscape photographer",
+  "lifestyle": "He travels often for work, but when he is home he likes to slow down, edit photos, and spend time with his son. He notices light, texture, and horizon lines instinctively, so he is drawn to rooms that feel open and grounded.",
+  "personality_traits": [
+   "observant",
+   "steady",
+   "reflective"
+  ],
+  "living_situation": "He lives in a suburban house with his teenage son, who has outgrown a lot of childish decor.",
+  "desires": [
+   "He wants the room to feel open and peaceful, with a simple color palette, a hand-painted landscape across one wall, and furniture that looks light but sturdy. He likes a woven shade, a place for sketching or making things, and a room that feels connected to the outdoors. The room should feel relaxed without looking empty.",
+   "He would like art on the walls, but only if it feels natural and not cluttered. He prefers warm, textured materials and a mood that settles the mind after a long day. The room should feel like a quiet pause rather than a performance.",
+   "He is happiest with a room that feels earthy, calm, and lightly adventurous."
+  ],
+  "dislikes": [
+   "He dislikes rooms that feel synthetic or visually noisy. He also dislikes overdecorated spaces where every surface is trying too hard. A room that feels restless would not suit him."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Landscape Mural",
+  "wall_color": "Warm White",
+  "flooring_type": "Cork Floor",
+  "bed_type": "Canopy Bed",
+  "furniture_finish": "Rattan & Cane",
+  "storage_solution": "Wall Shelves",
+  "activity_zone": "Art & Craft Corner",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Bamboo Roman Shade",
+  "decor_theme": "Framed Prints"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I’m drawn to rooms that feel open, grounded, and quietly creative. I want the long side wall painted with a large mural of hills, trees, and sky, with the other walls in a soft ivory tone. A speckled light-brown cork floor would give the room warmth, and I’d choose a bed for one child with a fabric canopy draped above it. Furniture woven from light tan rattan and cane feels right to me, along with open shelves fixed to the wall holding boxes and baskets. I’d add an easel and a small table for art supplies, amber evening light from a bedside lamp and a floor lamp, a woven bamboo shade at the top of the window, and several pictures in frames on the walls.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Landscape Mural",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 1.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Cork Floor",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 1.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 1.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Rattan & Cane",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wall Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 1.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 1.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shade",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Prints",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 1.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2368
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Idris notices light, texture, and horizons, so he prefers rooms that feel open, grounded, and connected to the outdoors. g5 fits him through the landscape mural, natural materials, framed art, and relaxed earthy mood without feeling cluttered.",
+  "persona_index": 9,
+  "call": "v4_assign_children_room_c2"
+ }
+}

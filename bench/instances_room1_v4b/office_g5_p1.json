@@ -1,0 +1,201 @@
+{
+ "instance_id": "office_g5_p1",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g5",
+ "query": "Please design the office to feel bookish and settled, with a dignified old-house character. I want plenty of room for books and papers, plus one comfortable chair for reading.",
+ "persona": {
+  "name": "Eleanor Singh",
+  "age": 68,
+  "occupation": "Retired judge and memoir writer",
+  "lifestyle": "She writes every morning, spends afternoons revising old drafts, and keeps a steady tea habit that makes the day feel ceremonial. She lives alone in a historic house and likes the quiet company of books and long memories.",
+  "personality_traits": [
+   "dignified",
+   "disciplined",
+   "witty"
+  ],
+  "living_situation": "A classic older house with a private study and a reading corner near the windows.",
+  "desires": [
+   "She wants a room that feels bookish, dignified, and slightly old-fashioned in the best way.",
+   "She likes tall storage for volumes and papers, a serious desk, and a single comfortable chair for reading.",
+   "She prefers a room that feels settled and thoughtful, with enough warmth to avoid becoming severe."
+  ],
+  "dislikes": [
+   "She dislikes anything flimsy, trendy, or too youthful in mood.",
+   "She avoids rooms that are too empty, because she likes the presence of books and objects with meaning.",
+   "She is not fond of bright flashy styling that distracts from reading and writing."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Herringbone Parquet",
+  "lighting_scheme": "Warm Lamp Glow",
+  "furniture_style": "Traditional",
+  "desk_type": "Executive Desk",
+  "storage_solution": "Floor-to-Ceiling Bookshelves",
+  "seating_area": "Reading Armchair",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Framed Photographs"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels scholarly, warm, and settled enough for long writing sessions. The walls should be a soft ivory, with the back wall matching them and keeping the room quiet. I want herringbone wood flooring and amber evening light from floor and table lamps, with the windows dark at night. The furniture should be very dark glossy wood with turned legs and carved mouldings, and I prefer a heavy desk with a closed front facing the door. A wall of bookshelves filled with books and binders suits me, along with a corner reading chair, footstool, and small side table. White louvred shutters at the windows and black-and-white photos in slim black frames with white borders would complete the study.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 1.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Executive Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 1.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Floor-to-Ceiling Bookshelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 1.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 0.0
+     }
+    },
+    "seating_area": {
+     "pred": "Reading Armchair",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 0.0,
+      "Reading Armchair": 1.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2647
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Eleanor’s love of books, tradition, and a dignified study makes the Traditional Library profile a natural fit. The floor-to-ceiling bookshelves, serious desk, reading chair, and warm scholarly atmosphere echo the memoir-writing life she wants to support.",
+  "persona_index": 8,
+  "call": "v4_assign_office_c1"
+ }
+}

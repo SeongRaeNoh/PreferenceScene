@@ -1,0 +1,235 @@
+{
+ "scene_type": "bedroom",
+ "version": "v3",
+ "attributes": {
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "feature_wall": [
+   "Plain Paint",
+   "Patterned Wallpaper",
+   "Wood Panelling",
+   "Exposed Brick",
+   "Raw Concrete"
+  ],
+  "flooring_type": [
+   "Hardwood",
+   "Plush Carpet",
+   "Polished Concrete",
+   "Herringbone Parquet"
+  ],
+  "bed_frame_material": [
+   "Solid Wood",
+   "Upholstered Fabric",
+   "Metal Frame"
+  ],
+  "bedding": [
+   "Crisp White",
+   "Sage Green",
+   "Slate Grey",
+   "Navy Blue",
+   "Mustard Yellow",
+   "Patterned Quilt"
+  ],
+  "storage_solution": [
+   "Built-in Wardrobe Wall",
+   "Freestanding Dresser",
+   "Open Bookshelves",
+   "Open Clothes Rail",
+   "Under-Bed Drawers"
+  ],
+  "furniture_layout": [
+   "Centred Symmetrical",
+   "Corner Bed",
+   "Sideways by the Window",
+   "Raised Platform"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Warm Lamp Glow",
+   "Bedside Reading Lights",
+   "Statement Chandelier",
+   "Hidden Cove Glow"
+  ],
+  "window_treatment": [
+   "Sheer Curtains",
+   "Linen Side Panels",
+   "Venetian Blinds",
+   "Bamboo Roman Shades",
+   "Wooden Shutters"
+  ],
+  "decor_theme": [
+   "Bare Surfaces",
+   "Statement Art",
+   "Gallery Wall",
+   "Indoor Jungle"
+  ]
+ },
+ "descriptions": {
+  "wall_color": {
+   "Warm White": "Where the walls are painted, they are a soft, warm white.",
+   "Dusty Blue": "Where the walls are painted, they are a soft greyish blue.",
+   "Terracotta": "Where the walls are painted, they are a warm orange-brown clay colour.",
+   "Deep Green": "Where the walls are painted, they are a dark forest green.",
+   "Charcoal": "Where the walls are painted, they are a very dark grey, almost black.",
+   "Blush Pink": "Where the walls are painted, they are a pale, soft pink."
+  },
+  "feature_wall": {
+   "Plain Paint": "The back wall is painted like the other walls, with no special finish.",
+   "Patterned Wallpaper": "The back wall is covered with a bold, repeating patterned wallpaper.",
+   "Wood Panelling": "The back wall is clad in vertical wooden boards.",
+   "Exposed Brick": "The back wall is bare brick with visible mortar lines.",
+   "Raw Concrete": "The back wall is bare cast concrete with visible formwork marks."
+  },
+  "flooring_type": {
+   "Hardwood": "Straight wooden floorboards.",
+   "Plush Carpet": "Soft wall-to-wall carpet covers the whole floor.",
+   "Polished Concrete": "A smooth, slightly shiny grey concrete floor.",
+   "Herringbone Parquet": "Wooden blocks laid in a zigzag herringbone pattern."
+  },
+  "bed_frame_material": {
+   "Solid Wood": "A bed with a visible wooden frame and a wooden headboard.",
+   "Upholstered Fabric": "A bed with a thick padded, fabric-covered headboard and frame.",
+   "Metal Frame": "A bed with a slim black metal frame and a metal-rail headboard."
+  },
+  "bedding": {
+   "Crisp White": "A plain bright white duvet and pillows.",
+   "Sage Green": "A soft grey-green duvet and pillows.",
+   "Slate Grey": "A mid-to-dark grey duvet and pillows.",
+   "Navy Blue": "A dark blue duvet and pillows.",
+   "Mustard Yellow": "A bright golden-yellow duvet and pillows.",
+   "Patterned Quilt": "A quilt with a bold, many-coloured patchwork pattern."
+  },
+  "storage_solution": {
+   "Built-in Wardrobe Wall": "A full-height wall of closed wardrobe doors along one wall.",
+   "Freestanding Dresser": "A waist-high chest of drawers stands against the wall.",
+   "Open Bookshelves": "A tall open bookcase full of books and boxes.",
+   "Open Clothes Rail": "A freestanding metal rail with hanging clothes and shoes below it.",
+   "Under-Bed Drawers": "Large drawers in the bed base are the only storage; no other storage furniture."
+  },
+  "furniture_layout": {
+   "Centred Symmetrical": "The bed is centred on the back wall with matching bedside tables and lamps on both sides.",
+   "Corner Bed": "The bed is pushed into a corner against two walls, with one bedside table.",
+   "Sideways by the Window": "The bed stands sideways, with its headboard against the side wall next to the window.",
+   "Raised Platform": "The bed and bedside tables stand on a low wooden platform that steps up from the floor."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight streams through the window; no lamps are lit.",
+   "Warm Lamp Glow": "Evening light: the bedside lamps glow amber and the window is dark.",
+   "Bedside Reading Lights": "Evening: two bright white reading lamps on swing arms shine onto the bed.",
+   "Statement Chandelier": "One large chandelier hangs low over the bed and lights the room.",
+   "Hidden Cove Glow": "Soft light glows from hidden strips along the top of the walls; the window is dark."
+  },
+  "window_treatment": {
+   "Sheer Curtains": "Thin, see-through white curtains hang at the window.",
+   "Linen Side Panels": "Opaque beige linen curtains hang at both sides of the window.",
+   "Venetian Blinds": "Horizontal metal slat blinds cover the window.",
+   "Bamboo Roman Shades": "A woven bamboo shade is folded up at the top of the window.",
+   "Wooden Shutters": "Louvred shutter panels with angled slats cover the window."
+  },
+  "decor_theme": {
+   "Bare Surfaces": "No art, plants or ornaments anywhere in the room.",
+   "Statement Art": "One large painting on the back wall and one tall floor vase; nothing else.",
+   "Gallery Wall": "Many framed pictures hang close together on the back wall.",
+   "Indoor Jungle": "Many large potted and hanging plants fill the room."
+  }
+ },
+ "definitions": {
+  "wall_color": "The paint colour of the walls (every wall except the feature wall when the feature wall has its own finish).",
+  "feature_wall": "The finish of the back wall, the wall opposite the door.",
+  "flooring_type": "The floor surface of the room.",
+  "bed_frame_material": "The bed frame and headboard: wood, padded fabric or metal; not the bedding.",
+  "bedding": "The duvet, pillows and throw on the bed; not the headboard.",
+  "storage_solution": "The storage furniture for clothes and objects: wardrobes, dressers, shelves, a clothes rail or bed drawers.",
+  "furniture_layout": "Where the bed stands and how the other furniture is arranged around it.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "window_treatment": "What covers the window.",
+  "decor_theme": "The decorative objects: art, plants and ornaments on the walls, tables and floor."
+ },
+ "groups": {
+  "wall_color": "envelope",
+  "feature_wall": "envelope",
+  "flooring_type": "envelope",
+  "bed_frame_material": "furniture",
+  "bedding": "soft_furnishings",
+  "storage_solution": "furniture",
+  "furniture_layout": "spatial",
+  "lighting_scheme": "lighting",
+  "window_treatment": "soft_furnishings",
+  "decor_theme": "accessories"
+ },
+ "operators": {
+  "wall_color": {
+   "Warm White": "wall paint #f0ebe1",
+   "Dusty Blue": "wall paint #8ea6bf",
+   "Terracotta": "wall paint #b8653f",
+   "Deep Green": "wall paint #2f5240",
+   "Charcoal": "wall paint #3a3d42",
+   "Blush Pink": "wall paint #ebc6c2"
+  },
+  "feature_wall": {
+   "Plain Paint": "no skin on wall 2",
+   "Patterned Wallpaper": "procedural large-motif wallpaper on wall 2 in fixed colours",
+   "Wood Panelling": "Wood/Planks skin on wall 2",
+   "Exposed Brick": "Bricks skin on wall 2",
+   "Raw Concrete": "Concrete skin on wall 2"
+  },
+  "flooring_type": {
+   "Hardwood": "v2 operator (WoodFloor)",
+   "Plush Carpet": "v2 operator (Carpet)",
+   "Polished Concrete": "v2 operator (Concrete + gloss skin)",
+   "Herringbone Parquet": "v2 operator (WoodFloor herringbone tag)"
+  },
+  "bed_frame_material": {
+   "Solid Wood": "v2 (JEV choice over the bed pool)",
+   "Upholstered Fabric": "v2",
+   "Metal Frame": "v2"
+  },
+  "bedding": {
+   "Crisp White": "bedding fabric #f4f4f2",
+   "Sage Green": "bedding #9fb096",
+   "Slate Grey": "bedding #5d646d",
+   "Navy Blue": "bedding #22355c",
+   "Mustard Yellow": "bedding #c8952a",
+   "Patterned Quilt": "procedural patchwork pattern on the duvet"
+  },
+  "storage_solution": {
+   "Built-in Wardrobe Wall": "v2 builtin (build.wardrobe) on wall 3 or wall 2",
+   "Freestanding Dresser": "v2 dresser asset 1.2-1.6 m",
+   "Open Bookshelves": "v2 open_shelves (build.bookcase 1.9 m)",
+   "Open Clothes Rail": "new procedural rail + hanging garments",
+   "Under-Bed Drawers": "v2 underbed (build.bed_proc drawers) with contrasting drawer fronts on the camera-facing side"
+  },
+  "furniture_layout": {
+   "Centred Symmetrical": "v2 sym",
+   "Corner Bed": "v2 corner, moved to the back-left corner",
+   "Sideways by the Window": "new: headboard on wall 3 beside the window, bed axis along x",
+   "Raised Platform": "v2 platform"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W, lamps off",
+   "Warm Lamp Glow": "night: window ~0, table lamps on, 2400 K",
+   "Bedside Reading Lights": "night: two wall-arm reading lamps 4000 K above the bedside tables",
+   "Statement Chandelier": "chandelier (JEV over ceiling lamps) dropped to 2.0 m, 3000 K",
+   "Hidden Cove Glow": "night: cove strips on walls 2 and 3, 2900 K"
+  },
+  "window_treatment": {
+   "Sheer Curtains": "v2 sheer",
+   "Linen Side Panels": "linen panels only (no sheer), as living room",
+   "Venetian Blinds": "aluminium slat blinds",
+   "Bamboo Roman Shades": "build.roman_shade",
+   "Wooden Shutters": "build.shutters, white paint"
+  },
+  "decor_theme": {
+   "Bare Surfaces": "no decor, no art, no plants",
+   "Statement Art": "one 1.4 m canvas on wall 2 + one floor vase",
+   "Gallery Wall": "9-12 frames on wall 2",
+   "Indoor Jungle": "5 floor plants + 2 hanging plants + plants on tops"
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "instance_id": "office_g4_p2",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g4",
+ "query": "I’d like the office to feel relaxed and easy to spend time in, with warm wood, soft color, and a layout that can handle both writing and a good conversation. A little personality on the walls would be great too.",
+ "persona": {
+  "name": "Julian Kim",
+  "age": 46,
+  "occupation": "University lecturer and songwriter",
+  "lifestyle": "He teaches part-time, writes music in the evenings, and keeps a stack of books and notebooks within reach at all times. He lives with his spouse and teenage daughter, so the home office needs to be calm but flexible.",
+  "personality_traits": [
+   "reflective",
+   "generous",
+   "playful"
+  ],
+  "living_situation": "A family house with a shared workroom that also serves as a quiet retreat.",
+  "desires": [
+   "He wants a room that feels easy to spend time in, with soft color, warm wood, and a conversational layout.",
+   "He prefers a work zone that can support both focused writing and casual collaboration with another person.",
+   "He likes a little visual personality in the form of art and a comfortable corner for reading or thinking."
+  ],
+  "dislikes": [
+   "He dislikes rigid office setups that feel like they belong in a corporate tower.",
+   "He avoids severe minimalism, which he finds emotionally flat for creative work.",
+   "He is not fond of harsh contrasts or materials that make the room feel cold and unwelcoming."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Wood Slats",
+  "flooring_type": "Wide Plank Hardwood",
+  "lighting_scheme": "Warm Lamp Glow",
+  "furniture_style": "Mid-Century Modern",
+  "desk_type": "Twin Facing Desks",
+  "storage_solution": "Low Credenza",
+  "seating_area": "Lounge Sofa",
+  "window_treatment": "Linen Side Panels",
+  "decor_theme": "Abstract Paintings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "My office should feel warm, creative, and easy to share. I want soft grey-blue walls, with narrow vertical wood slats on the back wall. Wide straight wood floorboards would suit me, especially with amber evening light from floor and table lamps and dark windows. The furniture should be walnut in that orange-brown tone, with angled tapered legs and a relaxed feel. I need two desks pushed together face to face, each with its own chair, and a long low cabinet against the wall for storage. A two-seat sofa with a low coffee table belongs away from the desk, and the windows should be softened by beige linen side panels. Big bright abstract paintings would give the room the lively, inspiring character I like.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c6",
+   "v4_write_office_c7"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 1.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 1.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 1.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Twin Facing Desks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 1.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Credenza",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 1.0
+     }
+    },
+    "seating_area": {
+     "pred": "Lounge Sofa",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 1.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 1.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2644
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Julian prefers a room that feels easy to spend time in, with warmth, personality, and room for both writing and casual collaboration. The inviting mid-century palette and relaxed seating arrangement fit his creative, family-friendly work habits.",
+  "persona_index": 7,
+  "call": "v4_assign_office_c1"
+ }
+}

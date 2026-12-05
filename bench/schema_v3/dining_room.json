@@ -1,0 +1,238 @@
+{
+ "scene_type": "dining_room",
+ "version": "v3",
+ "attributes": {
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "feature_wall": [
+   "Plain Paint",
+   "Patterned Wallpaper",
+   "Wood Panelling",
+   "Exposed Brick",
+   "Raw Concrete"
+  ],
+  "flooring_type": [
+   "Wide Plank Hardwood",
+   "Herringbone Parquet",
+   "Marble Checkerboard",
+   "Terracotta Tiles",
+   "Polished Concrete"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Statement Chandelier",
+   "Pendant Row",
+   "Wall Sconces",
+   "Warm Lamp Glow"
+  ],
+  "furniture_style": [
+   "Scandinavian",
+   "Industrial",
+   "Mid-Century Modern",
+   "Traditional",
+   "Art Deco",
+   "Contemporary"
+  ],
+  "table_shape": [
+   "Long Rectangular Table",
+   "Oval Table",
+   "Round Table",
+   "Square Table"
+  ],
+  "seating_arrangement": [
+   "Chairs All Around",
+   "Bench and Chairs",
+   "Corner Banquette",
+   "Window Banquette"
+  ],
+  "storage_solution": [
+   "Low Sideboard",
+   "Glass-Front Cabinet",
+   "Open Plate Shelves",
+   "Wine Rack Wall"
+  ],
+  "window_treatment": [
+   "Sheer Curtains",
+   "Linen Side Panels",
+   "Heavy Velvet Drapes",
+   "Venetian Blinds",
+   "Wooden Shutters"
+  ],
+  "table_setting": [
+   "Bare Table",
+   "White Tablecloth",
+   "Full Place Settings",
+   "Flower Centrepiece"
+  ]
+ },
+ "descriptions": {
+  "wall_color": {
+   "Warm White": "Where the walls are painted, they are a soft, warm white.",
+   "Dusty Blue": "Where the walls are painted, they are a soft greyish blue.",
+   "Terracotta": "Where the walls are painted, they are a warm orange-brown clay colour.",
+   "Deep Green": "Where the walls are painted, they are a dark forest green.",
+   "Charcoal": "Where the walls are painted, they are a very dark grey, almost black.",
+   "Blush Pink": "Where the walls are painted, they are a pale, soft pink."
+  },
+  "feature_wall": {
+   "Plain Paint": "The back wall is painted like the other walls, with no special finish.",
+   "Patterned Wallpaper": "The back wall is covered with a bold, repeating patterned wallpaper.",
+   "Wood Panelling": "The back wall is clad in wooden panels with raised frames.",
+   "Exposed Brick": "The back wall is bare brick with visible mortar lines.",
+   "Raw Concrete": "The back wall is bare cast concrete with visible formwork marks."
+  },
+  "flooring_type": {
+   "Wide Plank Hardwood": "Wide, straight wooden floorboards.",
+   "Herringbone Parquet": "Wooden blocks laid in a zigzag herringbone pattern.",
+   "Marble Checkerboard": "Black and white marble squares laid like a chessboard.",
+   "Terracotta Tiles": "Square unglazed orange-brown clay tiles.",
+   "Polished Concrete": "A smooth polished concrete floor with a soft sheen."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight streams through the windows; no lamps are lit.",
+   "Statement Chandelier": "Evening: one large chandelier with many glowing arms hangs low over the table; the windows are dark.",
+   "Pendant Row": "Evening: three glowing pendant lamps hang low in a row over the table; the windows are dark.",
+   "Wall Sconces": "Evening: warm wall lamps make pools of light on the walls; the windows are dark.",
+   "Warm Lamp Glow": "Evening: two amber floor lamps by the walls are the only light; the windows are dark."
+  },
+  "furniture_style": {
+   "Scandinavian": "Pale blond wood furniture with slim, round, tapered legs and soft, simple shapes.",
+   "Industrial": "Furniture with black steel frames and dark, rough wood tops.",
+   "Mid-Century Modern": "Warm orange-brown walnut furniture on angled, tapered legs.",
+   "Traditional": "Very dark, glossy wood furniture with turned legs and moulded edges.",
+   "Art Deco": "Black lacquered furniture with curved shapes and shiny brass trim.",
+   "Contemporary": "Glossy white furniture with chrome legs and glass tabletops in flat, plain shapes."
+  },
+  "table_shape": {
+   "Long Rectangular Table": "A long, narrow rectangular table, more than twice as long as it is wide, with room for eight.",
+   "Oval Table": "A long oval table with smoothly rounded ends, with room for six.",
+   "Round Table": "A round table with room for four.",
+   "Square Table": "A square table with four equal sides, with room for four."
+  },
+  "seating_arrangement": {
+   "Chairs All Around": "The table stands in the middle of the room with matching chairs on every side.",
+   "Bench and Chairs": "A backless bench runs along one side of the table and chairs stand on the other sides.",
+   "Corner Banquette": "An L-shaped built-in bench with a padded back fills a corner, and the table stands in front of it.",
+   "Window Banquette": "A built-in padded bench runs along the wall under the windows, with the table pushed up to it."
+  },
+  "storage_solution": {
+   "Low Sideboard": "A long, low cabinet with closed doors stands against the wall.",
+   "Glass-Front Cabinet": "A tall cabinet with glass doors shows stacked plates and glasses inside.",
+   "Open Plate Shelves": "Open shelves on the wall hold rows of plates, bowls and glasses.",
+   "Wine Rack Wall": "A tall rack filled with rows of wine bottles stands against the wall."
+  },
+  "window_treatment": {
+   "Sheer Curtains": "Thin, see-through white curtains hang at the windows.",
+   "Linen Side Panels": "Opaque beige linen curtains hang at both sides of each window.",
+   "Heavy Velvet Drapes": "Thick, floor-length deep red curtains with a soft sheen.",
+   "Venetian Blinds": "Horizontal metal slat blinds cover the windows.",
+   "Wooden Shutters": "White louvred shutter panels cover the windows."
+  },
+  "table_setting": {
+   "Bare Table": "Nothing lies on the table: no cloth, dishes or flowers.",
+   "White Tablecloth": "A plain white cloth covers the whole table and hangs down over its edges.",
+   "Full Place Settings": "A plate, a glass and cutlery are laid at every seat.",
+   "Flower Centrepiece": "A large vase of fresh flowers stands in the middle of the table."
+  }
+ },
+ "definitions": {
+  "wall_color": "The paint colour of the walls (every wall except the feature wall when the feature wall has its own finish).",
+  "feature_wall": "The finish of the back wall, the wall opposite the door.",
+  "flooring_type": "The floor surface of the room.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "furniture_style": "The design of the furniture: the table, the chairs, the bench and built-in seat bases, and the storage furniture, with their wood, metal or lacquer finish; not the table's shape and not the seat cushions.",
+  "table_shape": "The shape of the dining table's top and, with it, the table's size and the number of seats around it.",
+  "seating_arrangement": "Which kind of seats stand at the table (chairs, a bench or a built-in bench) and where the table and its seats stand in the room.",
+  "storage_solution": "Which storage piece the room has and where it stands; not its finish.",
+  "window_treatment": "What covers the windows.",
+  "table_setting": "What lies on the dining table: a cloth, tableware or a centrepiece."
+ },
+ "groups": {
+  "wall_color": "envelope",
+  "feature_wall": "envelope",
+  "flooring_type": "envelope",
+  "lighting_scheme": "lighting",
+  "furniture_style": "furniture",
+  "table_shape": "furniture",
+  "seating_arrangement": "spatial",
+  "storage_solution": "furniture",
+  "window_treatment": "soft_furnishings",
+  "table_setting": "accessories"
+ },
+ "operators": {
+  "wall_color": {
+   "Warm White": "spec3.WALL['Warm White'] paint of every wall (copy WALL_DR; shared table)",
+   "Dusty Blue": "spec3.WALL['Dusty Blue'] paint of every wall (copy WALL_DR; shared table)",
+   "Terracotta": "spec3.WALL['Terracotta'] paint of every wall (copy WALL_DR; shared table)",
+   "Deep Green": "spec3.WALL['Deep Green'] paint of every wall (copy WALL_DR; shared table)",
+   "Charcoal": "spec3.WALL['Charcoal'] paint of every wall (copy WALL_DR; shared table)",
+   "Blush Pink": "spec3.WALL['Blush Pink'] paint of every wall (copy WALL_DR; shared table)"
+  },
+  "feature_wall": {
+   "Plain Paint": "no cover on wall 2 (FEATURE_DR None)",
+   "Patterned Wallpaper": "spec3.FEATURE['Patterned Wallpaper'] diamond-pattern skin on wall 2 in fixed colours (living3.feature_wall)",
+   "Wood Panelling": "raised-frame panels in fixed acg:Wood049 over the whole of wall 2 (dining_room3.feature_panels, copy of library3.feature_panels)",
+   "Exposed Brick": "acg:Bricks051 skin on wall 2 (spec3.FEATURE entry, living3.feature_wall)",
+   "Raw Concrete": "acg:Concrete024 skin with formwork marks on wall 2 (spec3.FEATURE_BED entry, living3.feature_wall)"
+  },
+  "flooring_type": {
+   "Wide Plank Hardwood": "floor surface acg:WoodFloor051 (explicit; no JEV cache for this room)",
+   "Herringbone Parquet": "floor surface acg:WoodFloor034 (explicit; the JEV herringbone surface of the other rooms)",
+   "Marble Checkerboard": "polished black and white checker skin, 0.5 m squares in flat colours (dining_room3.floor3, copy of library3.floor3)",
+   "Terracotta Tiles": "unglazed terracotta skin: 0.3 m squares in three clay shades (#b4633e, #a65736, #c2744b) with light grout (dining_room3.floor3, copy of kitchen3)",
+   "Polished Concrete": "floor surface acg:Concrete030 plus the low-roughness gloss skin of rooms.surfaces"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W at 6000 K, ceiling 80 W, no lamp lit, HDRI reading_room (spec3.LIGHT3['Bright Daylight'])",
+   "Statement Chandelier": "night: one lit brass chandelier with 18 glowing arms in 3 tiers (build.chandelier, r 0.55 m) centred over the table, bottom about 1.7 m; 3000 K, dark windows and night backdrop (spec3.LIGHT_BED values)",
+   "Pendant Row": "night: 3 lit opal globe pendants (copy of kitchen3.globe_pendant, r 0.15 m, bottom 1.5 m) in a line along the table's long axis, 0.38-0.8 m apart by table shape; kitchen3 Pendant Row values (globes 150, -2.2 EV), dark windows",
+   "Wall Sconces": "night: 4 lit brass drum sconces (copy of kitchen3.sconce3) at 1.75 m: 3 on wall 2 (x 0.75, 2.05, 2.95), 1 on wall 3 (y 4.45); kitchen3 Wall Sconces values, dark windows",
+   "Warm Lamp Glow": "night: 2 amber floor lamps (copy of gallery3.warm_floor_lamp, shade r 0.24 m) at the first free spots of: back-left corner, wall 3 in front of the front window, wall 2 left of the storage, wall 3 between the windows; no table lamp; gallery3 Warm Lamp Glow values (1900 K shades, -3.0 EV), camera white balance wb_r 0.1 (as in the living room; first version 0.25), dark windows"
+  },
+  "furniture_style": {
+   "Scandinavian": "kit scandi: whitewashed pale birch (Wood050, wood_mul #ede5d5; ROOM3 it2, was #d3b88b): table on round tapered legs, spindle-back chairs, bench and banquette base, storage with white painted doors",
+   "Industrial": "kit industrial: dark rough planks (Planks037A, wood_mul #4b3a2e) on matte black steel: table frame, steel chairs with two plank back slats bolted to the steel posts, bench sled base, banquette steel bands with rivets and plank seams, steel-framed closed sideboard, plate shelves on black pipe uprights with wall flanges (ROOM3 it2: slats, rivets, pipes)",
+   "Mid-Century Modern": "kit midcentury: walnut (Wood092, wood_mul #78482a) on angled tapered legs (splay 0.12): table, chairs, bench, banquette, storage legs",
+   "Traditional": "kit traditional: very dark glossy wood (Wood067): table with moulded edge, deep apron and turned legs (round: turned pedestal), high-back chairs, raised-panel banquette front, crown mouldings",
+   "Art Deco": "kit artdeco of library3.KIT_LIB (replaces Rattan & Cane): black lacquer (waiting_room3.kmats) with brass: rounded lacquer table top with a brass band under it (oval: brass rim strip), drum pedestal (round, square) or two rounded slab pedestals with brass strips and a brass stretcher (rect, oval), chairs with a rounded lacquer crown, brass arch outline, brass seat strip and brass shoes, bench slab with brass strips and shoes, banquette brass bands, seams and cap, storage with brass trims and stepped tops (sideboard = office3.credenza3 Art Deco)",
+   "Contemporary": "kit contemporary: glass table top over a white gloss frame of the top's shape on chrome legs (round: white disc and column on a chrome base), white gloss chair shells on chrome legs, white gloss bench, banquette and storage with chrome"
+  },
+  "table_shape": {
+   "Long Rectangular Table": "rectangular top 2.4 x 1.0 m on the kit base; 8 places (3 per long side, 1 per end)",
+   "Oval Table": "elliptical top 2.0 x 1.1 m (one flattened-sphere part) on the kit base; 6 places (2 per long side, 1 per end)",
+   "Round Table": "round top 1.2 m on the kit base (traditional: turned pedestal; rattan, contemporary: one pedestal); 4 places",
+   "Square Table": "square top 1.2 x 1.2 m on the kit base (ROOM3 it2, was 1.1 m); 4 places; with Bench and Chairs a 0.85 m bench (was 1.05 m)"
+  },
+  "seating_arrangement": {
+   "Chairs All Around": "table centred at (2.4, 2.85); one kit dining chair per place on every side",
+   "Bench and Chairs": "table centred at (2.4, 2.85); one freestanding backless kit bench with a pad on the long side nearer the camera (2 places at round and square tables); chairs on the other sides",
+   "Corner Banquette": "built-in L-shaped banquette in the back-left corner: a run along wall 2 (back 0.95 m) and a run along wall 3 (back 0.78 m, below the sill), kit-finish base, seat and back cushions; the table stands in the corner in front of it; chairs on the two open sides",
+   "Window Banquette": "built-in banquette along wall 3 under both windows (y 1.05-4.1, back 0.78 m below the sills), kit-finish base, seat and back cushions; the table, long axis along the wall, is pushed against it; chairs on the open side and at the ends"
+  },
+  "storage_solution": {
+   "Low Sideboard": "closed kit sideboard 1.5 x 0.45 x 0.8 m against wall 2 at x 3.25-4.75 (kit3.sideboard; Industrial: steel frame around closed wood doors)",
+   "Glass-Front Cabinet": "kit cabinet 1.1 x 0.45 x 2.0 m against wall 2 with two framed glass doors; light interior with upright plates, stacks of plates and bowls and glasses on four shelves (fixed colours)",
+   "Open Plate Shelves": "kit back board with 3 open shelves on brackets, 1.3 m wide, on wall 2 at z 0.95-2.07; rows of upright plates, stacks of plates and bowls, glasses (fixed colours)",
+   "Wine Rack Wall": "tall kit lattice rack 1.2 x 0.35 x 2.0 m against wall 2, 8 x 13 cells, one bottle lying neck-out in every cell (fixed green, amber and black glass; red, gold and black foils)"
+  },
+  "window_treatment": {
+   "Sheer Curtains": "spec3.WINDOW3 sheer: one closed translucent white floor-length layer over each wall-3 window (living3.windows3 with sheer_closed3, as bedroom3; ROOM3 it2, it1: panels at both sides); curtain width capped at window + 0.16 m",
+   "Linen Side Panels": "spec3.WINDOW3 linen_panels #cdb894: floor-length side panels at both windows",
+   "Heavy Velvet Drapes": "spec3.WINDOW3 velvet #6b1424: floor-length drapes at both windows",
+   "Venetian Blinds": "spec3.WINDOW3 blinds: steel slat blinds inside both windows",
+   "Wooden Shutters": "spec3.WINDOW3 shutters #f3f1ec: louvred panels inside both windows"
+  },
+  "table_setting": {
+   "Bare Table": "no object on the table",
+   "White Tablecloth": "white fabric cloth (#f4f2ec): a 6 mm top sheet 1.5 cm wider than the top, 7 mm above it, and a pleated skirt hanging 0.3 m (pleat panels 5 cm, turned +-0.5 rad, uneven hem); rect and square: a narrow cone drape 6 cm below the hem at each corner (ROOM3 it2; it1: straight-sided box / cone / 13 frustums hanging 0.25 m)",
+   "Full Place Settings": "one procedural setting per place (dinner plate, fork, knife, wine glass; fixed white ceramic, steel and clear glass) on the table in front of every chair, bench and banquette place",
+   "Flower Centrepiece": "one procedural vase of flowers at the table centre (cream vase, 34 blossoms in fixed white, pink, coral and yellow, leaves; 0.57 m tall)"
+  }
+ }
+}

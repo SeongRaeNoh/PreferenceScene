@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+/runs/
+/data/assets/objaverse/
+/data/assets/materials/
+/data/assets/hdri/
+/data/assets/procedural/
+/data/assets/LICENSES.md
+/data/assets/image_covers/
+/data/open_retrieval/
+/data/render_work/
+*.zip

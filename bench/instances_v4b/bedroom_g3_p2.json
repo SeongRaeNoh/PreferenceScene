@@ -1,0 +1,198 @@
+{
+ "instance_id": "bedroom_g3_p2",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g3",
+ "query": "Could the bedroom feel cool, low-key, and slightly cinematic, without tipping into gloom? I’d like a slim, uncluttered setup with enough texture to make it feel intentional.",
+ "persona": {
+  "name": "Luca De Santis",
+  "age": 44,
+  "occupation": "Freelance photographer",
+  "lifestyle": "Luca splits his time between client shoots, editing work, and long walks with his dog. He likes urban spaces with character and is drawn to rooms that feel edited, moody, and slightly cinematic.",
+  "personality_traits": [
+   "observant",
+   "self-reliant",
+   "moody"
+  ],
+  "living_situation": "He lives alone in a city apartment after a recent divorce and has been simplifying his possessions ever since.",
+  "desires": [
+   "He wants a bedroom that feels cool, private, and low-key dramatic without becoming gloomy.",
+   "He prefers industrial materials, a slim bed, and storage that keeps clothes out of sight or neatly staged.",
+   "He likes a room that can be dim and quiet at night, with enough texture to feel intentional but not decorated to death."
+  ],
+  "dislikes": [
+   "He dislikes frilly styling, overly cheerful rooms, and anything that feels like a boutique set piece.",
+   "He avoids rooms packed with objects because they distract him when he is trying to sleep.",
+   "He does not like domestic softness that feels sentimental; he prefers something more understated and self-possessed."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Raw Concrete",
+  "flooring_type": "Polished Concrete",
+  "bed_frame_material": "Metal Frame",
+  "bedding": "Slate Grey",
+  "storage_solution": "Open Clothes Rail",
+  "furniture_layout": "Corner Bed",
+  "lighting_scheme": "Hidden Cove Glow",
+  "window_treatment": "Venetian Blinds",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels edited and cinematic, so I want the walls very dark grey, almost black, with the back wall left as bare cast concrete marked by the formwork. The floor should be a smooth, slightly shiny grey concrete surface, and the bed should have a slim black metal bed and a rail headboard, dressed in a mid-to-dark grey duvet and pillows. I want a freestanding metal rail with hanging clothes and shoes below it. The bed should be pushed into a corner against two walls, with one bedside table beside it. Soft light should come from hidden strips high along the walls, the window should be dark behind horizontal metal slat blinds, and I want no decorative clutter at all.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 1.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Metal Frame",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 0.0,
+      "Metal Frame": 1.0
+     }
+    },
+    "bedding": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 1.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Open Clothes Rail",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 1.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Corner Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 1.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2507
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Luca likes edited, cinematic spaces with an urban edge, and this profile delivers that through its concrete floor, slim metal bed, and dark, private atmosphere. It feels cool and self-possessed without becoming overly styled, which matches his taste well.",
+  "persona_index": 5,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

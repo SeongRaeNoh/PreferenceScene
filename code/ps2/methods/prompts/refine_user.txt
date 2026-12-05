@@ -1,0 +1,20 @@
+Room type: $room
+
+Design attributes and their allowed values, each with a short description:
+$schema
+
+The user's request:
+"$query"
+
+About the user:
+$persona
+
+The user also has preferences about these attributes that the request and the description of the user may not reveal. In each round, the user saw a scene built from one plan, wrote a critique of the scene and gave a satisfaction score from 1 (not satisfied at all) to 10 (fully satisfied). $history_intro
+
+$history
+
+Infer the user's preferences from the critiques and the scores. $task Pick exactly one allowed value for every attribute.
+
+Answer with a JSON object with two fields:
+- "analysis": at most 80 words on what the critiques and the scores reveal about the user's preferences;
+- "plan": an object that maps every attribute name to one of its allowed values.

@@ -1,0 +1,325 @@
+{
+ "scene_type": "office",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "office_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Wide Plank Hardwood",
+    "lighting_scheme": "Bright Daylight",
+    "furniture_style": "Scandinavian",
+    "desk_type": "Standing Desk",
+    "storage_solution": "Cube Shelving",
+    "seating_area": "No Extra Seating",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Nordic Minimalism: A bright, pared-back office with natural wood and lots of visual breathing room.",
+    "target mood": "Quiet Focus: The room should feel calm, uncluttered, and efficient for deep solo work."
+   },
+   "reasons": {
+    "wall_color": "Soft warm white walls keep the room airy and clean, which suits a restrained Scandinavian look.",
+    "feature_wall": "A plain back wall preserves the minimal, unbroken backdrop this style relies on.",
+    "flooring_type": "Wide wood boards add warmth and natural texture without distracting from the simple palette.",
+    "lighting_scheme": "Strong daylight reinforces the crisp, energizing atmosphere of a minimal workroom.",
+    "furniture_style": "Pale blond wood and slim forms match the room's calm, functional, and understated character.",
+    "desk_type": "A standing desk keeps the workspace light and efficient, fitting the uncluttered focus of the scheme.",
+    "storage_solution": "Low open cubbies provide tidy, flexible storage without visually weighing down the room.",
+    "seating_area": "Leaving the floor open supports the minimal mindset and keeps the office feeling spacious.",
+    "window_treatment": "Sheer curtains soften the daylight while preserving the bright, open feeling.",
+    "decor_theme": "Bare surfaces keep the office serene and distraction-free, which is essential to this taste."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "office_g2",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Cool Bright Overhead",
+    "furniture_style": "Industrial",
+    "desk_type": "L-Shaped Desk",
+    "storage_solution": "Filing Cabinets",
+    "seating_area": "No Extra Seating",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Whiteboard & Pinboard"
+   },
+   "style_note": {
+    "design style": "Urban Industrial: A hard-working loft office with raw materials and a utilitarian edge.",
+    "target mood": "Disciplined Energy: The space should feel alert, practical, and ready for fast-paced production."
+   },
+   "reasons": {
+    "wall_color": "Dark charcoal walls give the room a serious, grounded backdrop that suits industrial interiors.",
+    "feature_wall": "Exposed brick adds the rugged texture and urban authenticity this style needs.",
+    "flooring_type": "Polished concrete strengthens the loft feeling and keeps the room durable and unfussy.",
+    "lighting_scheme": "Even cool overhead light makes the room feel sharp, task-oriented, and work-ready.",
+    "furniture_style": "Black steel and rough wood naturally align with the room's stripped-back, functional mood.",
+    "desk_type": "An L-shaped desk supports multi-tasking and fits the practical workflow of an industrial office.",
+    "storage_solution": "Tall filing cabinets keep materials organized in a no-nonsense way that suits this style.",
+    "seating_area": "A clear floor leaves the room feeling efficient and work-first rather than social.",
+    "window_treatment": "Metal blinds echo the industrial material palette and provide a crisp, technical finish.",
+    "decor_theme": "Boards filled with notes reinforce the active, production-minded character of the office."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "office_g3",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_color": "Deep Green",
+    "feature_wall": "Fabric Panels",
+    "flooring_type": "Herringbone Parquet",
+    "lighting_scheme": "Green Banker's Lamps",
+    "furniture_style": "Art Deco",
+    "desk_type": "Executive Desk",
+    "storage_solution": "Low Credenza",
+    "seating_area": "Lounge Sofa",
+    "window_treatment": "Blackout Roller Blind",
+    "decor_theme": "Framed Photographs"
+   },
+   "style_note": {
+    "design style": "Deco Elegance: A tailored, luxurious office with rich finishes and a polished, private feel.",
+    "target mood": "Confident Authority: The room should project composure, status, and calm control."
+   },
+   "reasons": {
+    "wall_color": "Deep green adds richness and gravitas, which is ideal for a refined Art Deco atmosphere.",
+    "feature_wall": "Raised fabric panels bring tailored softness and a sense of expensive custom detailing.",
+    "flooring_type": "Herringbone parquet adds decorative sophistication and a classic sense of pattern.",
+    "lighting_scheme": "Brass lamps with green shades create the intimate, prestigious glow associated with executive Deco interiors.",
+    "furniture_style": "Black lacquer and brass trim give the office its glamorous, statement-making core.",
+    "desk_type": "A heavy executive desk suits the authoritative and formal character of this scheme.",
+    "storage_solution": "A low credenza keeps storage discreet while preserving the room's elegant lines.",
+    "seating_area": "A lounge sofa adds hospitality and luxury, making the office feel like a private salon as well as a workspace.",
+    "window_treatment": "Dark roller blinds keep the room controlled and cinematic, which fits the moody Deco palette.",
+    "decor_theme": "Black-and-white framed photographs add sophistication without interrupting the room's polished restraint."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "office_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Slats",
+    "flooring_type": "Wide Plank Hardwood",
+    "lighting_scheme": "Warm Lamp Glow",
+    "furniture_style": "Mid-Century Modern",
+    "desk_type": "Twin Facing Desks",
+    "storage_solution": "Low Credenza",
+    "seating_area": "Lounge Sofa",
+    "window_treatment": "Linen Side Panels",
+    "decor_theme": "Abstract Paintings"
+   },
+   "style_note": {
+    "design style": "Mid-Century Studio: A warm creative office with vintage warmth and an easy collaborative rhythm.",
+    "target mood": "Inviting Creativity: The room should feel relaxed, inspiring, and comfortable for brainstorming."
+   },
+   "reasons": {
+    "wall_color": "Dusty blue gives the room a gentle, imaginative backdrop that pairs well with mid-century wood tones.",
+    "feature_wall": "Vertical wood slats echo mid-century architectural detailing and add warm texture.",
+    "flooring_type": "Wide plank hardwood keeps the room warm and approachable, which suits a creative studio feel.",
+    "lighting_scheme": "Amber lamp light makes the room feel cozy and welcoming for long sessions of creative work.",
+    "furniture_style": "Walnut furniture with tapered legs perfectly matches the relaxed, design-savvy mid-century mood.",
+    "desk_type": "Two facing desks support collaboration and conversation, which suits a studio-like office.",
+    "storage_solution": "A low credenza keeps supplies accessible without interrupting the room's open visual flow.",
+    "seating_area": "A small lounge area encourages informal discussion and breaks, which fits the collaborative spirit.",
+    "window_treatment": "Beige linen side panels soften the windows and complement the warm, domestic feel of the style.",
+    "decor_theme": "Bright abstract art adds the expressive spark that this creative office wants."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "office_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Herringbone Parquet",
+    "lighting_scheme": "Warm Lamp Glow",
+    "furniture_style": "Traditional",
+    "desk_type": "Executive Desk",
+    "storage_solution": "Floor-to-Ceiling Bookshelves",
+    "seating_area": "Reading Armchair",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Framed Photographs"
+   },
+   "style_note": {
+    "design style": "Traditional Library: A dignified office inspired by old-world studies and collected scholarship.",
+    "target mood": "Studious Calm: The room should feel serious, warm, and conducive to reading and long-form thinking."
+   },
+   "reasons": {
+    "wall_color": "Warm white keeps the room bright enough for reading while preserving a classic, timeless base.",
+    "feature_wall": "A simple painted back wall lets the furniture and bookshelves carry the traditional character.",
+    "flooring_type": "Herringbone parquet adds heritage elegance and reinforces the scholarly mood.",
+    "lighting_scheme": "Soft amber lighting feels intimate and library-like, which suits focused reading and writing.",
+    "furniture_style": "Dark glossy wood and carved details give the office the formality of a classic study.",
+    "desk_type": "A substantial executive desk anchors the room with the seriousness expected in a traditional office.",
+    "storage_solution": "Tall bookshelves are essential for a library-like office where knowledge is visibly central.",
+    "seating_area": "A single reading chair creates a quiet corner for reflection and reinforces the study atmosphere.",
+    "window_treatment": "White shutters feel traditional and crisp while giving the windows a more permanent, architectural look.",
+    "decor_theme": "Black-and-white framed photographs add a restrained, cultured finish without spoiling the room's discipline."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "office_g6",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Carpet Tiles",
+    "lighting_scheme": "Cool Bright Overhead",
+    "furniture_style": "Contemporary",
+    "desk_type": "Twin Facing Desks",
+    "storage_solution": "Cube Shelving",
+    "seating_area": "Meeting Table",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Whiteboard & Pinboard"
+   },
+   "style_note": {
+    "design style": "Contemporary Tech: A sleek, modern office designed for clarity, speed, and digital work.",
+    "target mood": "Efficient Precision: The room should feel crisp, organized, and highly functional."
+   },
+   "reasons": {
+    "wall_color": "Warm white keeps the technology-forward room clean and bright without feeling sterile.",
+    "feature_wall": "Raw concrete adds a modern architectural edge that pairs well with a streamlined contemporary office.",
+    "flooring_type": "Carpet tiles support a quiet, practical workspace and suit the office's efficient character.",
+    "lighting_scheme": "Bright cool ceiling light makes the room feel precise, even, and task-focused.",
+    "furniture_style": "Glossy white, chrome, and glass furniture deliver the clean, high-function look this office needs.",
+    "desk_type": "Two facing desks support teamwork and flexible digital collaboration in a compact contemporary layout.",
+    "storage_solution": "Cube shelving offers modular, practical organization that fits a modern workflow.",
+    "seating_area": "A small meeting table gives the room a flexible collaboration zone without adding visual clutter.",
+    "window_treatment": "Horizontal blinds feel technical and precise, matching the room's clean modern language.",
+    "decor_theme": "Work boards keep information visible and reinforce the room's productivity-first mindset."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "office_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Wood Slats",
+    "flooring_type": "Cork Tiles",
+    "lighting_scheme": "Bright Daylight",
+    "furniture_style": "Scandinavian",
+    "desk_type": "L-Shaped Desk",
+    "storage_solution": "Low Credenza",
+    "seating_area": "Reading Armchair",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Indoor Plants"
+   },
+   "style_note": {
+    "design style": "Biophilic Retreat: A nature-forward office that feels restorative, airy, and grounded.",
+    "target mood": "Restful Renewal: The room should feel healthy, soft, and supportive of slower focused work."
+   },
+   "reasons": {
+    "wall_color": "Warm white gives the plants and natural textures a clean backdrop while keeping the room bright.",
+    "feature_wall": "Wood slats add an organic architectural rhythm that strengthens the nature-inspired theme.",
+    "flooring_type": "Cork tiles feel earthy and soft underfoot, which suits a restorative office.",
+    "lighting_scheme": "Strong daylight is essential to a biophilic room and helps the plants and materials feel alive.",
+    "furniture_style": "Light wood and simple forms keep the room calm, natural, and understated.",
+    "desk_type": "An L-shaped desk gives room for spreading out while still feeling relaxed and ergonomic.",
+    "storage_solution": "A low credenza keeps storage low and unobtrusive so the natural materials remain the focus.",
+    "seating_area": "A comfortable armchair supports quiet pauses and makes the office feel restorative.",
+    "window_treatment": "Sheer curtains preserve daylight and maintain the soft, garden-like atmosphere.",
+    "decor_theme": "Lots of plants are the core decorative element of a biophilic office and make the room feel vibrant."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "office_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Blush Pink",
+    "feature_wall": "Fabric Panels",
+    "flooring_type": "Carpet Tiles",
+    "lighting_scheme": "Hidden Cove Glow",
+    "furniture_style": "Contemporary",
+    "desk_type": "Standing Desk",
+    "storage_solution": "Low Credenza",
+    "seating_area": "Lounge Sofa",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Abstract Paintings"
+   },
+   "style_note": {
+    "design style": "Boutique Creative: A stylish personal office with a gallery-like, design-forward personality.",
+    "target mood": "Playful Sophistication: The room should feel expressive, polished, and slightly unexpected."
+   },
+   "reasons": {
+    "wall_color": "Blush pink gives the room a soft but distinctive personality that suits a boutique creative space.",
+    "feature_wall": "Fabric panels add a crafted, fashion-forward texture that feels plush and editorial.",
+    "flooring_type": "Carpet tiles keep the room comfortable and practical while still feeling contemporary.",
+    "lighting_scheme": "Indirect cove lighting creates a flattering, gallery-like mood that feels modern and chic.",
+    "furniture_style": "Glossy white furniture with chrome accents keeps the room sleek and lets the color story stand out.",
+    "desk_type": "A standing desk suits a nimble, design-led workflow and keeps the room visually light.",
+    "storage_solution": "A low credenza provides clean storage that doesn't interrupt the room's composed, studio-like look.",
+    "seating_area": "A small lounge sofa adds comfort and a social edge, which suits a boutique creative office.",
+    "window_treatment": "Sheer curtains keep the light soft and airy, reinforcing the room's polished femininity.",
+    "decor_theme": "Abstract art adds the expressive, curated energy that makes the office feel like a private gallery."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_office_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-03",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

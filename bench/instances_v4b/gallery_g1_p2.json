@@ -1,0 +1,192 @@
+{
+ "instance_id": "gallery_g1_p2",
+ "room_type": "gallery",
+ "split": "test",
+ "profile_id": "gallery_g1",
+ "query": "Please make the gallery feel clean and composed, with the artwork clearly in charge and the rest of the room staying subtle. Something calm, precise, and easy to look at for a long time would be ideal.",
+ "persona": {
+  "name": "Sofia Haddad",
+  "age": 61,
+  "occupation": "Retired architect and museum volunteer guide",
+  "lifestyle": "She still sketches buildings for pleasure and spends several afternoons a week leading tours. Her days are measured and tidy, and she enjoys rooms that reward careful looking rather than casual browsing.",
+  "personality_traits": [
+   "disciplined",
+   "observant",
+   "low-key elegant"
+  ],
+  "living_situation": "She lives in a compact apartment with her cat and a library wall that takes up most of one room.",
+  "desires": [
+   "She likes a pale, clean room where the artwork takes center stage and the architecture stays quiet.",
+   "She is drawn to large canvases, cool light, and a floor that feels smooth and precise underfoot.",
+   "She prefers the furnishings to be minimal and the air of the room to stay uncluttered and calm."
+  ],
+  "dislikes": [
+   "She dislikes decorative excess and visual noise.",
+   "She avoids anything that feels overly dark, ornate, or old-fashioned.",
+   "She does not enjoy rooms packed with objects, trinkets, or richly patterned surfaces."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Sparse Single Row",
+  "art_type": "Abstract Paintings",
+  "wall_color": "Gallery White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Polished Concrete",
+  "display_fixtures": "White Plinths",
+  "seating_integration": "No Seating",
+  "furniture_arrangement": "Along the Walls",
+  "lighting_scheme": "Cool Bright Overhead",
+  "decor_theme": "No Decor"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I prefer a room that rewards careful looking: a few large works spaced widely in one row at eye level, each one a bright abstract on unframed canvas. The walls should be a clean, bright white, and the back wall should match them rather than acting like a feature. I want a smooth, slightly shiny grey concrete floor, white box plinths at different heights, and no seating so visitors remain alert. The fixtures should stay along the perimeter, leaving the center open and clear. Overhead, I want cool bluish-white ceiling spots that make everything legible, with no plants, sculptures, antiques, or screens interrupting the view.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2",
+   "v4_write_gallery_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "hanging_style": {
+     "pred": "Sparse Single Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 1.0,
+      "Salon Hang": 0.0,
+      "Symmetrical Grid": 0.0,
+      "Hung from Rail": 0.0
+     }
+    },
+    "art_type": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 1.0,
+      "Black-and-White Photographs": 0.0,
+      "Classical Paintings": 0.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Gallery White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 1.0,
+      "Terracotta": 0.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 1.0,
+      "Herringbone Parquet": 0.0,
+      "Large Format Tile": 0.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "White Plinths",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 1.0,
+      "Glass Vitrines": 0.0,
+      "Freestanding Partitions": 0.0
+     }
+    },
+    "seating_integration": {
+     "pred": "No Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 1.0,
+      "Simple Benches": 0.0,
+      "Lounge Sofas": 0.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Along the Walls",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 1.0,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Picture Lights in the Dark": 0.0,
+      "Cool Bright Overhead": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "No Decor",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 1.0,
+      "Floor Plants": 0.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2297
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Sofia values a pale, clean room with cool light, minimal furnishings, and strong focus on the artwork, all of which are central to this profile. Its bright white walls and sparse single-row hanging suit her disciplined, observant temperament better than any warmer or more historical scheme.",
+  "persona_index": 1,
+  "call": "v4_assign_gallery_c4"
+ }
+}

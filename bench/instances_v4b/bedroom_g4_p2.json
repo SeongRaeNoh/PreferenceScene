@@ -1,0 +1,199 @@
+{
+ "instance_id": "bedroom_g4_p2",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g4",
+ "query": "Please make the bedroom feel relaxed, layered, and full of warmth, like it’s been built up over time. A few natural materials, some color, and room for plants or keepsakes would be great.",
+ "persona": {
+  "name": "Rosa Alvarez",
+  "age": 61,
+  "occupation": "Secondary school counselor",
+  "lifestyle": "Rosa spends her days helping teenagers navigate stressful moments, so she values a home that feels generous, grounded, and welcoming. She cooks often, reads late, and likes a room that can hold both comfort and personality.",
+  "personality_traits": [
+   "nurturing",
+   "steady",
+   "reflective"
+  ],
+  "living_situation": "She lives with her partner in a bungalow that has been slowly filled with things from their travels and family life.",
+  "desires": [
+   "She wants a bedroom with warmth, texture, and a relaxed collected feel rather than a showroom look.",
+   "She likes natural materials, a little color, and a room that can support both plants and personal mementos.",
+   "She wants the room to feel easygoing and layered, as if it has grown over time instead of being staged overnight."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too hard-edged or emotionally cold.",
+   "She is not fond of blank, empty rooms that seem to have been stripped of personality.",
+   "She avoids interiors that are overly formal or glossy, because they feel less welcoming to her."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Terracotta",
+  "feature_wall": "Patterned Wallpaper",
+  "flooring_type": "Hardwood",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Patterned Quilt",
+  "storage_solution": "Open Bookshelves",
+  "furniture_layout": "Raised Platform",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Bamboo Roman Shades",
+  "decor_theme": "Indoor Jungle"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want my bedroom to feel generous and lived-in, with walls in a warm orange-brown clay colour and the back wall wrapped in bold repeating patterned wallpaper. Straight wooden floorboards would keep it grounded. I want a bed with a thick padded, fabric-covered headboard and frame, dressed in a quilt with a bold, many-coloured patchwork pattern. A tall open bookcase full of books and boxes should give the room character, and the bed and bedside tables should sit on a low wooden platform that steps up from the floor. In the evening I want amber light from the lamps, the window dark behind a woven bamboo shade folded up at the top, and plenty of large potted and hanging plants.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 1.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Patterned Wallpaper",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 1.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 1.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Patterned Quilt",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Open Bookshelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 1.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Raised Platform",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Indoor Jungle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2509
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Rosa wants a welcoming, collected room with texture, natural materials, and a lived-in feel rather than a showroom look. The boho mix of warm color, open shelving, plants, and relaxed layered styling suits her nurturing, family-centered sensibility.",
+  "persona_index": 7,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

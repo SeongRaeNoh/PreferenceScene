@@ -1,0 +1,548 @@
+{
+ "instance_id": "waiting_room_g2_p1",
+ "room_type": "waiting_room",
+ "split": "test",
+ "profile_id": "waiting_room_g2",
+ "query": "Please make it feel efficient and solid, with black steel furniture, dark grey walls, and a smooth concrete floor. I want the benches in straight rows facing the desk, bright cool lighting overhead, and a big screen where people can get the information they need right away.",
+ "persona": {
+  "name": "Marcus Steele",
+  "age": 39,
+  "occupation": "Operations supervisor for a regional courier company",
+  "lifestyle": "He spends most of the week on logistics, scheduling, and keeping people moving on time. Outside work he likes fixed routines, sturdy furniture, and tools that do their job without calling attention to themselves.",
+  "personality_traits": [
+   "direct",
+   "efficient",
+   "hard to rattle"
+  ],
+  "living_situation": "He lives with his partner in a renovated apartment near the freight rail line.",
+  "desires": [
+   "He wants a room that feels organized and businesslike, with black steel frames and dark rough wood tops that look ready for heavy use. Mid-to-dark grey woven seats would fit that practical feel well. The whole place should have a clear sense of direction, not a soft or decorative one.",
+   "He prefers a very dark grey wall color, almost black, because it gives the waiting room a focused urban edge. Bright cool overhead light should fill the space evenly so people can move through it without confusion. A smooth grey concrete floor would complete that durable, no-nonsense mood.",
+   "He likes the seating to be long backless benches in parallel rows facing the reception desk, since that reads as efficient and easy to navigate. Bold geometric wall graphics would give the room some energy without making it messy. A large wall-mounted information screen would also suit how he thinks about public spaces: clear, direct, and useful."
+  ],
+  "dislikes": [
+   "He dislikes fragile or overly decorative furniture that looks like it belongs in a showroom. Anything high-maintenance would feel wrong in a place that should handle traffic well. He also does not want soft romantic styling that ignores function.",
+   "He is irritated by cluttered layouts that slow people down or blur the path to the desk. Warm homey touches can make a public room feel less efficient than it should. He wants the space to work hard, not just look nice.",
+   "He does not want the room to feel flimsy or busy. Weak contrast and unclear circulation would bother him. The room should communicate efficiency from the moment someone walks in."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Charcoal",
+  "upholstery": "Slate Grey",
+  "seating_layout": "Bench Rows",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Cool Bright Overhead",
+  "wall_decoration": "Geometric Colour Blocks",
+  "accessory_theme": "Digital Info Screen",
+  "acoustic_treatment": "Wood Slats",
+  "window_treatment": "Venetian Blinds"
+ },
+ "revealed_attributes": [
+  "furniture_style",
+  "upholstery",
+  "seating_layout",
+  "lighting_scheme",
+  "wall_decoration",
+  "accessory_theme"
+ ],
+ "taste_narrative": "I like rooms that get straight to the point, and I want this waiting room to feel sturdy, focused, and efficient. Give me black steel frames with dark, rough wood tops on the chairs, tables, and desk, set against walls painted a very dark grey that nearly reads black. The seats should be mid-to-dark grey woven fabric, and the seating should be long backless benches in parallel rows facing reception. A smooth, slightly shiny grey concrete floor would suit me, along with bright cool bluish-white light from ceiling spotlights. I want bold geometric colour blocks on the back wall, a large wall-mounted screen for information, vertical wooden slats behind the desk, and horizontal metal blinds at the windows.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [],
+  "label_hits_narrative": [
+   {
+    "attribute": "wall_decoration",
+    "value": "Geometric Colour Blocks",
+    "match": "geometric colour blocks"
+   }
+  ],
+  "narrative_words": 118,
+  "query_sentences": 2,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 1.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "Bench Rows",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 0.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 0.0,
+      "Bench Rows": 1.0,
+      "L-Shaped Sofa Corner": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Terrazzo": 0.0,
+      "Large Ceramic Tiles": 0.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Large Pendants": 0.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 0.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 1.0,
+      "Living Green Wall": 0.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 0.0,
+      "Digital Info Screen": 1.0,
+      "Pottery & Books Shelf": 0.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 1.0,
+      "Plain Wall": 0.0,
+      "Cork Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2660
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "seating_layout": {
+     "pred": "Bench Rows",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2201
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_layout": {
+     "pred": "Bench Rows",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "acoustic_treatment": {
+     "pred": "Wood Slats",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "519dcdebf9d6af6f",
+   "answer": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "upholstery": "Slate Grey",
+    "seating_layout": "Bench Rows",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Cool Bright Overhead",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Digital Info Screen",
+    "acoustic_treatment": "Wood Slats",
+    "window_treatment": "Venetian Blinds"
+   },
+   "prompt_tokens": 1705,
+   "completion_tokens": 115
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_layout": {
+     "pred": "Bench Rows",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "c068635f83fdf031",
+   "answer": {
+    "furniture_style": "Industrial",
+    "upholstery": "Slate Grey",
+    "seating_layout": "Bench Rows",
+    "lighting_scheme": "Cool Bright Overhead",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Digital Info Screen"
+   },
+   "prompt_tokens": 1550,
+   "completion_tokens": 70
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_layout": {
+     "pred": "Bench Rows",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "acoustic_treatment": {
+     "pred": "Wood Slats",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "519dcdebf9d6af6f",
+   "answer": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "upholstery": "Slate Grey",
+    "seating_layout": "Bench Rows",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Cool Bright Overhead",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Digital Info Screen",
+    "acoustic_treatment": "Wood Slats",
+    "window_treatment": "Venetian Blinds"
+   },
+   "prompt_tokens": 1635,
+   "completion_tokens": 114
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_layout": {
+     "pred": "Bench Rows",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "c068635f83fdf031",
+   "answer": {
+    "furniture_style": "Industrial",
+    "upholstery": "Slate Grey",
+    "seating_layout": "Bench Rows",
+    "lighting_scheme": "Cool Bright Overhead",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Digital Info Screen"
+   },
+   "prompt_tokens": 1482,
+   "completion_tokens": 69
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 118,
+   "query_sentences": 2,
+   "narrative_for_current_persona": true,
+   "stated_n": 6,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Marcus is drawn to spaces that feel efficient, durable, and businesslike, and the industrial materials and strong lines of this profile fit that mindset well. The cool lighting, concrete floor, and clearly organized layout read as practical and hard-wearing rather than decorative.",
+  "persona_index": 2,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

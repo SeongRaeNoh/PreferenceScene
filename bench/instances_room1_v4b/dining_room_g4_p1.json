@@ -1,0 +1,201 @@
+{
+ "instance_id": "dining_room_g4_p1",
+ "room_type": "dining_room",
+ "split": "test",
+ "profile_id": "dining_room_g4",
+ "query": "Please create a dining room that feels composed and dignified, with a sense of tradition and comfort for family meals. I’d like it to feel settled, well-made, and suited to the character of the house.",
+ "persona": {
+  "name": "Graham Osei",
+  "age": 68,
+  "occupation": "Retired civil engineer and volunteer trustee at a local heritage society",
+  "lifestyle": "He keeps a measured routine, reads the newspaper with tea in the morning, and hosts his grown children for Sunday dinners. He enjoys craftsmanship, well-made furniture, and rooms that feel settled and dignified.",
+  "personality_traits": [
+   "steady",
+   "formal",
+   "patient"
+  ],
+  "living_situation": "He lives alone in a large townhouse that still has many original details.",
+  "desires": [
+   "He wants a dining room that feels composed, polished, and comfortable for family meals that matter.",
+   "He likes rich wood, a sense of symmetry, and enough warmth in the room to make it feel inviting rather than severe.",
+   "He would prefer a space that feels rooted in tradition without becoming stuffy or cold."
+  ],
+  "dislikes": [
+   "He dislikes cheap-looking pieces, casual clutter, and rooms that feel unfinished.",
+   "He is not fond of flashy novelty or interiors that ignore the character of the house.",
+   "He does not want a dining room that feels noisy, trendy, or too casual for guests."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Deep Green",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "lighting_scheme": "Statement Chandelier",
+  "furniture_style": "Traditional",
+  "table_shape": "Long Rectangular Table",
+  "seating_arrangement": "Chairs All Around",
+  "storage_solution": "Low Sideboard",
+  "window_treatment": "Heavy Velvet Drapes",
+  "table_setting": "White Tablecloth"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels settled and dignified, almost as if it has been well cared for over many years. The walls should be dark forest green, while the back wall is lined with raised wooden panels. I’d want the floor in a zigzag herringbone pattern, and in the evening one large chandelier with many glowing arms should hang low over the table while the windows stay dark. The furniture ought to be very dark, glossy wood with turned legs and moulded edges. I want a long, narrow rectangular table for eight, matching chairs on every side, a long low cabinet with closed doors against the wall, thick floor-length deep red curtains, and a plain white cloth draped over the whole table.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1",
+   "v4_write_dining_room_c2",
+   "v4_write_dining_room_c4"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_dining_room_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 1.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Statement Chandelier",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 1.0,
+      "Pendant Row": 0.0,
+      "Wall Sconces": 0.0,
+      "Warm Lamp Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 1.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "table_shape": {
+     "pred": "Long Rectangular Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 1.0,
+      "Oval Table": 0.0,
+      "Round Table": 0.0,
+      "Square Table": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Chairs All Around",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 1.0,
+      "Bench and Chairs": 0.0,
+      "Corner Banquette": 0.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 1.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 0.0,
+      "Wine Rack Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Heavy Velvet Drapes",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 1.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "table_setting": {
+     "pred": "White Tablecloth",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 0.0,
+      "White Tablecloth": 1.0,
+      "Full Place Settings": 0.0,
+      "Flower Centrepiece": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2613
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Graham prefers settled, dignified rooms with craftsmanship and a sense of tradition, so this heritage formal dining room is a natural fit. The dark green walls, wood panelling, and polished traditional furniture create the composed family setting he values.",
+  "persona_index": 6,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

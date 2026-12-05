@@ -1,0 +1,214 @@
+{
+  "scene_type": "gallery",
+  "version": "v3",
+  "attributes": {
+    "hanging_style": [
+      "Sparse Single Row",
+      "Salon Hang",
+      "Symmetrical Grid",
+      "Hung from Rail"
+    ],
+    "art_type": [
+      "Abstract Paintings",
+      "Black-and-White Photographs",
+      "Classical Paintings",
+      "Textile Hangings"
+    ],
+    "wall_color": [
+      "Gallery White",
+      "Terracotta",
+      "Deep Red",
+      "Navy Blue",
+      "Charcoal",
+      "Blush Pink"
+    ],
+    "feature_wall": [
+      "Plain Paint",
+      "Exposed Brick",
+      "Wood Panelling",
+      "Raw Concrete"
+    ],
+    "flooring_type": [
+      "Polished Concrete",
+      "Herringbone Parquet",
+      "Large Format Tile",
+      "Terrazzo"
+    ],
+    "display_fixtures": [
+      "White Plinths",
+      "Glass Vitrines",
+      "Freestanding Partitions"
+    ],
+    "seating_integration": [
+      "No Seating",
+      "Simple Benches",
+      "Lounge Sofas"
+    ],
+    "furniture_arrangement": [
+      "Along the Walls",
+      "One Central Group",
+      "Two Separate Groups"
+    ],
+    "lighting_scheme": [
+      "Bright Daylight",
+      "Warm Lamp Glow",
+      "Picture Lights in the Dark",
+      "Cool Bright Overhead"
+    ],
+    "decor_theme": [
+      "No Decor",
+      "Floor Plants",
+      "Floor Sculptures",
+      "Clock, Trunk & Globe",
+      "Video Screens"
+    ]
+  },
+  "descriptions": {
+    "hanging_style": {
+      "Sparse Single Row": "A few large works hang far apart in one row at eye level.",
+      "Salon Hang": "Dozens of works of mixed sizes cover the walls from low to high.",
+      "Symmetrical Grid": "Works of equal size hang in an even grid of rows and columns.",
+      "Hung from Rail": "Works hang on thin wires from a rail along the top of the wall."
+    },
+    "art_type": {
+      "Abstract Paintings": "Large, bright abstract paintings on unframed canvas.",
+      "Black-and-White Photographs": "Black-and-white photographs in thin black frames with white borders.",
+      "Classical Paintings": "Old-style portrait and landscape paintings in heavy gold frames.",
+      "Textile Hangings": "Large woven textile hangings with bold patterns, hung from wooden rods."
+    },
+    "wall_color": {
+      "Gallery White": "Where the walls are painted, they are a clean, bright white.",
+      "Terracotta": "Where the walls are painted, they are a warm orange-brown clay colour.",
+      "Deep Red": "Where the walls are painted, they are a deep crimson red.",
+      "Navy Blue": "Where the walls are painted, they are a dark navy blue.",
+      "Charcoal": "Where the walls are painted, they are a very dark grey, almost black.",
+      "Blush Pink": "Where the walls are painted, they are a pale, soft pink."
+    },
+    "feature_wall": {
+      "Plain Paint": "The back wall is painted like the other walls, with no special finish.",
+      "Exposed Brick": "The back wall is bare brick with visible mortar lines.",
+      "Wood Panelling": "The back wall is clad in wooden panels with visible grain.",
+      "Raw Concrete": "The back wall is bare cast concrete with visible formwork marks."
+    },
+    "flooring_type": {
+      "Polished Concrete": "A smooth, slightly shiny grey concrete floor.",
+      "Herringbone Parquet": "Wooden blocks laid in a zigzag herringbone pattern.",
+      "Large Format Tile": "Large plain light tiles with thin grout lines.",
+      "Terrazzo": "A polished floor with small coloured stone chips."
+    },
+    "display_fixtures": {
+      "White Plinths": "Objects are shown on white box plinths of different heights.",
+      "Glass Vitrines": "Objects are displayed inside glass cases on solid bases.",
+      "Freestanding Partitions": "Free-standing partition walls divide the floor and carry artworks."
+    },
+    "seating_integration": {
+      "No Seating": "No seats anywhere; visitors stand.",
+      "Simple Benches": "One or two plain backless benches.",
+      "Lounge Sofas": "A sofa and two armchairs with a low table."
+    },
+    "furniture_arrangement": {
+      "Along the Walls": "All fixtures and seats stand along the walls, leaving the middle of the floor empty.",
+      "One Central Group": "All display pieces (plinths, cases or partitions) and seats stand close together in one compact group in the middle of the room, with empty floor all around it.",
+      "Two Separate Groups": "The display pieces (plinths, cases or partitions) and seats form two groups far apart, one on each side of the room, with a wide empty aisle between them."
+    },
+    "lighting_scheme": {
+      "Bright Daylight": "Strong daylight streams through the window and fills the room; no lamps are lit.",
+      "Warm Lamp Glow": "Evening: amber floor lamps are the only light and the window is dark.",
+      "Picture Lights in the Dark": "The ceiling lights are off and each artwork is lit by its own small lamp.",
+      "Cool Bright Overhead": "Bright, cool bluish-white light from ceiling spotlights fills the room evenly."
+    },
+    "decor_theme": {
+      "No Decor": "There are no plants, sculptures, antiques or screens.",
+      "Floor Plants": "Several large potted plants stand on the floor.",
+      "Floor Sculptures": "Two or three large sculptures stand directly on the floor.",
+      "Clock, Trunk & Globe": "A grandfather clock, an old travel trunk and a large globe.",
+      "Video Screens": "Two large lit screens on the walls show bright images."
+    }
+  },
+  "definitions": {
+    "hanging_style": "How the artworks are arranged on the walls: how many, how close together and at what heights; not what the works are.",
+    "art_type": "What the artworks are and how they are framed; not how they are hung.",
+    "wall_color": "The paint colour of the walls (every wall except the feature wall when the feature wall has its own finish).",
+    "feature_wall": "The finish of the back wall, the wall opposite the entrance.",
+    "flooring_type": "The floor surface of the gallery.",
+    "display_fixtures": "The stands and cases on the floor that hold objects and art.",
+    "seating_integration": "The seats for visitors.",
+    "furniture_arrangement": "Where the display fixtures and seats stand on the floor.",
+    "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+    "decor_theme": "Decorative objects other than the wall artworks and the objects in the display fixtures: plants, floor sculptures, antiques and screens."
+  },
+  "groups": {
+    "hanging_style": "spatial",
+    "art_type": "accessories",
+    "wall_color": "envelope",
+    "feature_wall": "envelope",
+    "flooring_type": "envelope",
+    "display_fixtures": "furniture",
+    "seating_integration": "furniture",
+    "furniture_arrangement": "spatial",
+    "lighting_scheme": "lighting",
+    "decor_theme": "accessories"
+  },
+  "operators": {
+    "hanging_style": {
+      "Sparse Single Row": "4 large works, widely spaced on walls 2 and 3",
+      "Salon Hang": "20-26 works floor to ceiling on walls 2 and 3",
+      "Symmetrical Grid": "2 x 5 grid on wall 2 and 2 x 2 on wall 3, equal 0.85 x 0.68 m works, 0.35 m gaps, rows at z 1.1 and 2.13 m (T5g3)",
+      "Hung from Rail": "rail + wires (rooms6.rail_wires) on wall 2, works at varied heights"
+    },
+    "art_type": {
+      "Abstract Paintings": "procedural painting kinds abstract (stripes, mosaic, dots), canvas edge, no frame",
+      "Black-and-White Photographs": "procedural greyscale scenic prints, thin black frame + white mat",
+      "Classical Paintings": "procedural 'fresco'/'mural' scenic kinds with gilded frames; T5g4: gold plate that covered the canvas replaced by an inner fillet",
+      "Textile Hangings": "procedural woven pattern cloth panels with a rod, no frame"
+    },
+    "wall_color": {
+      "Gallery White": "wall paint #f4f3ef",
+      "Terracotta": "wall paint #b8653f",
+      "Deep Red": "wall paint #8c1c22",
+      "Navy Blue": "wall paint #22355c",
+      "Charcoal": "wall paint #3a3d42",
+      "Blush Pink": "wall paint #ebc6c2"
+    },
+    "feature_wall": {
+      "Plain Paint": "no skin on wall 2",
+      "Exposed Brick": "Bricks skin on wall 2",
+      "Wood Panelling": "Wood/Planks skin on wall 2",
+      "Raw Concrete": "Concrete skin on wall 2"
+    },
+    "flooring_type": {
+      "Polished Concrete": "v2",
+      "Herringbone Parquet": "v2",
+      "Large Format Tile": "v2",
+      "Terrazzo": "v2"
+    },
+    "display_fixtures": {
+      "White Plinths": "v2 plinths (4, 0.75-1.15 m)",
+      "Glass Vitrines": "v2 vitrines (3), lit inside",
+      "Freestanding Partitions": "v2 partitions (2 x 2.4 x 2.6 m)"
+    },
+    "seating_integration": {
+      "No Seating": "v2 none",
+      "Simple Benches": "v2 benches (JEV bench)",
+      "Lounge Sofas": "v2 pods (JEV sofa + armchairs)"
+    },
+    "furniture_arrangement": {
+      "Along the Walls": "v2 perimeter (walls 2 and 3)",
+      "One Central Group": "new (T5g4, replaces Central Row): every piece touching its neighbour in one mass around (4.1, 3.3) (gallery3.center_slots)",
+      "Two Separate Groups": "new (T5g4, replaces Scattered Clusters, v2 zoned): group at the front-left around (2.35, 2.0), group at the back-right around (5.95, 4.45), empty aisle along the lens axis (gallery3.two_slots)"
+    },
+    "lighting_scheme": {
+      "Bright Daylight": "day: window 400 W, sheer off",
+      "Warm Lamp Glow": "night: 4 floor lamps 1.83 m (3 inside the eye view: back-left corner, wall 3 near it, wall-2 right end), amber tube shades with emitters inside (light in cones, 2400 K), stronger than the 80 W ceiling fill; 2.1 EV darker than T5g2 (T5g3); T5g4: ev -3.0, fill 2600 K, pool_s 1800, shade_s 6.0",
+      "Picture Lights in the Dark": "night: ceiling ~0, picture lights over every work",
+      "Cool Bright Overhead": "downlights 6000 K, high power"
+    },
+    "decor_theme": {
+      "No Decor": "no decor",
+      "Floor Plants": "6-8 floor plants 1.2-2.0 m on walls 2/3",
+      "Floor Sculptures": "2-3 catalogue sculptures 0.9-2.3 m",
+      "Clock, Trunk & Globe": "grandfather clock + trunk + floor globe on wall 3",
+      "Video Screens": "2 procedural lit screens 1.5 x 0.86 m on walls 2/3; emission 2.0 in daylight, 0.9 otherwise (T5g3); T5g4: wall-3 screen 1.2 x 0.9 m at y 0.75-1.95, play symbol and progress bar on both screens, strength 7.0 under Warm Lamp Glow"
+    }
+  }
+}

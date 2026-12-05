@@ -1,0 +1,199 @@
+{
+ "instance_id": "kitchen_g8_p2",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g8",
+ "query": "Please make the kitchen feel serene and easy to maintain, with a clear work surface and very little visual clutter. I want it to feel open and calm enough to reset in after a long day.",
+ "persona": {
+  "name": "Amara Ndlovu",
+  "age": 27,
+  "occupation": "Software engineer",
+  "lifestyle": "She works from home several days a week and uses cooking as a way to get away from screens. She likes routines that are simple and restorative: tea in the morning, a clean kitchen at night, and one good meal a day when she can manage it. Her taste leans modern and calm, with a preference for things that are easy to maintain.",
+  "personality_traits": [
+   "focused",
+   "minimal",
+   "reflective"
+  ],
+  "living_situation": "She rents a small apartment by herself and keeps the kitchen extremely organized.",
+  "desires": [
+   "She wants a serene kitchen that feels open, uncluttered, and easy to use.",
+   "She prefers subtle natural finishes, a clear work surface, and very little visual distraction.",
+   "She likes a room that supports focused cooking and quiet evenings."
+  ],
+  "dislikes": [
+   "She dislikes busy patterns and anything that makes the room feel crowded.",
+   "She avoids decorative excess and objects that have no purpose.",
+   "She does not enjoy kitchens that feel loud, overstyled, or hard to keep tidy."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "Light Oak",
+  "upper_cabinets": "No Upper Storage",
+  "countertop_material": "Natural Marble",
+  "backsplash_type": "Full Slab Extension",
+  "wall_color": "Warm White",
+  "flooring_type": "Wide Plank Wood",
+  "spatial_layout": "Straight Single-Wall",
+  "lighting_scheme": "Bright Daylight",
+  "dining_seating": "No Seating",
+  "decor_theme": "Bare Counters"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a kitchen that helps me reset after work: cabinet doors in pale natural oak with the grain showing, and the wall above the counters kept completely bare. The counters should be veined marble, with that same stone running up the wall behind them, and the surrounding walls a soft ivory tone. I want wide, straight wooden floorboards, and I want every counter and appliance arranged along one wall so the space stays simple to clean. Strong sun should fill the room, with no lamps lit, no seating anywhere, and nothing left on the counters or on the walls. It should feel calm, modern, and easy to maintain.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2",
+   "v4_narratives_kitchen_c3"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_kitchen_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "Light Oak",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White": 0.0,
+      "Light Oak": 1.0,
+      "Sage Green": 0.0,
+      "Navy Blue": 0.0,
+      "Matte Black": 0.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Closed Wall Cabinets": 0.01,
+      "Glass-Front Cabinets": 0.0,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 0.99
+     }
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 0.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 1.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 1.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 0.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 1.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "Straight Single-Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 0.0,
+      "L-Shape Corner": 0.0,
+      "Straight Single-Wall": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 0.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "No Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 0.0,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 0.0,
+      "No Seating": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 1.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2408
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Amara wants an open, uncluttered kitchen with very little distraction, and this serene minimalist profile fits that perfectly. The clean lines, natural finishes, and stripped-back styling support her focused, low-maintenance routine.",
+  "persona_index": 15,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

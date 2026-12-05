@@ -1,0 +1,195 @@
+{
+ "instance_id": "bedroom_g8_p1",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g8",
+ "query": "I’d like the bedroom to have a traditional, settled feel, with a touch of quiet luxury. Rich colors, balanced symmetry, and a few framed pieces would suit it well.",
+ "persona": {
+  "name": "Helena Voss",
+  "age": 68,
+  "occupation": "Antiques dealer",
+  "lifestyle": "Helena has spent decades developing an eye for craftsmanship, history, and quiet luxury. She reads catalogues, restores small objects, and likes a bedroom that feels settled and dignified.",
+  "personality_traits": [
+   "discerning",
+   "formal",
+   "knowledgeable"
+  ],
+  "living_situation": "She lives in a townhouse filled with heirlooms and carefully chosen furniture that she has gathered over time.",
+  "desires": [
+   "She wants a bedroom with a traditional, layered feel and a sense of enduring elegance.",
+   "She likes rich color, careful symmetry, and framed works that give the room a cultured mood.",
+   "She prefers a bedroom that feels formal but comfortable, like a private room in a well-kept old house."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Deep Green",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "bed_frame_material": "Solid Wood",
+  "bedding": "Slate Grey",
+  "storage_solution": "Freestanding Dresser",
+  "furniture_layout": "Centred Symmetrical",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Gallery Wall"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I prefer a room with settled dignity, so I want the walls in a dark forest green and the back wall clad in vertical wooden boards. Wooden blocks laid in a zigzag herringbone pattern would give the floor proper character. I want a bed with a visible wooden frame and a wooden headboard, dressed in mid-to-dark grey duvet and pillows, and a waist-high chest of drawers against the wall. The bed should be centred on the back wall with matching bedside tables and lamps on both sides. In the evening, the bedside lamps should glow amber while the window stays dark behind louvred shutter panels with angled slats, and I want many framed pictures hung close together on the back wall.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 1.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 1.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Solid Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 1.0,
+      "Upholstered Fabric": 0.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 1.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 1.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Centred Symmetrical",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 1.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Gallery Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 1.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2504
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Helena’s eye for craftsmanship, tradition, and quiet luxury makes this classic heritage room a very strong match. The deep green walls, parquet floor, wood panelling, and gallery wall create the layered, dignified atmosphere she would appreciate.",
+  "persona_index": 14,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

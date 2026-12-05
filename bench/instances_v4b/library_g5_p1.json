@@ -1,0 +1,201 @@
+{
+ "instance_id": "library_g5_p1",
+ "room_type": "library",
+ "split": "test",
+ "profile_id": "library_g5",
+ "query": "Please design a library with a clear layout, clean lines, and a quiet palette so it stays visually calm. I’d like a long work surface, full-height storage, and lighting that keeps everything easy to read and organize.",
+ "persona": {
+  "name": "Priya Menon",
+  "age": 30,
+  "occupation": "Data analyst for a transportation agency",
+  "lifestyle": "She keeps an efficient schedule, meal-preps on Sundays, and likes to end the workday with a long walk. Her apartment is streamlined and organized, with every object having a place. She is friendly but not especially gushy, and she likes spaces that help her think clearly.",
+  "personality_traits": [
+   "orderly",
+   "focused",
+   "calm"
+  ],
+  "living_situation": "She lives alone in a compact city flat and uses one room as a study and reading area.",
+  "desires": [
+   "She wants a room with clean lines, a clear layout, and a restrained palette that stays visually quiet.",
+   "She likes a long communal table for spreading out papers, full-height storage, and soft indirect lighting.",
+   "She enjoys abstract art and a sense of precision more than any decorative flourish."
+  ],
+  "dislikes": [
+   "She dislikes ornate trim, visual clutter, and rooms that feel overdesigned.",
+   "She does not like warm, heavy interiors that make her feel slowed down instead of focused.",
+   "She avoids spaces that are too busy, too sentimental, or too soft around the edges."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Contemporary",
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Polished Concrete",
+  "upholstery": "Slate Grey",
+  "shelving_configuration": "Floor-to-Ceiling Built-ins",
+  "seating_arrangement": "Lounge Groups",
+  "workspace_integration": "Long Shared Table",
+  "lighting_scheme": "Hidden Cove Glow",
+  "decor_theme": "Abstract Paintings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that is clean, efficient, and easy to reset: glossy white furniture with chrome legs and glass tabletops in flat, plain shapes; walls in a soft greyed blue; and the back wall painted the same as the rest. The floor should be smooth concrete with a soft sheen, with mid-to-dark grey woven fabric seats. I want full-height built-in shelving with a rolling ladder, sofas and armchairs grouped into two separate lounge areas, and a long table with six chairs around it. Soft light should come from hidden strips near the ceiling while the windows stay dark, and the walls can hold large abstract canvases.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_library_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 0.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 0.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 1.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 1.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Floor-to-Ceiling Built-ins",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 1.0,
+      "Freestanding Bookcases": 0.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Lounge Groups",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 1.0,
+      "Reading Corner": 0.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "Long Shared Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 0.0,
+      "Long Shared Table": 1.0,
+      "Study Carrels": 0.0,
+      "No Desk": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Lit Bookshelves": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 0.0,
+      "Indoor Plants": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 1.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2569
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Priya prefers clean lines, a restrained palette, and a layout that stays visually quiet while supporting focused work. The minimal academic profile’s full-height storage, long shared table, abstract art, and cool concentration are an excellent fit for her orderly habits.",
+  "persona_index": 8,
+  "call": "v4_assign_library_c2"
+ }
+}

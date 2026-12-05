@@ -1,0 +1,514 @@
+{
+ "instance_id": "gallery_g8_p1",
+ "room_type": "gallery",
+ "split": "test",
+ "profile_id": "gallery_g8",
+ "query": "I want the canvases in a clean grid, large and unframed, with the walls in a very dark grey and the back wall left as raw concrete. Two lit screens would push the whole room into that nighttime, cinematic feeling I like.",
+ "persona": {
+  "name": "Tessa Imani",
+  "age": 31,
+  "occupation": "Fashion photographer and DJ",
+  "lifestyle": "She splits her time between shoots, late-night sets, and editing in her studio. She likes spaces that can handle a dramatic mood and still feel stylish the next morning.",
+  "personality_traits": [
+   "confident",
+   "expressive",
+   "stylish"
+  ],
+  "living_situation": "She lives in an old warehouse loft with high windows and exposed structure.",
+  "desires": [
+   "She wants a room with a cinematic edge, strong contrast, and a little theatrical tension.",
+   "She likes bold canvases, a darker envelope, and lighting that makes the art feel electric after sunset.",
+   "She enjoys a room that feels immersive and contemporary rather than polite."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too meek, too conventional, or too neutral.",
+   "She avoids soft decorative styles that drain the energy from the space.",
+   "She is not fond of interiors that feel old-fashioned or overly cozy."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Symmetrical Grid",
+  "art_type": "Abstract Paintings",
+  "wall_color": "Charcoal",
+  "feature_wall": "Raw Concrete",
+  "flooring_type": "Terrazzo",
+  "display_fixtures": "Freestanding Partitions",
+  "seating_integration": "Lounge Sofas",
+  "furniture_arrangement": "Two Separate Groups",
+  "lighting_scheme": "Picture Lights in the Dark",
+  "decor_theme": "Video Screens"
+ },
+ "revealed_attributes": [
+  "hanging_style",
+  "art_type",
+  "wall_color",
+  "feature_wall",
+  "decor_theme"
+ ],
+ "taste_narrative": "I want the room to feel dramatic and electric, like a shoot after dark but still polished in the morning. The works should be equal-sized and arranged in a grid of rows and columns, and they should be large bright abstracts on unframed canvas. I like very dark grey walls, almost black, with a back wall of raw cast concrete and visible formwork marks. A polished floor with small coloured stone chips would give the right sheen, along with free-standing partition walls and a sofa plus two armchairs with a low table. The furnishings should form two distant groups with a wide empty aisle between them. The ceiling lights should be off, each artwork lit by its own small lamp, and two large lit screens on the walls should show bright images.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "feature_wall",
+    "value": "Raw Concrete",
+    "match": "raw concrete"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 132,
+  "query_sentences": 2,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 0.0,
+      "Symmetrical Grid": 1.0,
+      "Hung from Rail": 0.0
+     }
+    },
+    "art_type": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 1.0,
+      "Black-and-White Photographs": 0.0,
+      "Classical Paintings": 0.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 0.0,
+      "Terracotta": 0.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 0.0,
+      "Raw Concrete": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Large Format Tile": 0.0,
+      "Terrazzo": 1.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "Freestanding Partitions",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 0.0,
+      "Glass Vitrines": 0.0,
+      "Freestanding Partitions": 1.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Lounge Sofas",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 0.0,
+      "Lounge Sofas": 1.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Two Separate Groups",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 0.0,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Picture Lights in the Dark",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Picture Lights in the Dark": 1.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Video Screens",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 0.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Video Screens": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2316
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "art_type": {
+     "pred": "Abstract Paintings",
+     "p_true": 0.97,
+     "correct": true,
+     "confidence": 0.96
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Video Screens",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1621
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "art_type": {
+     "pred": "Abstract Paintings",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "display_fixtures": {
+     "pred": "Freestanding Partitions",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_integration": {
+     "pred": "Lounge Sofas",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_arrangement": {
+     "pred": "Two Separate Groups",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Picture Lights in the Dark",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Video Screens",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "9d921f4defda9bf2",
+   "answer": {
+    "hanging_style": "Symmetrical Grid",
+    "art_type": "Abstract Paintings",
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Terrazzo",
+    "display_fixtures": "Freestanding Partitions",
+    "seating_integration": "Lounge Sofas",
+    "furniture_arrangement": "Two Separate Groups",
+    "lighting_scheme": "Picture Lights in the Dark",
+    "decor_theme": "Video Screens"
+   },
+   "prompt_tokens": 1522,
+   "completion_tokens": 112
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "art_type": {
+     "pred": "Abstract Paintings",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Video Screens",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "b4eb7563ea981866",
+   "answer": {
+    "hanging_style": "Symmetrical Grid",
+    "art_type": "Abstract Paintings",
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "decor_theme": "Video Screens"
+   },
+   "prompt_tokens": 1106,
+   "completion_tokens": 52
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "art_type": {
+     "pred": "Abstract Paintings",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "display_fixtures": {
+     "pred": "Freestanding Partitions",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_integration": {
+     "pred": "Lounge Sofas",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_arrangement": {
+     "pred": "Two Separate Groups",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Picture Lights in the Dark",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Video Screens",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "9d921f4defda9bf2",
+   "answer": {
+    "hanging_style": "Symmetrical Grid",
+    "art_type": "Abstract Paintings",
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Terrazzo",
+    "display_fixtures": "Freestanding Partitions",
+    "seating_integration": "Lounge Sofas",
+    "furniture_arrangement": "Two Separate Groups",
+    "lighting_scheme": "Picture Lights in the Dark",
+    "decor_theme": "Video Screens"
+   },
+   "prompt_tokens": 1463,
+   "completion_tokens": 111
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "art_type": {
+     "pred": "Abstract Paintings",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Video Screens",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "b4eb7563ea981866",
+   "answer": {
+    "hanging_style": "Symmetrical Grid",
+    "art_type": "Abstract Paintings",
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "decor_theme": "Video Screens"
+   },
+   "prompt_tokens": 1046,
+   "completion_tokens": 51
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 132,
+   "query_sentences": 2,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Tessa wants a cinematic, dramatic room with strong contrast and an immersive contemporary mood, which is exactly what this profile delivers. Its dark envelope, bold abstract works, and theatrical lighting match her stylish, expressive energy.",
+  "persona_index": 14,
+  "call": "v4_assign_gallery_c4"
+ }
+}

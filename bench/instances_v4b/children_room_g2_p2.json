@@ -1,0 +1,196 @@
+{
+ "instance_id": "children_room_g2_p2",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g2",
+ "query": "I want a children’s room with a bold, playful look that still feels put together. Please give it a strong visual idea, room for art and games, and storage that makes cleanup easy.",
+ "persona": {
+  "name": "Lucas Almeida",
+  "age": 38,
+  "occupation": "Freelance illustrator and father of twin boys",
+  "lifestyle": "He works from home sketching book covers and magazine art, so he is used to bright ideas and a lot of visual stimulation. He is playful with his children after dinner, but he still needs the house to feel organized enough for deadlines and bedtime.",
+  "personality_traits": [
+   "inventive",
+   "patient",
+   "playful"
+  ],
+  "living_situation": "He lives in a family apartment with his husband and their five-year-old twins.",
+  "desires": [
+   "He wants the room to feel bold, graphic, and fun, with strong color, large visual motifs, and furniture that can stand up to rough-and-tumble play. A two-tier sleeping setup with a ladder would suit his twins, and he would like a low hanging lamp that feels theatrical without being fussy. He also wants art supplies close at hand and plenty of bins for easy cleanup.",
+   "He likes rooms that look cheerful in photographs and still feel comfortable at night. He would rather have a few strong ideas than a room filled with random little decorations. The space should feel like it belongs to active children who love drawing and games.",
+   "He is happy with a room that feels spirited and a bit theatrical, as long as it is still practical.",
+   ""
+  ],
+  "dislikes": [
+   "He dislikes dull, colorless rooms that feel like they were designed for adults only. He also dislikes clutter that has no system, because twins generate enough mess on their own. A room with no sense of fun would feel lifeless to him."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Geometric Shapes",
+  "wall_color": "Sky Blue",
+  "flooring_type": "Foam Play Mats",
+  "bed_type": "Bunk Bed",
+  "furniture_finish": "Bright Primary Colours",
+  "storage_solution": "Cubby Grid",
+  "activity_zone": "Art & Craft Corner",
+  "lighting_scheme": "Playful Pendant",
+  "window_treatment": "Patterned Curtains",
+  "decor_theme": "Plush Toys"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "My boys would thrive in a room that feels lively and full of colour, but still tidy enough for real life. I want the long side wall painted with big coloured triangles and squares, the other walls in a clear pale blue, and the whole floor covered in bright interlocking foam squares in several colours. Two beds stacked with a ladder would work beautifully, especially with furniture painted in red, yellow, and blue. I like a grid of square cubbies with coloured fabric bins, plus an easel and a small table with art supplies. A large colourful pendant lamp should hang low in the middle, with bold printed curtains and plenty of large soft toys on the bed and floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6",
+   "v4_write_children_room_c8"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Geometric Shapes",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 1.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Foam Play Mats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 1.0
+     }
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 1.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 1.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 1.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 1.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 1.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2355
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Lucas likes bold, graphic rooms with strong color, visual energy, and practical storage for active kids. The bunk bed, bright primary furniture, craft corner, and expressive, playful atmosphere of g2 fit his twins and his illustrator eye best.",
+  "persona_index": 3,
+  "call": "v4_assign_children_room_c2"
+ }
+}

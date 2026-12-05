@@ -1,0 +1,325 @@
+{
+ "scene_type": "living_room",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "living_room_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Scandinavian",
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring": "Wide Plank Hardwood",
+    "upholstery": "Oatmeal Linen",
+    "seating_config": "Sofa & Accent Chairs",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Gallery Wall"
+   },
+   "style_note": {
+    "design style": "Soft Nordic: An airy, uncluttered living room with pale wood and soft textiles that feels welcoming without visual noise.",
+    "target mood": "Calm Hygge: It should feel bright, warm, and quietly restorative for everyday lounging and conversation."
+   },
+   "reasons": {
+    "furniture_style": "The pale blond wood and slim legs keep the room light and airy, which suits a soft Nordic look.",
+    "wall_color": "A soft warm white makes the room feel open and gentle, reinforcing the calm hygge mood.",
+    "feature_wall": "Leaving the back wall plain keeps the space serene and uncluttered, which matches this restrained style.",
+    "flooring": "Wide wooden boards add warmth and natural texture, helping the room feel grounded but still bright.",
+    "upholstery": "Light beige linen keeps the seating relaxed and tactile, which fits the understated comfort of the scheme.",
+    "seating_config": "A sofa with two chairs creates an easy, sociable arrangement without making the room feel heavy.",
+    "layout_type": "Facing the seats inward encourages relaxed conversation, which suits a cozy living room meant for gathering.",
+    "lighting_scheme": "Amber lamp light softens the pale palette and makes the room feel intimate in the evening.",
+    "window_treatment": "Thin white sheers let in daylight while preserving the room's light, breezy character.",
+    "decor_theme": "A close-knit wall of framed art adds personality without breaking the room's calm, curated simplicity."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "living_room_g2",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring": "Polished Concrete",
+    "upholstery": "Slate Grey",
+    "seating_config": "Large U-Sectional",
+    "layout_type": "TV-Facing",
+    "lighting_scheme": "Cool Bright Overhead",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Collector Shelves"
+   },
+   "style_note": {
+    "design style": "Loft Utility: An exposed city-loft living room with rugged finishes, strong lines, and a practical edge.",
+    "target mood": "Urban Energy: The room should feel grounded, efficient, and slightly edgy while still being comfortable to use every day."
+   },
+   "reasons": {
+    "furniture_style": "Black steel frames and dark wood tops give the room the raw, structural character that defines an industrial loft.",
+    "wall_color": "Charcoal walls intensify the moody loft atmosphere and make the metal and wood details feel more dramatic.",
+    "feature_wall": "Bare brick adds authentic loft texture and reinforces the room's urban, converted-warehouse feel.",
+    "flooring": "A smooth concrete floor keeps the room utilitarian and visually cohesive with the industrial shell.",
+    "upholstery": "Mid-to-dark grey fabric blends with the hard materials and keeps the seating understated and masculine.",
+    "seating_config": "A large U-shaped sofa anchors a media-focused loft and provides plenty of seating in one bold piece.",
+    "layout_type": "Orienting the seating toward the TV makes the room feel like a practical urban lounge for relaxed nights in.",
+    "lighting_scheme": "Even bluish-white overhead light suits the hard surfaces and gives the room a crisp, functional finish.",
+    "window_treatment": "Metal blinds echo the industrial materials and keep the windows looking sharp and urban.",
+    "decor_theme": "Shelves filled with books and objects add lived-in personality without softening the room's loft character too much."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "living_room_g3",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "furniture_style": "Mid-Century Modern",
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Slats",
+    "flooring": "Herringbone Parquet",
+    "upholstery": "Mustard Yellow",
+    "seating_config": "Classic 3-Piece Set",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Large Pendant",
+    "window_treatment": "Bamboo Roman Shades",
+    "decor_theme": "Statement Pieces"
+   },
+   "style_note": {
+    "design style": "Retro Sunroom: A walnut-rich mid-century living room with vintage geometry and a cheerful, collected 1960s sensibility.",
+    "target mood": "Optimistic Vintage: It should feel lively, sunny, and polished, like a stylish home that still invites people to sit and stay."
+   },
+   "reasons": {
+    "furniture_style": "Warm walnut furniture with tapered legs is the classic backbone of a mid-century room.",
+    "wall_color": "The soft greyish blue background sets off the walnut and keeps the room feeling fresh rather than heavy.",
+    "feature_wall": "Vertical wood slats add period texture and a subtle architectural nod that suits the retro mood.",
+    "flooring": "The zigzag wood floor pattern brings a tailored, vintage polish that feels right for this style.",
+    "upholstery": "Golden yellow upholstery gives the room a bright retro punch that pairs well with walnut and blue.",
+    "seating_config": "A sofa, loveseat, and armchair create the kind of balanced seating grouping often seen in mid-century interiors.",
+    "layout_type": "A centered conversation setup feels social and timeless, which suits the retro entertaining mood.",
+    "lighting_scheme": "A single statement pendant is a classic mid-century gesture and gives the room a sculptural focal point.",
+    "window_treatment": "Woven shades add a warm natural note and echo the era's love of organic materials.",
+    "decor_theme": "One large artwork and a vase keep the room curated and bold without cluttering its clean lines."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "living_room_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Traditional",
+    "wall_color": "Warm White",
+    "feature_wall": "Patterned Wallpaper",
+    "flooring": "Wall-to-Wall Carpet",
+    "upholstery": "Navy Blue",
+    "seating_config": "Classic 3-Piece Set",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Heavy Velvet Drapes",
+    "decor_theme": "Collector Shelves"
+   },
+   "style_note": {
+    "design style": "Heritage Formal: A classic, richly detailed living room with dark wood, tailored upholstery, and a traditional sense of order.",
+    "target mood": "Elegant Calm: The room should feel dignified, composed, and comfortable for long conversations and quiet evenings."
+   },
+   "reasons": {
+    "furniture_style": "Very dark glossy wood with turned legs gives the room the weight and refinement expected in a traditional interior.",
+    "wall_color": "Warm white walls keep the room bright enough to balance the dark wood and formal furnishings.",
+    "feature_wall": "A patterned back wall adds a classic decorative layer that feels appropriate in a heritage-style room.",
+    "flooring": "Soft full-room carpet brings formality and comfort, which helps the space feel composed and stately.",
+    "upholstery": "Deep navy fabric is sober and elegant, complementing the rich wood without competing with it.",
+    "seating_config": "A sofa, loveseat, and armchair create the balanced, formal seating arrangement this style calls for.",
+    "layout_type": "An inward-facing seating plan supports gracious conversation and suits a traditional entertaining room.",
+    "lighting_scheme": "Amber lamplight softens the darker materials and gives the room a refined evening atmosphere.",
+    "window_treatment": "Floor-length velvet drapes add ceremonial weight and reinforce the room's formal character.",
+    "decor_theme": "Shelves of books and objects feel cultivated and traditional, adding depth without disrupting the room's symmetry."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "living_room_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Rattan & Cane",
+    "wall_color": "Terracotta",
+    "feature_wall": "Wood Slats",
+    "flooring": "Wide Plank Hardwood",
+    "upholstery": "Oatmeal Linen",
+    "seating_config": "Paired Loveseats",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Bamboo Roman Shades",
+    "decor_theme": "Indoor Jungle"
+   },
+   "style_note": {
+    "design style": "Coastal Boho: A light woven living room with natural textures and an easygoing indoor-outdoor feel.",
+    "target mood": "Sunlit Relaxation: It should feel relaxed, fresh, and a little tropical, like a laid-back getaway at home."
+   },
+   "reasons": {
+    "furniture_style": "Light woven furniture is the foundation of a breezy boho room and immediately signals relaxed natural style.",
+    "wall_color": "The warm clay wall colour brings earthy warmth that pairs naturally with cane and plants.",
+    "feature_wall": "Vertical wood slats add another organic layer and make the room feel handmade and sun-warmed.",
+    "flooring": "Simple wood boards keep the base natural and warm, supporting the easy coastal-boho mood.",
+    "upholstery": "Light linen upholstery feels breathable and casual, which suits the relaxed woven furniture.",
+    "seating_config": "Two small loveseats make the room feel informal and conversational, while still keeping the look soft and approachable.",
+    "layout_type": "A centered seating arrangement supports relaxed chat and makes the room feel welcoming and intimate.",
+    "lighting_scheme": "Soft amber lamp light enhances the earthy palette and gives the room a cozy evening glow.",
+    "window_treatment": "Woven shades repeat the natural texture language and suit the sunlit, boho atmosphere.",
+    "decor_theme": "Lush plants complete the tropical, lived-in feeling and make the natural materials feel even more vibrant."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "living_room_g6",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Contemporary",
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "flooring": "Large Format Tile",
+    "upholstery": "Slate Grey",
+    "seating_config": "Large U-Sectional",
+    "layout_type": "TV-Facing",
+    "lighting_scheme": "Hidden Cove Glow",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "City Minimal: A crisp contemporary living room with clean lines, glossy finishes, and a deliberately edited look.",
+    "target mood": "Cool Sophistication: The room should feel streamlined, polished, and quietly luxurious rather than decorative."
+   },
+   "reasons": {
+    "furniture_style": "Glossy white pieces with chrome legs and glass tops create the sleek, precise look this style depends on.",
+    "wall_color": "Charcoal walls make the chrome and white surfaces pop while giving the room a modern, high-end edge.",
+    "feature_wall": "A concrete back wall adds a cool architectural surface that fits the room's minimal, urban attitude.",
+    "flooring": "Large plain tiles keep the floor clean and uninterrupted, which strengthens the room's polished modernity.",
+    "upholstery": "Grey upholstery keeps the palette restrained and allows the glossy furniture and walls to stay the focus.",
+    "seating_config": "A single large sectional gives the room a strong, contemporary silhouette and suits a media-lounge setup.",
+    "layout_type": "Facing the seating toward the television makes the room feel efficient and aligned with a modern home theater mood.",
+    "lighting_scheme": "Soft concealed lighting gives the room a sleek, architectural atmosphere without adding visual clutter.",
+    "window_treatment": "Metal blinds complement the hard-edged finishes and keep the windows looking sharp and minimal.",
+    "decor_theme": "Leaving surfaces clear preserves the edited, gallery-like calm that this contemporary room needs."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "living_room_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Scandinavian",
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Slats",
+    "flooring": "Wall-to-Wall Carpet",
+    "upholstery": "Slate Grey",
+    "seating_config": "Bench & Ottoman Cluster",
+    "layout_type": "Wall-Lined",
+    "lighting_scheme": "Hidden Cove Glow",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Quiet Nordic: A pared-back Scandinavian living room that relies on restraint, texture, and a softly layered sense of calm.",
+    "target mood": "Serene Minimalism: It should feel restful, practical, and almost meditative, with nothing unnecessary in view."
+   },
+   "reasons": {
+    "furniture_style": "The pale wood and slim, rounded legs keep the room light and disciplined, which suits a minimalist Nordic scheme.",
+    "wall_color": "The soft grey-blue wall colour adds quiet personality while staying muted enough for a serene room.",
+    "feature_wall": "A slatted back wall introduces subtle texture without breaking the room's calm, orderly feel.",
+    "flooring": "A plain carpet softens the space and helps create the hushed, cocoon-like atmosphere this profile wants.",
+    "upholstery": "Grey fabric feels restrained and practical, which matches the room's stripped-back Scandinavian character.",
+    "seating_config": "Backless pieces keep the room visually light and flexible, which is ideal for a very minimal layout.",
+    "layout_type": "Placing the seating against the walls preserves open floor space and reinforces the room's uncluttered calm.",
+    "lighting_scheme": "Subtle concealed light gives the room a soft, indirect ambience that feels peaceful rather than showy.",
+    "window_treatment": "White louvred shutters add crisp control of daylight and suit the restrained Nordic aesthetic.",
+    "decor_theme": "No ornaments or art keeps the room visually quiet and supports the meditative minimal mood."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "living_room_g8",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "furniture_style": "Contemporary",
+    "wall_color": "Blush Pink",
+    "feature_wall": "Patterned Wallpaper",
+    "flooring": "Large Patterned Rug",
+    "upholstery": "Mustard Yellow",
+    "seating_config": "Sofa & Accent Chairs",
+    "layout_type": "Lounge + Dining",
+    "lighting_scheme": "Large Pendant",
+    "window_treatment": "Linen Side Panels",
+    "decor_theme": "Gallery Wall"
+   },
+   "style_note": {
+    "design style": "Eclectic Showroom: A bold, design-forward living room that mixes glossy surfaces, graphic pattern, and a little glamour.",
+    "target mood": "Playful Drama: The room should feel lively, expressive, and suited to entertaining with a strong point of view."
+   },
+   "reasons": {
+    "furniture_style": "Glossy white furniture with chrome legs keeps the room sleek so the bolder colours and patterns can stand out.",
+    "wall_color": "Pale pink walls add a playful, flattering warmth that supports the room's expressive character.",
+    "feature_wall": "A bold patterned back wall gives the room its dramatic focal point and makes the space feel intentionally styled.",
+    "flooring": "A large graphic rug adds visual energy and ties the eclectic palette together in one statement layer.",
+    "upholstery": "Bright golden upholstery injects optimism and contrast, which keeps the room lively and memorable.",
+    "seating_config": "A sofa with separate chairs gives the room a flexible entertaining setup and leaves room for visual accents.",
+    "layout_type": "Including a dining zone makes the room feel social and versatile, like a stylish entertaining space.",
+    "lighting_scheme": "A dramatic pendant provides a focal overhead feature that suits the room's showpiece sensibility.",
+    "window_treatment": "Opaque linen panels frame the windows softly and keep the room feeling polished rather than harsh.",
+    "decor_theme": "A dense wall of framed art matches the room's expressive, collected look and keeps the design playful."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_living_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

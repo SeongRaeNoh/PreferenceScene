@@ -1,0 +1,226 @@
+{
+  "scene_type": "children_room",
+  "version": "v3",
+  "attributes": {
+    "feature_wall": [
+      "Plain Paint",
+      "Polka Dots",
+      "Geometric Shapes",
+      "Landscape Mural",
+      "Floral Wallpaper"
+    ],
+    "wall_color": [
+      "Warm White",
+      "Blush Pink",
+      "Sage Green",
+      "Sunny Yellow",
+      "Sky Blue"
+    ],
+    "flooring_type": [
+      "Hardwood with Rug",
+      "Wall-to-Wall Carpet",
+      "Cork Floor",
+      "Foam Play Mats"
+    ],
+    "bed_type": [
+      "Single Bed",
+      "Bunk Bed",
+      "House-Frame Bed",
+      "Canopy Bed",
+      "Low Floor Bed"
+    ],
+    "furniture_finish": [
+      "Natural Light Wood",
+      "White Painted",
+      "Bright Primary Colours",
+      "Rattan & Cane"
+    ],
+    "storage_solution": [
+      "Wall Shelves",
+      "Closed Cupboards",
+      "Cubby Grid",
+      "Toy Chest"
+    ],
+    "activity_zone": [
+      "Art & Craft Corner",
+      "Reading Nook",
+      "Music Corner",
+      "Study Desk Station"
+    ],
+    "lighting_scheme": [
+      "Bright Daylight",
+      "Warm Lamp Glow",
+      "Fairy Lights",
+      "Playful Pendant"
+    ],
+    "window_treatment": [
+      "Sheer Curtains",
+      "Patterned Curtains",
+      "Blackout Roller Blind",
+      "Wooden Shutters",
+      "Bamboo Roman Shade"
+    ],
+    "decor_theme": [
+      "Bare Surfaces",
+      "Framed Prints",
+      "Plush Toys",
+      "Learning Props"
+    ]
+  },
+  "descriptions": {
+    "feature_wall": {
+      "Plain Paint": "The side wall is painted like the other walls, with no pattern.",
+      "Polka Dots": "The side wall is covered with large coloured polka dots.",
+      "Geometric Shapes": "The side wall is painted with large coloured triangles and squares.",
+      "Landscape Mural": "The side wall is painted with a large mural of hills, trees and sky.",
+      "Floral Wallpaper": "The side wall is covered with a dense flower-print wallpaper."
+    },
+    "wall_color": {
+      "Warm White": "Walls painted a soft, warm white.",
+      "Blush Pink": "Walls painted a pale, soft pink.",
+      "Sage Green": "Walls painted a soft grey-green.",
+      "Sunny Yellow": "Walls painted a bright, sunny yellow.",
+      "Sky Blue": "Walls painted a light sky blue."
+    },
+    "flooring_type": {
+      "Hardwood with Rug": "Light wooden floorboards with one large rug in the middle.",
+      "Wall-to-Wall Carpet": "Soft carpet covers the whole floor.",
+      "Cork Floor": "A speckled light-brown cork floor.",
+      "Foam Play Mats": "Bright interlocking foam squares in several colours cover the whole floor."
+    },
+    "bed_type": {
+      "Single Bed": "A plain single bed with a low headboard.",
+      "Bunk Bed": "Two beds stacked one above the other, with a ladder.",
+      "House-Frame Bed": "A low bed inside a frame shaped like the outline of a house with a pointed roof.",
+      "Canopy Bed": "A single bed with a fabric canopy draped above it.",
+      "Low Floor Bed": "A mattress on a very low frame just above the floor."
+    },
+    "furniture_finish": {
+      "Natural Light Wood": "Furniture in pale natural wood with visible grain.",
+      "White Painted": "Furniture painted plain white.",
+      "Bright Primary Colours": "Furniture painted in bright red, yellow and blue.",
+      "Rattan & Cane": "Furniture woven from light tan rattan and cane."
+    },
+    "storage_solution": {
+      "Wall Shelves": "Long open shelves on the wall hold boxes and baskets.",
+      "Closed Cupboards": "A closed wardrobe and low cupboards with plain doors.",
+      "Cubby Grid": "A grid of square cubbies holding coloured fabric bins.",
+      "Toy Chest": "A large chest with a lift-up lid stands at the foot of the bed."
+    },
+    "activity_zone": {
+      "Art & Craft Corner": "An easel and a small table with art supplies.",
+      "Reading Nook": "A corner with a bean bag and a pile of floor cushions.",
+      "Music Corner": "A small piano with a stool.",
+      "Study Desk Station": "A desk with a chair for schoolwork."
+    },
+    "lighting_scheme": {
+      "Bright Daylight": "Strong daylight streams through the window; no lamps are lit.",
+      "Warm Lamp Glow": "Evening light: a bedside lamp and a floor lamp glow amber and the window is dark.",
+      "Fairy Lights": "Evening: strings of tiny glowing bulbs hang along the walls and the window is dark.",
+      "Playful Pendant": "A large, colourful pendant lamp hangs low in the middle of the room."
+    },
+    "window_treatment": {
+      "Sheer Curtains": "Thin, see-through white curtains hang at the window.",
+      "Patterned Curtains": "Opaque curtains with a bold, bright print.",
+      "Blackout Roller Blind": "A dark solid roller blind is pulled halfway down the window.",
+      "Wooden Shutters": "Louvred shutter panels with angled slats cover the window.",
+      "Bamboo Roman Shade": "A woven bamboo shade is folded up at the top of the window."
+    },
+    "decor_theme": {
+      "Bare Surfaces": "No framed pictures, chalkboard or map hang on the walls and no soft toys sit on the bed or the floor.",
+      "Framed Prints": "Several framed pictures and prints hang on the walls.",
+      "Plush Toys": "Many large soft toys sit on the bed and the floor.",
+      "Learning Props": "A large chalkboard and a world map hang on the walls."
+    }
+  },
+  "definitions": {
+    "feature_wall": "The finish of the long wall on the left as you enter: paint, wallpaper or a painted mural.",
+    "wall_color": "The paint colour of the walls (every wall except the feature wall when it has a pattern).",
+    "flooring_type": "The floor surface of the room, including a rug or mats that cover most of it.",
+    "bed_type": "The kind of bed: its shape and structure; not its finish or its bedding.",
+    "furniture_finish": "The finish of the bed frame, storage furniture and activity furniture: natural wood, painted colour or woven cane.",
+    "storage_solution": "The storage furniture for toys, books and clothes.",
+    "activity_zone": "The activity corner of the room and the furniture in it.",
+    "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+    "window_treatment": "What covers the window.",
+    "decor_theme": "The decorative objects and toys on the walls, bed, shelves and floor."
+  },
+  "groups": {
+    "feature_wall": "envelope",
+    "wall_color": "envelope",
+    "flooring_type": "envelope",
+    "bed_type": "furniture",
+    "furniture_finish": "furniture",
+    "storage_solution": "furniture",
+    "activity_zone": "spatial",
+    "lighting_scheme": "lighting",
+    "window_treatment": "soft_furnishings",
+    "decor_theme": "accessories"
+  },
+  "operators": {
+    "feature_wall": {
+      "Plain Paint": "no skin on wall 3",
+      "Polka Dots": "procedural 'dots' pattern, full height of wall 3, fixed colours",
+      "Geometric Shapes": "procedural 'checker'/'diamond' pattern, full height",
+      "Landscape Mural": "procedural 'mural' pattern, full height",
+      "Floral Wallpaper": "procedural 'encaustic' floral pattern, full height"
+    },
+    "wall_color": {
+      "Warm White": "wall paint #f0ebe1",
+      "Blush Pink": "wall paint #efc3c8",
+      "Sage Green": "wall paint #a7b796",
+      "Sunny Yellow": "wall paint #f1d36e",
+      "Sky Blue": "wall paint #a8cde6"
+    },
+    "flooring_type": {
+      "Hardwood with Rug": "v2 (WoodFloor + area rug)",
+      "Wall-to-Wall Carpet": "v2 (Carpet); T5g4: blue #6d86a8",
+      "Cork Floor": "v2 (Cork)",
+      "Foam Play Mats": "procedural 'foam' pattern over the whole floor (not only the play area), jigsaw edges"
+    },
+    "bed_type": {
+      "Single Bed": "build.bed5 kids=True",
+      "Bunk Bed": "catalogue bunk bed or procedural two-level bed5",
+      "House-Frame Bed": "procedural posts + gable rails over bed5",
+      "Canopy Bed": "procedural canopy (curtain fabric) on a ceiling hoop over the bed; T5g4: lilac fabric, full-length drapes at all four posts",
+      "Low Floor Bed": "bed5 with leg height 0.05 m"
+    },
+    "furniture_finish": {
+      "Natural Light Wood": "P.wood light on every procedural piece",
+      "White Painted": "white paint fronts and frames",
+      "Bright Primary Colours": "red/yellow/blue paint per piece (fixed colours)",
+      "Rattan & Cane": "kit rattan (T5) on bed headboard, storage fronts and chairs"
+    },
+    "storage_solution": {
+      "Wall Shelves": "long wall shelves (build.shelf_wall) on wall 2 with boxes and baskets; no bookcase",
+      "Closed Cupboards": "v2 closed (build.wardrobe 2.0 m + low cabinet)",
+      "Cubby Grid": "v2 cubby (build.cubbies)",
+      "Toy Chest": "procedural chest 0.9 x 0.5 x 0.5 m; T5g4: domed lid with metal straps (toy_chest)"
+    },
+    "activity_zone": {
+      "Art & Craft Corner": "v2 art",
+      "Reading Nook": "v2 reading",
+      "Music Corner": "v2 music",
+      "Study Desk Station": "v2 study"
+    },
+    "lighting_scheme": {
+      "Bright Daylight": "day: window 400 W, lamps off",
+      "Warm Lamp Glow": "night: amber tube-shade table lamp on the bedside table and floor lamp in the eye view, emitters inside (light in cones, 2400 K), stronger than the 80 W ceiling fill (3300 K); 2.4 EV darker than T5g2 (T5g3); includes the merged Task Lamps",
+      "Fairy Lights": "night: procedural light strings (emissive beads 2.6 cm on catenaries) on walls 2 and 3, 0.6 EV darker than T5g2 (T5g3); T5g4: fill 4000 K, wb_r 0, ev -0.6",
+      "Playful Pendant": "night: procedural striped ball pendant r 0.29 m at (1.2, 2.2), z 1.73-2.31, inside the eye view, glowing stripes + pool disc; 0.9 EV darker than T5g2 (T5g3)"
+    },
+    "window_treatment": {
+      "Sheer Curtains": "v2 sheer",
+      "Patterned Curtains": "curtain pair with a procedural print (dots/stars)",
+      "Blackout Roller Blind": "new procedural roller blind, navy, half closed",
+      "Wooden Shutters": "build.shutters white",
+      "Bamboo Roman Shade": "build.roman_shade"
+    },
+    "decor_theme": {
+      "Bare Surfaces": "no decor",
+      "Framed Prints": "5-6 frames on wall 2 beside the window and above the bed",
+      "Plush Toys": "6-8 plush toys at 0.3-0.6 m (large teddy) on the bed and floor",
+      "Learning Props": "procedural chalkboard 1.2 m + map print on wall 2"
+    }
+  }
+}

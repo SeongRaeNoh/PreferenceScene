@@ -1,0 +1,333 @@
+{
+ "scene_type": "library",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "library_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Scandinavian",
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Polished Hardwood",
+    "upholstery": "Oatmeal Linen",
+    "shelving_configuration": "Floating Wall Shelves",
+    "seating_arrangement": "Window Seats",
+    "workspace_integration": "No Desk",
+    "lighting_scheme": "Bright Daylight",
+    "decor_theme": "Indoor Plants"
+   },
+   "style_note": {
+    "design style": "Nordic Airiness: A light Scandinavian library with pale wood, soft textures, and an uncluttered, welcoming feel.",
+    "target mood": "Quiet Renewal: The room should feel sunlit, restorative, and easy to settle into for long reading sessions."
+   },
+   "reasons": {
+    "furniture_style": "Pale blond wood and tapered legs keep the room visually light and relaxed.",
+    "wall_color": "Soft warm white supports daylight and makes the pale furniture feel seamless.",
+    "feature_wall": "A plain back wall preserves the clean, unfussy Scandinavian look.",
+    "flooring_type": "Glossy hardwood adds warmth and reflects daylight without clutter.",
+    "upholstery": "Matte linen feels natural and calm beside the light wood and white walls.",
+    "shelving_configuration": "Open shelves keep the room airy and prevent the library from feeling heavy.",
+    "seating_arrangement": "Window seats turn the best light into a cozy reading destination.",
+    "workspace_integration": "Omitting a desk keeps the room focused on relaxed reading rather than work.",
+    "lighting_scheme": "Strong daylight matches the bright, restorative mood and the minimal palette.",
+    "decor_theme": "Plants add life and softness without breaking the clean Scandinavian simplicity."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "library_g2",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "upholstery": "Cognac Leather",
+    "shelving_configuration": "Central Book Stacks",
+    "seating_arrangement": "Reading Corner",
+    "workspace_integration": "Writing Desk",
+    "lighting_scheme": "Green Banker's Lamps",
+    "decor_theme": "Books Only"
+   },
+   "style_note": {
+    "design style": "Loft Archive: A rugged industrial library with dark materials, exposed surfaces, and a serious scholarly edge.",
+    "target mood": "Brooding Focus: The space should feel hushed, grounded, and intensely suited to concentration."
+   },
+   "reasons": {
+    "furniture_style": "Black steel frames and dark wood suit the loft-like, workmanlike character.",
+    "wall_color": "Charcoal walls deepen the atmosphere and make the metal and wood feel authentic.",
+    "feature_wall": "The brick back wall reinforces the raw industrial identity of the room.",
+    "flooring_type": "Polished concrete keeps the room urban, durable, and visually spare.",
+    "upholstery": "Cognac leather warms the cool industrial shell and feels worn-in and serious.",
+    "shelving_configuration": "Back-to-back stacks create a compact archive feel that suits a research-heavy room.",
+    "seating_arrangement": "A single corner seat keeps the room intimate and quietly focused.",
+    "workspace_integration": "A substantial desk supports note-taking and solitary study in a practical way.",
+    "lighting_scheme": "Brass lamps with green shades give the desk area a classic scholarly glow.",
+    "decor_theme": "Keeping the decor to books alone preserves the austere archive feeling."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "library_g3",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "furniture_style": "Traditional",
+    "wall_color": "Deep Green",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Large Patterned Rug",
+    "upholstery": "Cognac Leather",
+    "shelving_configuration": "Floor-to-Ceiling Built-ins",
+    "seating_arrangement": "Lounge Groups",
+    "workspace_integration": "Writing Desk",
+    "lighting_scheme": "Green Banker's Lamps",
+    "decor_theme": "Clock, Trunk & Globe"
+   },
+   "style_note": {
+    "design style": "Heritage Grandeur: A formal traditional library with dark wood, rich textures, and a classic private-club presence.",
+    "target mood": "Studious Prestige: The room should feel authoritative, composed, and quietly luxurious."
+   },
+   "reasons": {
+    "furniture_style": "Very dark glossy wood and carved details create the expected old-world library formality.",
+    "wall_color": "Deep green gives the room a scholarly cocoon and flatters the dark wood.",
+    "feature_wall": "Panelled walls suit the heritage mood and make the room feel substantial.",
+    "flooring_type": "An ornate rug softens the dark materials and anchors the seating areas.",
+    "upholstery": "Cognac leather brings warmth and historical richness to the formal palette.",
+    "shelving_configuration": "Wall-filling shelves with a ladder are the quintessential grand library solution.",
+    "seating_arrangement": "Separate seating clusters support reading and conversation in a club-like way.",
+    "workspace_integration": "A proper desk reinforces the room's role as a place for serious study.",
+    "lighting_scheme": "The brass-and-green desk lamps feel perfectly period-appropriate and scholarly.",
+    "decor_theme": "These classic objects add an antique, well-traveled patina that suits the tradition."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "library_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Art Deco",
+    "wall_color": "Blush Pink",
+    "feature_wall": "Patterned Wallpaper",
+    "flooring_type": "Marble Checkerboard",
+    "upholstery": "Emerald Velvet",
+    "shelving_configuration": "Freestanding Bookcases",
+    "seating_arrangement": "Reading Circle",
+    "workspace_integration": "No Desk",
+    "lighting_scheme": "Hidden Cove Glow",
+    "decor_theme": "Abstract Paintings"
+   },
+   "style_note": {
+    "design style": "Deco Glamour: A glamorous Art Deco library with polished surfaces, jewel tones, and theatrical symmetry.",
+    "target mood": "Evening Sophistication: The room should feel stylish, intimate, and ready for elegant after-dark reading."
+   },
+   "reasons": {
+    "furniture_style": "Black lacquer and brass trim deliver the sleek glamour that defines Art Deco.",
+    "wall_color": "Blush pink softens the drama and pairs elegantly with brass and lacquer.",
+    "feature_wall": "A bold repeat pattern adds the geometric rhythm that Deco rooms love.",
+    "flooring_type": "The checkerboard floor brings a luxurious, graphic base to the room.",
+    "upholstery": "Emerald velvet gives the room a saturated jewel tone that feels unmistakably Deco.",
+    "shelving_configuration": "Separate bookcases keep the room elegant and gallery-like rather than overly built-in.",
+    "seating_arrangement": "Grouped seating creates a salon atmosphere suited to stylish conversation and reading.",
+    "workspace_integration": "Leaving out a desk keeps the room focused on leisure and glamour instead of office work.",
+    "lighting_scheme": "Soft concealed light flatters lacquer, brass, and velvet with a polished evening sheen.",
+    "decor_theme": "Graphic abstract art complements the era's love of bold pattern and modern elegance."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "library_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Contemporary",
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Polished Concrete",
+    "upholstery": "Slate Grey",
+    "shelving_configuration": "Floor-to-Ceiling Built-ins",
+    "seating_arrangement": "Lounge Groups",
+    "workspace_integration": "Long Shared Table",
+    "lighting_scheme": "Hidden Cove Glow",
+    "decor_theme": "Abstract Paintings"
+   },
+   "style_note": {
+    "design style": "Minimal Academic: A clean contemporary library that prioritizes order, clarity, and disciplined study.",
+    "target mood": "Cool Concentration: The space should feel calm, restrained, and highly efficient for work and reading."
+   },
+   "reasons": {
+    "furniture_style": "Glossy white furniture and simple lines keep the room crisp and up to date.",
+    "wall_color": "Dusty blue adds cool calm without making the minimal room feel sterile.",
+    "feature_wall": "A plain back wall suits the quiet, architecture-first contemporary look.",
+    "flooring_type": "Polished concrete strengthens the room's restrained urban character.",
+    "upholstery": "Slate grey upholstery is practical, neutral, and visually disciplined.",
+    "shelving_configuration": "Tall built-ins maximize storage while keeping the room orderly and visually uninterrupted.",
+    "seating_arrangement": "A few lounge groups add comfort without undermining the room's orderly layout.",
+    "workspace_integration": "A long shared table supports collaborative work and reinforces the academic function.",
+    "lighting_scheme": "Indirect cove lighting gives even illumination that suits a minimal contemporary room.",
+    "decor_theme": "Abstract art adds controlled visual interest without introducing clutter."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "library_g6",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Mid-Century Modern",
+    "wall_color": "Terracotta",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Polished Hardwood",
+    "upholstery": "Mustard Yellow",
+    "shelving_configuration": "Freestanding Bookcases",
+    "seating_arrangement": "Reading Corner",
+    "workspace_integration": "Writing Desk",
+    "lighting_scheme": "Warm Lamp Glow",
+    "decor_theme": "Indoor Plants"
+   },
+   "style_note": {
+    "design style": "Walnut Retreat: A warm mid-century library with inviting colors, organic warmth, and relaxed modernism.",
+    "target mood": "Warm Creative Ease: The room should feel optimistic, comfortable, and inspiring for both reading and making notes."
+   },
+   "reasons": {
+    "furniture_style": "Warm walnut and tapered legs fit the relaxed retro character of the room.",
+    "wall_color": "Terracotta gives the space a sunbaked, welcoming richness.",
+    "feature_wall": "Wood panelling echoes the era and makes the room feel cozy and enveloping.",
+    "flooring_type": "Polished hardwood keeps the palette warm and continuous from wall to floor.",
+    "upholstery": "Mustard yellow provides the signature lively accent that mid-century interiors love.",
+    "shelving_configuration": "Separate bookcases keep the room casual and flexible rather than rigid.",
+    "seating_arrangement": "A corner seat creates an intimate, relaxed nook that suits the mood.",
+    "workspace_integration": "A dedicated desk supports sketching, planning, and note-taking in a practical way.",
+    "lighting_scheme": "Amber lamps make the room feel cozy and flattering in the evening.",
+    "decor_theme": "Plants add the fresh organic note that complements mid-century warmth."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "library_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Scandinavian",
+    "wall_color": "Deep Green",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Cork Tiles",
+    "upholstery": "Navy Blue",
+    "shelving_configuration": "Floor-to-Ceiling Built-ins",
+    "seating_arrangement": "Reading Corner",
+    "workspace_integration": "Study Carrels",
+    "lighting_scheme": "Lit Bookshelves",
+    "decor_theme": "Indoor Plants"
+   },
+   "style_note": {
+    "design style": "Moody Nordic Study: A darker Scandinavian library that keeps the calm simplicity of the style while adding deeper, more contemplative tones.",
+    "target mood": "Introspective Calm: The room should feel private, quiet, and supportive of deep reading and reflection."
+   },
+   "reasons": {
+    "furniture_style": "Pale blond wood keeps the darker palette from feeling too heavy.",
+    "wall_color": "Deep green creates a forest-like stillness that suits long reading sessions.",
+    "feature_wall": "Wood panelling adds warmth and makes the room feel crafted and sheltered.",
+    "flooring_type": "Cork tiles soften acoustics and reinforce the natural material story.",
+    "upholstery": "Navy blue deepens the calm without introducing visual noise.",
+    "shelving_configuration": "Tall built-ins maximize storage while keeping the room orderly and quiet.",
+    "seating_arrangement": "A private corner seat supports the introspective, retreat-like mood.",
+    "workspace_integration": "Study carrels make the room feel serious and quietly productive.",
+    "lighting_scheme": "Shelf lighting highlights the collection and creates a focused, hushed glow.",
+    "decor_theme": "Plants bring life and softness that balance the deeper colors."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "library_g8",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "furniture_style": "Industrial",
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Polished Hardwood",
+    "upholstery": "Slate Grey",
+    "shelving_configuration": "Freestanding Bookcases",
+    "seating_arrangement": "Lounge Groups",
+    "workspace_integration": "Long Shared Table",
+    "lighting_scheme": "Warm Lamp Glow",
+    "decor_theme": "Abstract Paintings"
+   },
+   "style_note": {
+    "design style": "Social Loft Classic: An urban industrial library designed to feel open, adaptable, and comfortably lived in.",
+    "target mood": "Relaxed Urban Energy: The room should feel welcoming, sociable, and suited to both reading and gathering."
+   },
+   "reasons": {
+    "furniture_style": "Black steel and dark wood give the room its urban loft backbone.",
+    "wall_color": "Warm white keeps the industrial materials from feeling too stark.",
+    "feature_wall": "A plain back wall suits the open, unpretentious layout.",
+    "flooring_type": "Polished hardwood softens the loft mood and makes the room more welcoming.",
+    "upholstery": "Slate grey upholstery is sturdy, understated, and easy to live with.",
+    "shelving_configuration": "Separate bookcases make the room feel casual and adaptable.",
+    "seating_arrangement": "Multiple seating clusters encourage conversation and mixed-use reading.",
+    "workspace_integration": "A long shared table makes the library feel social and collaborative.",
+    "lighting_scheme": "Amber lamps turn the large room into an inviting evening hangout.",
+    "decor_theme": "Abstract paintings add a cultured contemporary note without crowding the space."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_library_c2",
+     "v4_p6prof_library_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

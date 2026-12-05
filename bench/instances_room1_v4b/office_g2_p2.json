@@ -1,0 +1,202 @@
+{
+ "instance_id": "office_g2_p2",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g2",
+ "query": "I want the office to feel crisp and efficient, with good light, closed storage, and a layout that makes it easy to jump between tasks. Keep it practical and just sharp enough to stay alert.",
+ "persona": {
+  "name": "Nia Johnson",
+  "age": 27,
+  "occupation": "Documentary editor",
+  "lifestyle": "She works long hours when a cut is due, then sleeps late and resets the next morning with coffee and a walk. She shares an apartment with her sister and keeps her work life tight and practical so it does not spill into everything else.",
+  "personality_traits": [
+   "focused",
+   "observant",
+   "witty"
+  ],
+  "living_situation": "She lives with a roommate and uses a spare room as a small editing base.",
+  "desires": [
+   "She wants a crisp, task-oriented room where light is even and there is a clear place for plans, notes, and deadlines.",
+   "She prefers practical furniture and closed storage so her footage drives and paperwork do not take over the whole room.",
+   "She likes a setup that feels urban and efficient, with just enough edge to keep her awake and attentive."
+  ],
+  "dislikes": [
+   "She dislikes fussy styling, especially when it competes with the work for attention.",
+   "She avoids soft, romantic rooms that feel out of sync with a high-focus editing schedule.",
+   "She gets frustrated by layouts that waste space or make it hard to move between tasks quickly."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Cool Bright Overhead",
+  "furniture_style": "Industrial",
+  "desk_type": "L-Shaped Desk",
+  "storage_solution": "Filing Cabinets",
+  "seating_area": "No Extra Seating",
+  "window_treatment": "Venetian Blinds",
+  "decor_theme": "Whiteboard & Pinboard"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "My ideal editing room is practical, sharp, and built for work that runs late. I want the painted walls nearly black, with a bare brick back wall showing its mortar lines. Underfoot, a smooth polished concrete floor suits me, and bright cool ceiling spots should light everything evenly while the windows stay dark. The furniture should have black steel frames and dark rough wood tops, with an L-shaped desk so I can spread out. Tall narrow drawer cabinets belong against the wall, and I want horizontal metal slat blinds at the windows. A whiteboard and a cork pinboard full of notes would help me keep track, and I do not want any extra seating in the room.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c2",
+   "v4_write_office_c6"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 1.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Filing Cabinets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 1.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 0.0
+     }
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 0.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 1.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2637
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Nia wants a crisp, task-oriented office with practical furniture, visible planning space, and a bit of urban edge. The utilitarian industrial look, filing cabinets, and note-heavy walls match her editing workflow better than a softer or more decorative room.",
+  "persona_index": 3,
+  "call": "v4_assign_office_c1"
+ }
+}

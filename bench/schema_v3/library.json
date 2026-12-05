@@ -1,0 +1,244 @@
+{
+ "scene_type": "library",
+ "version": "v3",
+ "attributes": {
+  "furniture_style": [
+   "Scandinavian",
+   "Industrial",
+   "Mid-Century Modern",
+   "Traditional",
+   "Art Deco",
+   "Contemporary"
+  ],
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "feature_wall": [
+   "Plain Paint",
+   "Patterned Wallpaper",
+   "Exposed Brick",
+   "Wood Panelling",
+   "Fabric Panels"
+  ],
+  "flooring_type": [
+   "Polished Hardwood",
+   "Large Patterned Rug",
+   "Polished Concrete",
+   "Marble Checkerboard",
+   "Cork Tiles"
+  ],
+  "upholstery": [
+   "Cognac Leather",
+   "Emerald Velvet",
+   "Oatmeal Linen",
+   "Slate Grey",
+   "Mustard Yellow",
+   "Navy Blue"
+  ],
+  "shelving_configuration": [
+   "Floor-to-Ceiling Built-ins",
+   "Freestanding Bookcases",
+   "Floating Wall Shelves",
+   "Central Book Stacks"
+  ],
+  "seating_arrangement": [
+   "Reading Circle",
+   "Window Seats",
+   "Lounge Groups",
+   "Reading Corner"
+  ],
+  "workspace_integration": [
+   "Writing Desk",
+   "Long Shared Table",
+   "Study Carrels",
+   "No Desk"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Warm Lamp Glow",
+   "Green Banker's Lamps",
+   "Lit Bookshelves",
+   "Hidden Cove Glow"
+  ],
+  "decor_theme": [
+   "Books Only",
+   "Indoor Plants",
+   "Clock, Trunk & Globe",
+   "Abstract Paintings",
+   "Classical Busts"
+  ]
+ },
+ "descriptions": {
+  "furniture_style": {
+   "Scandinavian": "Pale blond wood furniture with slim, round, tapered legs and soft, simple shapes.",
+   "Industrial": "Furniture with black steel frames and dark, rough wood tops and shelves.",
+   "Mid-Century Modern": "Warm orange-brown walnut furniture on angled, tapered legs.",
+   "Traditional": "Very dark, glossy wood furniture with turned legs and carved mouldings.",
+   "Art Deco": "Black lacquered furniture with curved shapes and shiny brass trim.",
+   "Contemporary": "Glossy white furniture with chrome legs and glass tabletops in flat, plain shapes."
+  },
+  "wall_color": {
+   "Warm White": "Where the walls are painted, they are a soft, warm white.",
+   "Dusty Blue": "Where the walls are painted, they are a soft greyish blue.",
+   "Terracotta": "Where the walls are painted, they are a warm orange-brown clay colour.",
+   "Deep Green": "Where the walls are painted, they are a dark forest green.",
+   "Charcoal": "Where the walls are painted, they are a very dark grey, almost black.",
+   "Blush Pink": "Where the walls are painted, they are a pale, soft pink."
+  },
+  "feature_wall": {
+   "Plain Paint": "The back wall is painted like the other walls, with no special finish.",
+   "Patterned Wallpaper": "The back wall is covered with a bold, repeating patterned wallpaper.",
+   "Exposed Brick": "The back wall is bare brick with visible mortar lines.",
+   "Wood Panelling": "The back wall is clad in wooden panels with raised frames.",
+   "Fabric Panels": "The back wall is covered with a grid of raised fabric-covered panels."
+  },
+  "flooring_type": {
+   "Polished Hardwood": "Glossy wooden floorboards.",
+   "Large Patterned Rug": "A large rug with an ornate pattern and a border covers most of the floor.",
+   "Polished Concrete": "A smooth polished concrete floor with a soft sheen.",
+   "Marble Checkerboard": "Black and white marble squares laid like a chessboard.",
+   "Cork Tiles": "A speckled light-brown cork floor."
+  },
+  "upholstery": {
+   "Cognac Leather": "Smooth tan-brown leather seats.",
+   "Emerald Velvet": "Deep green velvet seats with a soft sheen.",
+   "Oatmeal Linen": "Light beige linen seats with a matte, woven look.",
+   "Slate Grey": "Mid-to-dark grey woven fabric seats.",
+   "Mustard Yellow": "Bright golden-yellow fabric seats.",
+   "Navy Blue": "Dark blue fabric seats."
+  },
+  "shelving_configuration": {
+   "Floor-to-Ceiling Built-ins": "Built-in bookshelves fill whole walls from floor to ceiling, with a rolling ladder.",
+   "Freestanding Bookcases": "Several separate bookcases of different heights stand apart along the walls.",
+   "Floating Wall Shelves": "Rows of wall shelves without visible brackets, with open wall between them.",
+   "Central Book Stacks": "Two double-sided bookcases stand back to back in the middle of the room."
+  },
+  "seating_arrangement": {
+   "Reading Circle": "Armchairs are grouped around a low table in the middle of the room.",
+   "Window Seats": "Built-in cushioned seats run under the windows.",
+   "Lounge Groups": "Sofas and armchairs are spread over two separate lounge areas.",
+   "Reading Corner": "One armchair with a footstool and a side table stands in a corner."
+  },
+  "workspace_integration": {
+   "Writing Desk": "One large desk with an office chair.",
+   "Long Shared Table": "A long table with six chairs around it.",
+   "Study Carrels": "A row of three small desks separated by tall side panels.",
+   "No Desk": "There is no desk or work table."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight streams through the windows; no lamps are lit.",
+   "Warm Lamp Glow": "Evening light: floor and table lamps glow amber and the windows are dark.",
+   "Green Banker's Lamps": "Evening: brass lamps with green glass shades glow on the tables and the windows are dark.",
+   "Lit Bookshelves": "Evening: lights along the bookshelves light up the books; the rest of the room is dark.",
+   "Hidden Cove Glow": "Soft light glows from hidden strips along the top of the walls; the windows are dark."
+  },
+  "decor_theme": {
+   "Books Only": "The shelves and tables hold only books; no ornaments, plants or pictures.",
+   "Indoor Plants": "Many potted plants on the shelves, tables and floor.",
+   "Clock, Trunk & Globe": "A grandfather clock, an old travel trunk and a large globe.",
+   "Abstract Paintings": "Large abstract paintings hang on the walls.",
+   "Classical Busts": "White busts and statues stand on pedestals."
+  }
+ },
+ "definitions": {
+  "furniture_style": "The design of the furniture: bookcases, tables, desk and chair frames, with their wood, metal or lacquer finish; not the seat fabric.",
+  "wall_color": "The paint colour of the walls (every wall except the feature wall when the feature wall has its own finish).",
+  "feature_wall": "The finish of the back wall, the window wall opposite the door.",
+  "flooring_type": "The floor surface of the room, including a rug that covers most of it.",
+  "upholstery": "The fabric of the armchairs, sofas, window seats and cushions.",
+  "shelving_configuration": "Which bookshelves the room has and where they stand; not their finish.",
+  "seating_arrangement": "How the reading seats are arranged: where they stand and which way they face.",
+  "workspace_integration": "The work furniture: desks and work tables.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "decor_theme": "The decorative objects on the shelves, tables, walls and floor, other than the books."
+ },
+ "groups": {
+  "furniture_style": "furniture",
+  "wall_color": "envelope",
+  "feature_wall": "envelope",
+  "flooring_type": "envelope",
+  "upholstery": "soft_furnishings",
+  "shelving_configuration": "furniture",
+  "seating_arrangement": "spatial",
+  "workspace_integration": "furniture",
+  "lighting_scheme": "lighting",
+  "decor_theme": "accessories"
+ },
+ "operators": {
+  "furniture_style": {
+   "Scandinavian": "kit scandi on bookcases (carcass), tables, chair frames",
+   "Industrial": "kit industrial",
+   "Mid-Century Modern": "kit midcentury",
+   "Traditional": "kit traditional",
+   "Art Deco": "new kit artdeco: black gloss + brass edges",
+   "Contemporary": "kit contemporary"
+  },
+  "wall_color": {
+   "Warm White": "wall paint #f0ebe1",
+   "Dusty Blue": "wall paint #8ea6bf",
+   "Terracotta": "wall paint #b8653f",
+   "Deep Green": "wall paint #2f5240",
+   "Charcoal": "wall paint #3a3d42",
+   "Blush Pink": "wall paint #ebc6c2"
+  },
+  "feature_wall": {
+   "Plain Paint": "no skin on wall 2",
+   "Patterned Wallpaper": "procedural wallpaper on wall 2 (v2 used walls 2 and 3)",
+   "Exposed Brick": "Bricks skin on wall 2",
+   "Wood Panelling": "Wood/Planks/PaintedWood skin on wall 2",
+   "Fabric Panels": "build.panel_grid on wall 2, fixed colour"
+  },
+  "flooring_type": {
+   "Polished Hardwood": "v2",
+   "Large Patterned Rug": "wood floor + one patterned rug over about 75% of the floor",
+   "Polished Concrete": "v2",
+   "Marble Checkerboard": "procedural checker with Marble textures",
+   "Cork Tiles": "v2 woven_cork"
+  },
+  "upholstery": {
+   "Cognac Leather": "seat colour #8e5129, leather",
+   "Emerald Velvet": "seat colour #1e5a45, velvet",
+   "Oatmeal Linen": "seat colour #d6cab2, linen",
+   "Slate Grey": "seat colour #5d646d, wool",
+   "Mustard Yellow": "seat colour #c8952a, cotton",
+   "Navy Blue": "seat colour #22355c, cotton"
+  },
+  "shelving_configuration": {
+   "Floor-to-Ceiling Built-ins": "v2 builtin + v2 ladder rail (walls 3 and 1)",
+   "Freestanding Bookcases": "v2 modular (4 units 1.25-2.25 m) with 0.4 m gaps",
+   "Floating Wall Shelves": "v2 floating (wall 3 only)",
+   "Central Book Stacks": "v2 island"
+  },
+  "seating_arrangement": {
+   "Reading Circle": "v2 cluster",
+   "Window Seats": "v2 window (build.window_seat)",
+   "Lounge Groups": "v2 lounge",
+   "Reading Corner": "new: one armchair + ottoman + side table in the back-left corner"
+  },
+  "workspace_integration": {
+   "Writing Desk": "v2 desk",
+   "Long Shared Table": "v2 table (2.2 x 0.95 m)",
+   "Study Carrels": "build.carrel x 3 on wall 3 or the centre (v2 used wall 1)",
+   "No Desk": "v2 none"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W",
+   "Warm Lamp Glow": "night: window ~0, lamps 2400 K",
+   "Green Banker's Lamps": "night: procedural banker's lamps (green glass shade) on tables and desks",
+   "Lit Bookshelves": "night: shelf lights (R.shelf_light_spots), ceiling ~0",
+   "Hidden Cove Glow": "night: cove strips on walls 2 and 3"
+  },
+  "decor_theme": {
+   "Books Only": "v2 bare",
+   "Indoor Plants": "v2 botanical (9 plants)",
+   "Clock, Trunk & Globe": "v2 vintage",
+   "Abstract Paintings": "3 large abstract canvases on walls 2/3, no sculptures",
+   "Classical Busts": "v2 cultural (pedestals + sculptures)"
+  }
+ }
+}

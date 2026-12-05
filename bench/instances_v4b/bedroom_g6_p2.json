@@ -1,0 +1,196 @@
+{
+ "instance_id": "bedroom_g6_p2",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g6",
+ "query": "I’d like the bedroom to feel straightforward and airy, with simple furniture and no unnecessary decoration. It should be tidy and comfortable, but still feel like a real room, not a blank box.",
+ "persona": {
+  "name": "Nora Valdez",
+  "age": 34,
+  "occupation": "Freelance editor",
+  "lifestyle": "Nora works from home most days and likes her surroundings to support concentration rather than compete with it. She reads in bed, keeps a strict email schedule, and values practicality over decoration.",
+  "personality_traits": [
+   "careful",
+   "independent",
+   "unpretentious"
+  ],
+  "living_situation": "She rents a small bedroom in a terrace house and has organized it to make the most of limited space.",
+  "desires": [
+   "She wants a room that feels straightforward, tidy, and softly finished without too much visual fuss.",
+   "She likes light wood tones, simple bedding, and furniture that serves a clear purpose.",
+   "She prefers a bedroom that feels airy enough for working and sleeping, but not empty or impersonal."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Polished Concrete",
+  "bed_frame_material": "Solid Wood",
+  "bedding": "Crisp White",
+  "storage_solution": "Under-Bed Drawers",
+  "furniture_layout": "Raised Platform",
+  "lighting_scheme": "Hidden Cove Glow",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I work best when my room stays quiet and practical, so I want soft ivory walls and the back wall painted the same, with no special finish. A smooth, slightly shiny grey concrete floor would keep it crisp, and I want a bed with a visible wooden frame and a wooden headboard, dressed in a plain white duvet and pillows. Large drawers built into the bed base should be the only storage. The bed and bedside tables should sit on a low wooden platform that steps up from the floor. Soft light needs to come from hidden strips high along the walls, the window should be covered by louvred shutter panels with angled slats, and I want no art, plants, or ornaments anywhere.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c7",
+   "v4_write_bedroom_c8"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 1.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Solid Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 1.0,
+      "Upholstered Fabric": 0.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Crisp White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 1.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Under-Bed Drawers",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 1.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Raised Platform",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2503
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Nora needs a room that is straightforward, tidy, and functional, and this serene minimal profile gives her that sense of order. The pale finishes, simple bed, and hidden storage support both sleeping and working without visual clutter.",
+  "persona_index": 16,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

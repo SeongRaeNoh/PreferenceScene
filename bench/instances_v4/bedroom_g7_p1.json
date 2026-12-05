@@ -1,0 +1,540 @@
+{
+ "instance_id": "bedroom_g7_p1",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g7",
+ "query": "Could you make the bedroom feel bright and fresh, with soft greyish blue walls and straight wooden floorboards? I’d like the bed set sideways by the window, with the upholstered bed, the soft grey-green bedding, and the sheer white curtains letting plenty of daylight come through. Please include a full wall of closed wardrobes and keep the room open and uncluttered, with just a simple, easy-to-live-in feel.",
+ "persona": {
+  "name": "Maeve O'Connor",
+  "age": 28,
+  "occupation": "Marine conservation officer",
+  "lifestyle": "Maeve spends much of her week outdoors on the coast, so at home she likes a room that still feels fresh, breathable, and easy to wake up in. She is upbeat, practical, and drawn to soft color and clear daylight in the morning.",
+  "personality_traits": [
+   "outdoorsy",
+   "cheerful",
+   "grounded"
+  ],
+  "living_situation": "She shares a small flat with her fiancé, and the bedroom is the one room they try to keep especially uncluttered.",
+  "desires": [
+   "She wants a bright, airy room with soft greyish blue walls and a fresh coastal feeling. She likes straight wooden floorboards, an upholstered bed by the window, and thin white curtains that keep the room light. She prefers a soft grey-green duvet, a full wall of closed wardrobes, and daylight to do most of the work, with only simple furniture and a clean, open feel."
+  ],
+  "dislikes": [
+   "She dislikes heavy, dark rooms that feel closed in or hard to wake up in. She would not want the bedroom to feel cluttered or difficult to keep tidy. She avoids anything fussy or overly dramatic because she wants the room to stay easygoing."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Hardwood",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Sage Green",
+  "storage_solution": "Built-in Wardrobe Wall",
+  "furniture_layout": "Sideways by the Window",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Statement Art"
+ },
+ "revealed_attributes": [
+  "wall_color",
+  "flooring_type",
+  "bed_frame_material",
+  "bedding",
+  "storage_solution",
+  "lighting_scheme"
+ ],
+ "taste_narrative": "I like waking up to a room that feels fresh and easy, so I want soft greyish blue walls and the back wall painted the same, without any special finish. Straight wooden floorboards would suit the breezy feel I like. I want a bed with a thick padded, fabric-covered headboard and frame, dressed in a soft grey-green duvet and pillows, plus a full-height run of closed wardrobe doors along one wall. The bed should sit sideways with its headboard by the side wall next to the window. In the morning I want strong daylight and no lamps lit, thin see-through white curtains at the window, and one large painting with one tall floor vase, nothing else.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c5",
+   "v4_write_bedroom_c7"
+  ],
+  "revisions": 2
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "furniture_layout",
+    "value": "Sideways by the Window",
+    "match": "sideways by the window"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 116,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 1.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 1.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 1.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 1.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2504
+  },
+  "stated_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1991
+  },
+  "narrative_qwen": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "a38ceea8def7df2e",
+   "answer": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Hardwood",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Sage Green",
+    "storage_solution": "Built-in Wardrobe Wall",
+    "furniture_layout": "Sideways by the Window",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Statement Art"
+   },
+   "prompt_tokens": 1602,
+   "completion_tokens": 113
+  },
+  "stated_qwen": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "544c03a7595a61ec",
+   "answer": {
+    "wall_color": "Dusty Blue",
+    "flooring_type": "Hardwood",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Sage Green",
+    "storage_solution": "Built-in Wardrobe Wall",
+    "lighting_scheme": "Bright Daylight"
+   },
+   "prompt_tokens": 1365,
+   "completion_tokens": 70
+  },
+  "narrative_glm": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "a38ceea8def7df2e",
+   "answer": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Hardwood",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Sage Green",
+    "storage_solution": "Built-in Wardrobe Wall",
+    "furniture_layout": "Sideways by the Window",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Statement Art"
+   },
+   "prompt_tokens": 1536,
+   "completion_tokens": 112
+  },
+  "stated_glm": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "544c03a7595a61ec",
+   "answer": {
+    "wall_color": "Dusty Blue",
+    "flooring_type": "Hardwood",
+    "bed_frame_material": "Upholstered Fabric",
+    "bedding": "Sage Green",
+    "storage_solution": "Built-in Wardrobe Wall",
+    "lighting_scheme": "Bright Daylight"
+   },
+   "prompt_tokens": 1302,
+   "completion_tokens": 69
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 116,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 6,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Maeve wants a bright, airy room that feels fresh and easy to wake up in, and this coastal-inspired profile does exactly that. The dusty blue palette, sheer curtains, daylight, and uncluttered arrangement give it the open morning freshness she prefers.",
+  "persona_index": 12,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

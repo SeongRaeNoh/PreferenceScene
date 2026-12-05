@@ -1,0 +1,253 @@
+{
+ "scene_type": "waiting_room",
+ "version": "v3",
+ "attributes": {
+  "furniture_style": [
+   "Scandinavian",
+   "Industrial",
+   "Mid-Century Modern",
+   "Traditional",
+   "Rattan & Cane",
+   "Contemporary"
+  ],
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "upholstery": [
+   "Cognac Leather",
+   "Emerald Velvet",
+   "Oatmeal Linen",
+   "Slate Grey",
+   "Mustard Yellow",
+   "Navy Blue"
+  ],
+  "seating_layout": [
+   "Circle Around a Table",
+   "Rows Along the Walls",
+   "Small Clusters",
+   "Bench Rows",
+   "L-Shaped Sofa Corner"
+  ],
+  "flooring_type": [
+   "Wood-look Vinyl Planks",
+   "Carpet Tiles",
+   "Polished Concrete",
+   "Terrazzo",
+   "Large Ceramic Tiles",
+   "Herringbone Wood"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Cool Bright Overhead",
+   "Large Pendants",
+   "Wall Sconces",
+   "Hidden Cove Glow"
+  ],
+  "wall_decoration": [
+   "One Large Painting",
+   "Landscape Photo Mural",
+   "Geometric Colour Blocks",
+   "Living Green Wall",
+   "Gallery Cluster"
+  ],
+  "accessory_theme": [
+   "Magazine Racks",
+   "Statement Sculpture",
+   "Side Tables",
+   "Digital Info Screen",
+   "Pottery & Books Shelf"
+  ],
+  "acoustic_treatment": [
+   "Fabric Panels",
+   "Wood Slats",
+   "Plain Wall",
+   "Cork Wall"
+  ],
+  "window_treatment": [
+   "Sheer Curtains",
+   "Linen Side Panels",
+   "Venetian Blinds",
+   "Bamboo Roman Shades",
+   "Wooden Shutters"
+  ]
+ },
+ "descriptions": {
+  "furniture_style": {
+   "Scandinavian": "Pale blond wood furniture with slim, round, tapered legs and soft, simple shapes.",
+   "Industrial": "Furniture with black steel frames and dark, rough wood tops.",
+   "Mid-Century Modern": "Warm orange-brown walnut furniture on angled, tapered legs.",
+   "Traditional": "Very dark, glossy wood furniture with turned legs and moulded edges.",
+   "Rattan & Cane": "Furniture woven from light tan rattan and cane, with cane-fronted cabinets.",
+   "Contemporary": "Glossy white furniture with chrome legs and glass tabletops in flat, plain shapes."
+  },
+  "wall_color": {
+   "Warm White": "Where the walls are painted, they are a soft, warm white.",
+   "Dusty Blue": "Where the walls are painted, they are a soft greyish blue.",
+   "Terracotta": "Where the walls are painted, they are a warm orange-brown clay colour.",
+   "Deep Green": "Where the walls are painted, they are a dark forest green.",
+   "Charcoal": "Where the walls are painted, they are a very dark grey, almost black.",
+   "Blush Pink": "Where the walls are painted, they are a pale, soft pink."
+  },
+  "upholstery": {
+   "Cognac Leather": "Smooth tan-brown leather seats.",
+   "Emerald Velvet": "Deep green velvet seats with a soft sheen.",
+   "Oatmeal Linen": "Light beige linen seats with a matte, woven look.",
+   "Slate Grey": "Mid-to-dark grey woven fabric seats.",
+   "Mustard Yellow": "Bright golden-yellow fabric seats.",
+   "Navy Blue": "Dark blue fabric seats."
+  },
+  "seating_layout": {
+   "Circle Around a Table": "Chairs stand in a ring around a low round table in the middle.",
+   "Rows Along the Walls": "Single chairs stand side by side against the walls, facing the middle of the room.",
+   "Small Clusters": "Groups of two to four chairs spread over the room.",
+   "Bench Rows": "Long backless benches stand in parallel rows in the middle of the room, facing the reception desk.",
+   "L-Shaped Sofa Corner": "An L-shaped sofa fills one corner around a coffee table."
+  },
+  "flooring_type": {
+   "Wood-look Vinyl Planks": "Straight planks with a light, even wood look.",
+   "Carpet Tiles": "Square grey carpet tiles laid in a grid.",
+   "Polished Concrete": "A smooth, slightly shiny grey concrete floor.",
+   "Terrazzo": "A polished floor with small coloured stone chips.",
+   "Large Ceramic Tiles": "Large plain light tiles with thin grout lines.",
+   "Herringbone Wood": "Wooden blocks laid in a zigzag herringbone pattern."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight streams through the windows; no lamps are lit.",
+   "Cool Bright Overhead": "Bright, cool bluish-white light from ceiling spotlights fills the room evenly.",
+   "Large Pendants": "Large glowing pendant lamps hang low over the seating.",
+   "Wall Sconces": "Evening: warm wall lamps make pools of light on the walls; the windows are dark.",
+   "Hidden Cove Glow": "Soft, warm light glows from hidden strips along the top of the walls; the windows are dark."
+  },
+  "wall_decoration": {
+   "One Large Painting": "One very large framed painting with plenty of empty wall around it.",
+   "Landscape Photo Mural": "A wall-sized photograph of a forest landscape covers the wall section.",
+   "Geometric Colour Blocks": "Bold geometric shapes painted in solid blocks of colour.",
+   "Living Green Wall": "The wall section is densely covered with living plants.",
+   "Gallery Cluster": "Many small framed pictures hang close together."
+  },
+  "accessory_theme": {
+   "Magazine Racks": "Racks full of magazines stand beside the seats.",
+   "Statement Sculpture": "One large sculpture stands as the focal point of the room.",
+   "Side Tables": "Several small extra side tables are spread around the room.",
+   "Digital Info Screen": "A large wall-mounted screen shows information.",
+   "Pottery & Books Shelf": "An open shelf unit holds handmade pottery and stacked books."
+  },
+  "acoustic_treatment": {
+   "Fabric Panels": "A grid of fabric-covered panels covers the wall behind the desk.",
+   "Wood Slats": "Vertical wooden slats line the wall behind the desk.",
+   "Plain Wall": "The wall behind the desk is plain painted wall.",
+   "Cork Wall": "The wall behind the desk is covered in speckled brown cork."
+  },
+  "window_treatment": {
+   "Sheer Curtains": "Thin, see-through white curtains hang at the windows.",
+   "Linen Side Panels": "Opaque beige linen curtains hang at both sides of each window.",
+   "Venetian Blinds": "Horizontal metal slat blinds cover the windows.",
+   "Bamboo Roman Shades": "Woven bamboo shades are folded up at the top of the windows.",
+   "Wooden Shutters": "White louvred shutter panels cover the windows."
+  }
+ },
+ "definitions": {
+  "furniture_style": "The design of the chairs' frames, the tables and the reception desk, with their wood, metal or cane finish; not the seat fabric.",
+  "wall_color": "The paint colour of the walls (every wall except the wall section behind the reception desk when it has its own finish).",
+  "upholstery": "The fabric of the chairs, benches, sofa and cushions.",
+  "seating_layout": "How the chairs, benches or sofa are arranged: where they stand and which way they face.",
+  "flooring_type": "The floor surface of the room.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "wall_decoration": "What hangs on the free part of the back wall.",
+  "accessory_theme": "The objects placed among the seats and on the side walls: racks, a sculpture, side tables, a screen or shelves.",
+  "acoustic_treatment": "The finish of the wall section behind the reception desk.",
+  "window_treatment": "What covers the windows."
+ },
+ "groups": {
+  "furniture_style": "furniture",
+  "wall_color": "envelope",
+  "upholstery": "soft_furnishings",
+  "seating_layout": "spatial",
+  "flooring_type": "envelope",
+  "lighting_scheme": "lighting",
+  "wall_decoration": "accessories",
+  "accessory_theme": "accessories",
+  "acoustic_treatment": "envelope",
+  "window_treatment": "soft_furnishings"
+ },
+ "operators": {
+  "furniture_style": {
+   "Scandinavian": "kit scandi on chair frames, tables, desk front",
+   "Industrial": "kit industrial",
+   "Mid-Century Modern": "kit midcentury",
+   "Traditional": "kit traditional",
+   "Rattan & Cane": "kit rattan",
+   "Contemporary": "kit contemporary"
+  },
+  "wall_color": {
+   "Warm White": "wall paint #f0ebe1",
+   "Dusty Blue": "wall paint #8ea6bf",
+   "Terracotta": "wall paint #b8653f",
+   "Deep Green": "wall paint #2f5240",
+   "Charcoal": "wall paint #3a3d42",
+   "Blush Pink": "wall paint #ebc6c2"
+  },
+  "upholstery": {
+   "Cognac Leather": "seat colour #8e5129, leather",
+   "Emerald Velvet": "seat colour #1e5a45, velvet",
+   "Oatmeal Linen": "seat colour #d6cab2, linen",
+   "Slate Grey": "seat colour #5d646d, wool",
+   "Mustard Yellow": "seat colour #c8952a, cotton",
+   "Navy Blue": "seat colour #22355c, cotton"
+  },
+  "seating_layout": {
+   "Circle Around a Table": "v2 circle (8 chairs on a 1.4 m ring)",
+   "Rows Along the Walls": "v2 linear, moved from walls 2+1 to walls 2+3",
+   "Small Clusters": "v2 pods",
+   "Bench Rows": "v2 benches (JEV)",
+   "L-Shaped Sofa Corner": "v2 L (procedural)"
+  },
+  "flooring_type": {
+   "Wood-look Vinyl Planks": "v2",
+   "Carpet Tiles": "v2 (proc carpet_tile)",
+   "Polished Concrete": "v2",
+   "Terrazzo": "v2",
+   "Large Ceramic Tiles": "v2",
+   "Herringbone Wood": "v2"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W",
+   "Cool Bright Overhead": "downlights 6000 K",
+   "Large Pendants": "2-3 big pendants, drop 0.9 m",
+   "Wall Sconces": "night: sconces on walls 2/3",
+   "Hidden Cove Glow": "night: cove 2800 K on walls 2 and 3"
+  },
+  "wall_decoration": {
+   "One Large Painting": "one 1.6 m painting on wall 2 left part",
+   "Landscape Photo Mural": "procedural scenic print 3.2 x 1.6 m",
+   "Geometric Colour Blocks": "v2 geo (4 panels)",
+   "Living Green Wall": "v2 green (build.green_wall 3.2 x 1.5 m)",
+   "Gallery Cluster": "v2 cluster (12 frames)"
+  },
+  "accessory_theme": {
+   "Magazine Racks": "v2 racks without plants",
+   "Statement Sculpture": "v2 (1.0-2.3 m sculpture)",
+   "Side Tables": "v2 (4 extra side tables)",
+   "Digital Info Screen": "v2 (build.screen 1.4 x 0.8 m on wall 2)",
+   "Pottery & Books Shelf": "v2 (open shelf unit on wall 2)"
+  },
+  "acoustic_treatment": {
+   "Fabric Panels": "v2 (build.panel_grid, fixed colour instead of the palette)",
+   "Wood Slats": "v2 (build.slats)",
+   "Plain Wall": "v2 none",
+   "Cork Wall": "v2 (Cork002 skin)"
+  },
+  "window_treatment": {
+   "Sheer Curtains": "v2 sheer",
+   "Linen Side Panels": "linen panels only (no sheer), as living room",
+   "Venetian Blinds": "aluminium slat blinds",
+   "Bamboo Roman Shades": "build.roman_shade",
+   "Wooden Shutters": "build.shutters white"
+  }
+ }
+}

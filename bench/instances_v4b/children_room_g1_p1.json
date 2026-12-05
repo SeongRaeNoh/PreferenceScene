@@ -1,0 +1,194 @@
+{
+ "instance_id": "children_room_g1_p1",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g1",
+ "query": "Could you design a children’s room that feels soft, bright, and easy to settle into at night? I’d like it to have a calm, airy feel with simple storage and a cozy little reading spot.",
+ "persona": {
+  "name": "Emilia Sørensen",
+  "age": 34,
+  "occupation": "Pediatric nurse at a city hospital",
+  "lifestyle": "She works long shifts and comes home wanting the house to feel soft and predictable. On her days off she reads with her daughter, keeps to a tidy routine, and prefers natural materials over anything flashy.",
+  "personality_traits": [
+   "gentle",
+   "practical",
+   "orderly"
+  ],
+  "living_situation": "She lives in a two-bedroom apartment with her six-year-old daughter.",
+  "desires": [
+   "She wants the room to feel airy and reassuring, with soft ivory walls, pale wood with visible grain, and a bed for one child shaped like a little house outline. She likes a quiet corner for stories and floor cushions, and she would rather have long open ledges with baskets than anything bulky. The whole room should feel easy to tidy and calm at bedtime.",
+   "She would enjoy thin white drapes that let in plenty of soft window light during the day. A central rug over wooden boards would make the room feel warmer without adding clutter. She does not want anything loud or overstimulating.",
+   "She is drawn to rooms that look safe, bright, and soothing rather than decorated to the point of distraction."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel busy, toy-heavy, or full of bright plastic clutter. She also does not like heavy patterns that make the space feel smaller than it is. Anything that makes bedtime feel noisy or chaotic is a dealbreaker."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Plain Paint",
+  "wall_color": "Warm White",
+  "flooring_type": "Hardwood with Rug",
+  "bed_type": "House-Frame Bed",
+  "furniture_finish": "Natural Light Wood",
+  "storage_solution": "Wall Shelves",
+  "activity_zone": "Reading Nook",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want my daughter’s room to feel soft and predictable, like the day can slow down the moment we step in. I like the long side wall painted the same as everything else, with no pattern at all, and the walls in a gentle ivory tone. The floor should be light wood boards with one large rug in the middle. I picture a low bed inside a house-like frame with a pointed roof, all the furniture in pale natural wood, open shelves fixed to the wall with boxes and baskets, and a cozy corner with a bean bag and floor cushions. Strong daylight should come through thin white curtains, with no lamps on and no pictures or soft toys cluttering anything.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 1.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "House-Frame Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 1.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Natural Light Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 1.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wall Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 1.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 1.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2355
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Emilia wants an airy, reassuring room with soft ivory walls, pale wood, a house-shaped bed outline, and a quiet reading corner. That lines up very closely with the Scandi Calm palette, sheer curtains, natural light wood, and the uncluttered, easy-to-tidy layout of g1.",
+  "persona_index": 0,
+  "call": "v4_assign_children_room_c2"
+ }
+}

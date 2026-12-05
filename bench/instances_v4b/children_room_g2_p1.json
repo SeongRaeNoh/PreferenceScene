@@ -1,0 +1,194 @@
+{
+ "instance_id": "children_room_g2_p1",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g2",
+ "query": "Can you make the children’s room feel cheerful and full of life, with a strong color story and a playful atmosphere? I’d love it to have space for making things, playing, and storing all the everyday bits that come with a busy little one.",
+ "persona": {
+  "name": "Priya Bhatia",
+  "age": 29,
+  "occupation": "Children's dance teacher at a community arts center",
+  "lifestyle": "She spends her days teaching movement, music, and confidence to young children, so she notices color and rhythm everywhere. At home she is upbeat and affectionate, and she likes spaces that feel lively enough for play but still organized enough for real life.",
+  "personality_traits": [
+   "expressive",
+   "energetic",
+   "creative"
+  ],
+  "living_situation": "She lives with her partner and toddler in a rented townhouse.",
+  "desires": [
+   "She wants a room that feels cheerful from the moment the door opens, with a strong color story, playful wall graphics, and furniture painted in red, blue, and yellow accents. She would love a colorful pendant lamp, a making area with art supplies, and plenty of storage for toys and costumes. The room should feel like a place where a child can move, make, and imagine all day.",
+   "She is comfortable with bold window coverings and fun textures, as long as the room still feels intentional. She likes the idea of soft floor tiles that can handle active play. She wants the room to feel happy and stimulating, not sleepy.",
+   "She prefers rooms that invite energy and creativity without becoming sloppy."
+  ],
+  "dislikes": [
+   "She dislikes pale, timid rooms that feel afraid of color. She also dislikes furniture that looks too precious to touch. A room that cannot handle real play would frustrate her quickly."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Geometric Shapes",
+  "wall_color": "Sky Blue",
+  "flooring_type": "Foam Play Mats",
+  "bed_type": "Bunk Bed",
+  "furniture_finish": "Bright Primary Colours",
+  "storage_solution": "Cubby Grid",
+  "activity_zone": "Art & Craft Corner",
+  "lighting_scheme": "Playful Pendant",
+  "window_treatment": "Patterned Curtains",
+  "decor_theme": "Plush Toys"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I love a room that has energy the second you walk in. I want the long side wall to be painted with big coloured triangles and squares, and the other walls in a clear pale blue. The whole floor should be covered in bright interlocking foam squares in several colours. I’d have two beds stacked with a ladder, furniture painted in red, yellow, and blue, and a grid of square cubbies holding coloured fabric bins. In one corner I want an easel and a small table with art supplies. A large colourful pendant lamp should hang low in the middle, with bold printed curtains at the window and lots of large soft toys on the bed and floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Geometric Shapes",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 1.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Foam Play Mats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 1.0
+     }
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 1.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 1.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 1.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 1.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 1.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2353
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Priya is energetic and color-forward, and she wants a room that feels cheerful, playful, and built for movement. g2’s geometric wall, primary colors, art corner, playful pendant, and lively overall mood fit her dance-teacher sensibility very well.",
+  "persona_index": 2,
+  "call": "v4_assign_children_room_c2"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "instance_id": "children_room_g5_p1",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g5",
+ "query": "Could you make the children’s room feel earthy, relaxed, and a bit handmade? I’d like it to have a cozy, lived-in feel with natural materials and a small area for drawing or making things.",
+ "persona": {
+  "name": "Valentina Rojas",
+  "age": 27,
+  "occupation": "Ceramic artist and weekend market seller",
+  "lifestyle": "She works with clay in a studio that is usually covered in sketches, glaze samples, and half-finished pieces. At home she likes slow mornings, plants on the windowsill, and rooms that feel handmade rather than polished.",
+  "personality_traits": [
+   "warm",
+   "artistic",
+   "easygoing"
+  ],
+  "living_situation": "She shares a small house with her partner and their toddler son.",
+  "desires": [
+   "She wants the room to feel earthy and relaxed, with a hand-painted scene of hills and trees, soft ivory walls, and woven furniture that brings in texture. She likes a draped bed, a bamboo shade, and a corner for painting or making small things. The room should feel grounded, cozy, and a little imaginative.",
+   "She would enjoy open ledges with baskets, simple art on the walls, and warm evening lighting. She likes natural materials that age well and do not feel precious. The room should feel lived-in in the best possible way.",
+   "She prefers a space that feels soulful and calm, with handmade character.",
+   ""
+  ],
+  "dislikes": [
+   "She dislikes shiny plastic finishes and rooms that feel too stiff or showroom-like. She also dislikes heavy, overbearing color choices that drown out the warmth of the space. A room with no texture would feel flat to her."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Landscape Mural",
+  "wall_color": "Warm White",
+  "flooring_type": "Cork Floor",
+  "bed_type": "Canopy Bed",
+  "furniture_finish": "Rattan & Cane",
+  "storage_solution": "Wall Shelves",
+  "activity_zone": "Art & Craft Corner",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Bamboo Roman Shade",
+  "decor_theme": "Framed Prints"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like rooms that feel handmade and a little earthy, like something that grew naturally over time. I want the long side wall painted with a large mural of hills, trees, and sky, and the other walls in a soft ivory tone. A speckled light-brown cork floor would suit me, along with a bed for one child with a fabric canopy draped above it. I love furniture woven from light tan rattan and cane, open shelves fixed to the wall with boxes and baskets, and an easel with a small table for art supplies. In the evening, I want a bedside lamp and a floor lamp glowing amber, a woven bamboo shade folded up at the top of the window, and several pictures in frames on the walls.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6",
+   "v4_write_children_room_c7"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Landscape Mural",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 1.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Cork Floor",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 1.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 1.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Rattan & Cane",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wall Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 1.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 1.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shade",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Prints",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 1.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2370
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Valentina is drawn to handmade, earthy interiors with texture and an easy creative spirit. g5’s landscape mural, rattan furniture, cork floor, bamboo shade, and art corner match her warm boho taste closely.",
+  "persona_index": 8,
+  "call": "v4_assign_children_room_c2"
+ }
+}

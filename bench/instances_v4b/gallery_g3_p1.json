@@ -1,0 +1,192 @@
+{
+ "instance_id": "gallery_g3_p1",
+ "room_type": "gallery",
+ "split": "test",
+ "profile_id": "gallery_g3",
+ "query": "I want the gallery to feel warm and tactile, like a place where handmade work really belongs. A relaxed layout with a few natural textures and somewhere to pause would suit it well.",
+ "persona": {
+  "name": "Priya Sen",
+  "age": 29,
+  "occupation": "Textile artist and workshop teacher",
+  "lifestyle": "She teaches weekend classes, dyes fabric in her studio, and spends evenings mending clothes or experimenting with patterns. Her life is practical but creative, and she likes spaces that feel handmade rather than staged.",
+  "personality_traits": [
+   "warm",
+   "inventive",
+   "hands-on"
+  ],
+  "living_situation": "She shares a converted studio apartment with a roommate and keeps most of her materials on open shelves.",
+  "desires": [
+   "She likes a room with tactile surfaces, woven wall pieces, and a relaxed, collected atmosphere.",
+   "She is drawn to warm clay-toned walls, visible texture, and a layout that feels informal rather than rigid.",
+   "She enjoys having a few living plants and simple places to sit while people look around."
+  ],
+  "dislikes": [
+   "She dislikes sterile rooms that feel too polished or impersonal.",
+   "She avoids spaces that are too precious to touch or too carefully matched.",
+   "She is not fond of rooms with heavy visual clutter or a stiff, formal mood."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Hung from Rail",
+  "art_type": "Textile Hangings",
+  "wall_color": "Terracotta",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Terrazzo",
+  "display_fixtures": "Freestanding Partitions",
+  "seating_integration": "Simple Benches",
+  "furniture_arrangement": "One Central Group",
+  "lighting_scheme": "Warm Lamp Glow",
+  "decor_theme": "Floor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want the room to feel handmade and alive, like a studio that has been carefully turned into a gallery. The works should hang on thin wires from a rail along the top of the wall, and they should be large woven textile hangings with bold patterns on wooden rods. I like warm orange-brown clay walls, a back wall of bare brick with visible mortar lines, and a polished floor with small coloured stone chips. Free-standing partition walls can carry the work, and I only need one or two plain backless benches. I want everything gathered in one compact group in the middle, with empty floor all around it. In the evening, amber floor lamps should be the only light, and I want several large potted plants on the floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2",
+   "v4_write_gallery_c5"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "hanging_style": {
+     "pred": "Hung from Rail",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 0.0,
+      "Symmetrical Grid": 0.0,
+      "Hung from Rail": 1.0
+     }
+    },
+    "art_type": {
+     "pred": "Textile Hangings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 0.0,
+      "Black-and-White Photographs": 0.0,
+      "Classical Paintings": 0.0,
+      "Textile Hangings": 1.0
+     }
+    },
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 0.0,
+      "Terracotta": 1.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Panelling": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Large Format Tile": 0.0,
+      "Terrazzo": 1.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "Freestanding Partitions",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 0.0,
+      "Glass Vitrines": 0.0,
+      "Freestanding Partitions": 1.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Simple Benches",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 1.0,
+      "Lounge Sofas": 0.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "One Central Group",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 0.0,
+      "One Central Group": 1.0,
+      "Two Separate Groups": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Picture Lights in the Dark": 0.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Floor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 1.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2312
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Priya likes tactile surfaces, woven work, plants, and an informal handmade feel, so the bohemian artisan profile is a natural fit. The terracotta walls, exposed brick, and textile-focused display language mirror both her studio life and her dislike of sterile polish.",
+  "persona_index": 4,
+  "call": "v4_assign_gallery_c4"
+ }
+}

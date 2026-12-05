@@ -1,0 +1,325 @@
+{
+ "scene_type": "gallery",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "gallery_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "hanging_style": "Sparse Single Row",
+    "art_type": "Abstract Paintings",
+    "wall_color": "Gallery White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Polished Concrete",
+    "display_fixtures": "White Plinths",
+    "seating_integration": "No Seating",
+    "furniture_arrangement": "Along the Walls",
+    "lighting_scheme": "Cool Bright Overhead",
+    "decor_theme": "No Decor"
+   },
+   "style_note": {
+    "design style": "Crisp Minimalism: A spare contemporary gallery with a disciplined, uncluttered look that puts total emphasis on the art.",
+    "target mood": "Quiet Clarity: The room should feel bright, calm, and mentally clean, like a focused viewing space."
+   },
+   "reasons": {
+    "hanging_style": "A few large works in a single row keep the wall lines clean and suit the restrained minimalist character.",
+    "art_type": "Large, bright abstract canvases bring the only strong color and energy the spare room needs.",
+    "wall_color": "Bright white walls maximize the sense of openness and let the abstract paintings read crisply.",
+    "feature_wall": "A plain back wall preserves the seamless, architectural simplicity this style depends on.",
+    "flooring_type": "Polished concrete reinforces the cool, modern feel and keeps the gallery visually minimal.",
+    "display_fixtures": "White plinths are discreet and sculptural, matching the clean gallery language without distracting from the art.",
+    "seating_integration": "Removing seats maintains the uncluttered, almost meditative simplicity of the room.",
+    "furniture_arrangement": "Keeping all pieces at the perimeter leaves the center open and preserves the gallery’s airy emptiness.",
+    "lighting_scheme": "Even bluish overhead light creates a precise, daylight-like clarity that flatters the minimalist composition.",
+    "decor_theme": "No extra decor is the most faithful choice for a pared-back room where nothing should compete with the art."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "gallery_g2",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "hanging_style": "Salon Hang",
+    "art_type": "Classical Paintings",
+    "wall_color": "Deep Red",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "display_fixtures": "Glass Vitrines",
+    "seating_integration": "Lounge Sofas",
+    "furniture_arrangement": "Along the Walls",
+    "lighting_scheme": "Picture Lights in the Dark",
+    "decor_theme": "Clock, Trunk & Globe"
+   },
+   "style_note": {
+    "design style": "Old-World Salon: A traditional, richly finished gallery that feels formal, cultured, and historically rooted.",
+    "target mood": "Refined Warmth: The space should feel elegant and enveloping, like a private museum room in a grand house."
+   },
+   "reasons": {
+    "hanging_style": "Dense salon hanging suits a layered classical collection and creates the curated abundance expected in a traditional salon.",
+    "art_type": "Old-style portraits and landscapes in gold frames are the most natural fit for a heritage-minded room.",
+    "wall_color": "Deep red walls give the gallery a rich, ceremonial backdrop that echoes historic museum interiors.",
+    "feature_wall": "Wood panelling adds the formal, old-world gravitas that pairs well with classical paintings and deep color.",
+    "flooring_type": "Herringbone parquet brings warmth and a timeless period character that supports the salon atmosphere.",
+    "display_fixtures": "Glass vitrines give precious objects a museum-like presentation that feels appropriate in a traditional setting.",
+    "seating_integration": "A sofa and armchairs invite slow viewing and fit the relaxed, cultivated rhythm of a salon.",
+    "furniture_arrangement": "Placing furnishings at the edges keeps the central floor open while preserving a classic room layout.",
+    "lighting_scheme": "Individual picture lights create a dramatic, connoisseur-style viewing experience that suits classical art.",
+    "decor_theme": "These antique-like accents reinforce the sense of heritage, travel, and educated collecting."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "gallery_g3",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "hanging_style": "Hung from Rail",
+    "art_type": "Textile Hangings",
+    "wall_color": "Terracotta",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Terrazzo",
+    "display_fixtures": "Freestanding Partitions",
+    "seating_integration": "Simple Benches",
+    "furniture_arrangement": "One Central Group",
+    "lighting_scheme": "Warm Lamp Glow",
+    "decor_theme": "Floor Plants"
+   },
+   "style_note": {
+    "design style": "Bohemian Artisan: A warm, collected gallery inspired by craft, texture, and an easy handmade feel.",
+    "target mood": "Relaxed Vitality: The room should feel welcoming, tactile, and lightly improvisational, like a creative studio converted into a gallery."
+   },
+   "reasons": {
+    "hanging_style": "Art hung from a rail feels informal and craft-led, which suits the handmade spirit of the room.",
+    "art_type": "Bold woven hangings are the most authentic expression of a texture-rich, artisan-centered gallery.",
+    "wall_color": "Terracotta walls add earthy warmth that complements woven materials and bohemian color palettes.",
+    "feature_wall": "Exposed brick brings rustic texture and a slightly unfinished quality that matches the bohemian mood.",
+    "flooring_type": "Terrazzo adds playful speckling and a handmade, lived-in quality that pairs well with eclectic craft objects.",
+    "display_fixtures": "Partitions let the textiles layer through the room and create a more informal, studio-like exhibition feel.",
+    "seating_integration": "Plain benches keep the seating unobtrusive while still giving visitors a place to pause and look closely.",
+    "furniture_arrangement": "A compact central cluster creates a gathered, workshop-like feeling that suits this relaxed bohemian layout.",
+    "lighting_scheme": "Amber lamp light flatters woven surfaces and makes the room feel intimate and handmade.",
+    "decor_theme": "Large plants add softness and living texture, reinforcing the room’s abundant, organic character."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "gallery_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "hanging_style": "Sparse Single Row",
+    "art_type": "Black-and-White Photographs",
+    "wall_color": "Navy Blue",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Polished Concrete",
+    "display_fixtures": "Freestanding Partitions",
+    "seating_integration": "Simple Benches",
+    "furniture_arrangement": "One Central Group",
+    "lighting_scheme": "Cool Bright Overhead",
+    "decor_theme": "Floor Sculptures"
+   },
+   "style_note": {
+    "design style": "Industrial Editorial: A sharp, urban gallery with a raw envelope and a slightly severe, magazine-like edge.",
+    "target mood": "Focused Drama: The space should feel intense and highly legible, with strong contrast and an uncompromising contemporary attitude."
+   },
+   "reasons": {
+    "hanging_style": "A few works spaced in one line keeps the room stark and controlled, which suits an industrial gallery.",
+    "art_type": "Black-and-white photography matches the hard contrast and urban restraint of the design.",
+    "wall_color": "Navy blue gives the room a moody, polished seriousness without losing its contemporary edge.",
+    "feature_wall": "Raw concrete is the clearest industrial finish and anchors the room in an honest, architectural materiality.",
+    "flooring_type": "Polished concrete continues the industrial language and makes the room feel crisp and gallery-like.",
+    "display_fixtures": "Freestanding partitions echo the architecture and provide a flexible, exhibition-driven way to shape the room.",
+    "seating_integration": "Simple benches offer brief rest without softening the room’s firm, editorial attitude.",
+    "furniture_arrangement": "A tight central cluster creates a deliberately composed focal point in an otherwise austere room.",
+    "lighting_scheme": "Bright overhead light emphasizes textures and shadows while keeping the space unapologetically modern.",
+    "decor_theme": "A few large sculptures add presence and depth without compromising the clean industrial reading."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "gallery_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "hanging_style": "Symmetrical Grid",
+    "art_type": "Black-and-White Photographs",
+    "wall_color": "Gallery White",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "display_fixtures": "White Plinths",
+    "seating_integration": "Simple Benches",
+    "furniture_arrangement": "Along the Walls",
+    "lighting_scheme": "Bright Daylight",
+    "decor_theme": "Floor Plants"
+   },
+   "style_note": {
+    "design style": "Scandinavian Light: A bright, orderly gallery with natural materials and a sense of calm everyday elegance.",
+    "target mood": "Airy Ease: The room should feel open, fresh, and quietly welcoming, with no visual clutter."
+   },
+   "reasons": {
+    "hanging_style": "An even grid reinforces the Scandinavian preference for order, balance, and visual calm.",
+    "art_type": "Black-and-white photography keeps the palette restrained and pairs well with the room’s crisp geometry.",
+    "wall_color": "Gallery white maximizes brightness and supports the airy, sunlit feeling this style wants.",
+    "feature_wall": "Light wood panelling introduces warmth and a natural texture that softens the white envelope.",
+    "flooring_type": "Herringbone parquet adds subtle craftsmanship and warmth while staying refined and understated.",
+    "display_fixtures": "White plinths feel light and unobtrusive, allowing the space to remain visually open.",
+    "seating_integration": "Simple benches are practical and visually light, which matches the Scandinavian emphasis on utility.",
+    "furniture_arrangement": "Keeping everything to the sides preserves a clear central circulation zone and an uncluttered plan.",
+    "lighting_scheme": "Strong daylight gives the room a fresh, natural quality that is central to the Scandinavian mood.",
+    "decor_theme": "A few plants add softness and life without disturbing the room’s clean, calm order."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "gallery_g6",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "hanging_style": "Salon Hang",
+    "art_type": "Classical Paintings",
+    "wall_color": "Blush Pink",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Terrazzo",
+    "display_fixtures": "Glass Vitrines",
+    "seating_integration": "Lounge Sofas",
+    "furniture_arrangement": "Two Separate Groups",
+    "lighting_scheme": "Warm Lamp Glow",
+    "decor_theme": "Clock, Trunk & Globe"
+   },
+   "style_note": {
+    "design style": "Eclectic Heritage Mix: A layered gallery that blends decorative charm, old-world references, and a slightly collected feel.",
+    "target mood": "Inviting Curiosity: The room should feel sociable and visually rich, as if every corner has something interesting to notice."
+   },
+   "reasons": {
+    "hanging_style": "Salon hanging suits an eclectic, collected sensibility where abundance is part of the appeal.",
+    "art_type": "Classical paintings add historical weight and work well in a room that mixes old and new references.",
+    "wall_color": "Blush pink gives the room a softened, decorative glow that supports the eclectic and welcoming mood.",
+    "feature_wall": "Exposed brick adds textural contrast and keeps the room from feeling too formal or polished.",
+    "flooring_type": "Terrazzo introduces playful pattern and visual complexity that suits an eclectic interior.",
+    "display_fixtures": "Glass vitrines add a collected, cabinet-of-curiosities feeling that pairs with the room’s heritage theme.",
+    "seating_integration": "Lounge seating encourages lingering and gives the gallery a sociable, drawing-room quality.",
+    "furniture_arrangement": "Splitting the room into two clusters makes the layout feel more conversational and layered.",
+    "lighting_scheme": "Warm lamplight gives the space an intimate, lived-in atmosphere that suits the eclectic mix.",
+    "decor_theme": "These antique objects strengthen the sense of travel, history, and collected personality."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "gallery_g7",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "hanging_style": "Hung from Rail",
+    "art_type": "Black-and-White Photographs",
+    "wall_color": "Gallery White",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Large Format Tile",
+    "display_fixtures": "Freestanding Partitions",
+    "seating_integration": "Simple Benches",
+    "furniture_arrangement": "Two Separate Groups",
+    "lighting_scheme": "Picture Lights in the Dark",
+    "decor_theme": "Floor Plants"
+   },
+   "style_note": {
+    "design style": "Quiet Modernism: A restrained, serene gallery that feels contemporary, orderly, and gently architectural.",
+    "target mood": "Measured Calm: The room should feel quiet and thoughtful, with just enough structure to feel composed but not severe."
+   },
+   "reasons": {
+    "hanging_style": "Hanging from a rail creates a neat, architectural line that fits a calm modern interior.",
+    "art_type": "Black-and-white photographs keep the visual language restrained and intellectually quiet.",
+    "wall_color": "Gallery white keeps the room bright and neutral, which supports the understated modern mood.",
+    "feature_wall": "Wood panelling introduces gentle warmth so the minimalism does not feel cold or clinical.",
+    "flooring_type": "Large format tile gives a clean, continuous surface that reinforces the room’s tidy modernism.",
+    "display_fixtures": "Freestanding partitions allow a quiet, flexible layout that still feels architectural and controlled.",
+    "seating_integration": "Simple benches are enough for pauses without interrupting the room’s calm simplicity.",
+    "furniture_arrangement": "Two distant groups create a balanced but understated rhythm that fits a contemplative circulation path.",
+    "lighting_scheme": "Individual picture lights provide focused viewing and a hushed, gallery-like atmosphere.",
+    "decor_theme": "A few plants soften the geometry and keep the room from feeling too stark."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "gallery_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "hanging_style": "Symmetrical Grid",
+    "art_type": "Abstract Paintings",
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Terrazzo",
+    "display_fixtures": "Freestanding Partitions",
+    "seating_integration": "Lounge Sofas",
+    "furniture_arrangement": "Two Separate Groups",
+    "lighting_scheme": "Picture Lights in the Dark",
+    "decor_theme": "Video Screens"
+   },
+   "style_note": {
+    "design style": "Immersive Contemporary: A dark, dramatic gallery designed for high-impact viewing and a more theatrical contemporary experience.",
+    "target mood": "Electric Nighttime: The room should feel immersive and slightly cinematic, with strong contrast and a sense of intensity."
+   },
+   "reasons": {
+    "hanging_style": "A precise grid gives the room a controlled, almost exhibition-lab precision that works well in a dramatic contemporary setting.",
+    "art_type": "Bold abstract paintings add the strongest visual pulse and suit the room’s theatrical energy.",
+    "wall_color": "Charcoal walls deepen contrast and make the space feel enveloping and nocturnal.",
+    "feature_wall": "Raw concrete adds a stark material edge that keeps the room rooted in an urban contemporary aesthetic.",
+    "flooring_type": "Terrazzo brings a lively speckled surface that keeps the dark room from feeling monotonous.",
+    "display_fixtures": "Freestanding partitions help choreograph the space like an installation and support a flexible contemporary display.",
+    "seating_integration": "Lounge sofas encourage extended looking and give the gallery a more immersive, lounge-like character.",
+    "furniture_arrangement": "Two groups create an intentional sense of progression and make the room feel more like a sequence of experiences.",
+    "lighting_scheme": "Individual artwork lights against a dark room heighten drama and keep attention locked on the displays.",
+    "decor_theme": "Bright video screens add a multimedia layer that matches the gallery’s immersive and futuristic mood."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_gallery_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

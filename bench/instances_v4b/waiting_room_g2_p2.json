@@ -1,0 +1,204 @@
+{
+ "instance_id": "waiting_room_g2_p2",
+ "room_type": "waiting_room",
+ "split": "test",
+ "profile_id": "waiting_room_g2",
+ "query": "I’d like this waiting room to feel clear and straightforward at a glance, with a layout that makes sense right away. A little contrast and structure would be great, as long as it still feels functional and easy to navigate.",
+ "persona": {
+  "name": "Erin Walsh",
+  "age": 33,
+  "occupation": "City planner for the municipal housing department",
+  "lifestyle": "She spends her weekdays reviewing site plans, meeting community groups, and trying to make public spaces more legible and humane. She lives alone in a compact apartment, keeps her belongings tightly organized, and likes rooms that make sense immediately.",
+  "personality_traits": [
+   "systematic",
+   "clear-minded",
+   "pragmatic"
+  ],
+  "living_situation": "She lives in a studio apartment with built-in storage and a fold-out desk.",
+  "desires": [
+   "She likes a waiting room that feels graphic, efficient, and easy to read at a glance.",
+   "She is comfortable with a sharper contrast of light and dark if the space still feels open and functional.",
+   "She prefers seating that is practical and clearly arranged, with just enough art or color to keep the room from feeling sterile."
+  ],
+  "dislikes": [
+   "She dislikes vague layouts that waste space or make the purpose of the room hard to understand.",
+   "She is not fond of overdecorated interiors that obscure circulation and wayfinding.",
+   "She also avoids rooms that feel too precious, because she wants public spaces to work hard for the people using them."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Charcoal",
+  "upholstery": "Slate Grey",
+  "seating_layout": "Bench Rows",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Cool Bright Overhead",
+  "wall_decoration": "Geometric Colour Blocks",
+  "accessory_theme": "Digital Info Screen",
+  "acoustic_treatment": "Wood Slats",
+  "window_treatment": "Venetian Blinds"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "For me, a waiting room should make sense instantly, without anything decorative getting in the way of the flow. I want black steel frames and dark rough wood tops on the furniture, walls painted a very dark grey that almost disappears, and mid-to-dark grey woven seats that can handle heavy use. The benches should run in parallel rows through the middle, all aimed at reception, over a smooth grey concrete floor with a slight sheen. Bright cool bluish-white light from ceiling spotlights should fill the room evenly. I also want bold geometric colour blocks on the back wall, a big wall-mounted information screen, vertical wooden slats behind the desk, and horizontal metal blinds on the windows.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_waiting_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 1.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "Bench Rows",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 0.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 0.0,
+      "Bench Rows": 1.0,
+      "L-Shaped Sofa Corner": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Terrazzo": 0.0,
+      "Large Ceramic Tiles": 0.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Large Pendants": 0.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 0.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 1.0,
+      "Living Green Wall": 0.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 0.0,
+      "Digital Info Screen": 1.0,
+      "Pottery & Books Shelf": 0.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 1.0,
+      "Plain Wall": 0.0,
+      "Cork Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2654
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Erin is highly responsive to legible, efficient public spaces, so the industrial waiting room suits her pragmatic mindset. The strong contrast, clear circulation, digital information screen, and durable materials make the room feel easy to read and functionally sharp.",
+  "persona_index": 16,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

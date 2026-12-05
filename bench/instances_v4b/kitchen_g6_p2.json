@@ -1,0 +1,199 @@
+{
+ "instance_id": "kitchen_g6_p2",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g6",
+ "query": "Please make the kitchen feel timeless, comfortable, and easy to live in. I’d love a few places for treasured things and a little decorative charm, but nothing too fussy.",
+ "persona": {
+  "name": "Beatrice Novak",
+  "age": 67,
+  "occupation": "Retired librarian",
+  "lifestyle": "She spends mornings reading, afternoons gardening, and evenings cooking simple meals while listening to the radio. She keeps sentimental objects, but only the ones that earn their place. Her tastes are quiet, thoughtful, and rooted in memory rather than fashion.",
+  "personality_traits": [
+   "gentle",
+   "introspective",
+   "orderly"
+  ],
+  "living_situation": "She lives alone in a small house and welcomes grandchildren on Sundays.",
+  "desires": [
+   "She wants a kitchen that feels comforting, timeless, and easy to move around in.",
+   "She likes a little decorative charm, some framed art, and places for treasured dishes.",
+   "She appreciates a room that feels cared for without becoming fussy."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too stark or impersonal.",
+   "She avoids overly dark, severe spaces that make the house feel smaller.",
+   "She does not like kitchens that seem designed for photos instead of everyday life."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "White",
+  "upper_cabinets": "Glass-Front Cabinets",
+  "countertop_material": "Butcher Block Wood",
+  "backsplash_type": "White Subway Tile",
+  "wall_color": "Blush Pink",
+  "flooring_type": "Wide Plank Wood",
+  "spatial_layout": "L-Shape Corner",
+  "lighting_scheme": "Pendant Row",
+  "dining_seating": "Built-in Banquette",
+  "decor_theme": "Art & Ceramics"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a kitchen that feels comforting, slightly nostalgic, and easy to live with. Give me fresh cream cabinet fronts, glass-doored cupboards with stacked dishes, and strip-wood counters that look as if they’ve been loved for years. I want glossy rectangular backsplash tiles, pale pink walls, and broad straight floorboards underfoot. The counters should form an L, with three low pendant lamps glowing in the evening above a built-in upholstered bench and a little table. Framed pictures and ceramic vases would make it feel personal without clutter, like the sort of room you linger in after dessert.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2",
+   "v4_write_kitchen_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_kitchen_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": 0.89,
+     "correct": true,
+     "confidence": 0.86,
+     "probs": {
+      "White": 0.89,
+      "Light Oak": 0.1,
+      "Sage Green": 0.01,
+      "Navy Blue": 0.0,
+      "Matte Black": 0.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "Glass-Front Cabinets",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Closed Wall Cabinets": 0.01,
+      "Glass-Front Cabinets": 0.99,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 0.0
+     }
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 1.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 0.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 0.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 1.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 1.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 0.0,
+      "L-Shape Corner": 1.0,
+      "Straight Single-Wall": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 1.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Built-in Banquette",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 0.0,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 1.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 0.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2407
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Beatrice likes comforting, timeless rooms with a little decorative charm and space for treasured dishes. The soft color, classic cabinetry, and welcoming banquette create a cared-for, traditional atmosphere that matches her thoughtful, nostalgic sensibility.",
+  "persona_index": 11,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

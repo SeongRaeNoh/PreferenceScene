@@ -1,0 +1,201 @@
+{
+ "instance_id": "dining_room_g3_p1",
+ "room_type": "dining_room",
+ "split": "test",
+ "profile_id": "dining_room_g3",
+ "query": "Can you design a dining room that feels a little raw and urban, with enough texture and presence to suit a loft space? I want it to work for everyday life too, not just for show.",
+ "persona": {
+  "name": "Priya Nair",
+  "age": 41,
+  "occupation": "Freelance set designer for theatre and film",
+  "lifestyle": "She works irregular hours, often bringing home material samples and sketches, and she enjoys the drama of transforming ordinary spaces. At home she prefers a low-key routine, takeaway meals, and a place that feels substantial and a little dramatic at night.",
+  "personality_traits": [
+   "creative",
+   "confident",
+   "independent"
+  ],
+  "living_situation": "She lives in a large converted loft with one teenage child visiting on weekends.",
+  "desires": [
+   "She wants a dining room that feels raw, urban, and atmospheric, with strong materials and a sense of depth after dark.",
+   "She likes a long table for shared meals and working sessions, plus surfaces that show texture rather than trying to hide it.",
+   "She would enjoy a space that feels like an artist’s loft, practical enough for daily life but bold enough for hosting."
+  ],
+  "dislikes": [
+   "She dislikes soft, overly pretty rooms that feel like they belong to someone else.",
+   "She avoids delicate furniture, pale fluffiness, and anything that looks too polished to touch.",
+   "She does not want a dining room that feels timid, generic, or overly sweet."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Pendant Row",
+  "furniture_style": "Industrial",
+  "table_shape": "Long Rectangular Table",
+  "seating_arrangement": "Bench and Chairs",
+  "storage_solution": "Wine Rack Wall",
+  "window_treatment": "Venetian Blinds",
+  "table_setting": "Bare Table"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want the room to feel dark, grounded, and a little theatrical after sunset. The walls should be very dark grey, almost black, while the back wall is bare brick with visible mortar lines. Underfoot, I want a smooth polished concrete floor. In the evening, three glowing pendant lamps should hang low over the table, with the windows left dark. The furniture needs black steel frames and dark, rough wood tops. I want a long, narrow rectangular table for eight, with a backless bench on one side and chairs on the others. A tall rack of wine bottles should stand against the wall, horizontal metal slat blinds should cover the windows, and the table should stay completely bare.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1",
+   "v4_write_dining_room_c4",
+   "v4_write_dining_room_c5"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_dining_room_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 1.0,
+      "Wall Sconces": 0.0,
+      "Warm Lamp Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "table_shape": {
+     "pred": "Long Rectangular Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 1.0,
+      "Oval Table": 0.0,
+      "Round Table": 0.0,
+      "Square Table": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Bench and Chairs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 0.0,
+      "Bench and Chairs": 1.0,
+      "Corner Banquette": 0.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wine Rack Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 0.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 0.0,
+      "Wine Rack Wall": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "table_setting": {
+     "pred": "Bare Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 1.0,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 0.0,
+      "Flower Centrepiece": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2606
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Priya wants something raw, urban, and atmospheric, and this loft-like industrial room delivers exactly that. The exposed brick, concrete floor, long rectangular table, and dark evening lighting feel bold and practical for both working and entertaining.",
+  "persona_index": 4,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

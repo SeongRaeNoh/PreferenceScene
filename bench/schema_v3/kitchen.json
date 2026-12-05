@@ -1,0 +1,235 @@
+{
+ "scene_type": "kitchen",
+ "version": "v3",
+ "attributes": {
+  "cabinet_color": [
+   "White",
+   "Light Oak",
+   "Sage Green",
+   "Navy Blue",
+   "Matte Black"
+  ],
+  "upper_cabinets": [
+   "Closed Wall Cabinets",
+   "Glass-Front Cabinets",
+   "Open Shelves",
+   "No Upper Storage"
+  ],
+  "countertop_material": [
+   "Engineered Quartz",
+   "Butcher Block Wood",
+   "Polished Concrete",
+   "Natural Marble",
+   "Classic Granite",
+   "Stainless Steel"
+  ],
+  "backsplash_type": [
+   "Full Slab Extension",
+   "Exposed Brick",
+   "White Subway Tile",
+   "Hexagon Mosaic",
+   "Patterned Cement Tile"
+  ],
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "flooring_type": [
+   "Wide Plank Wood",
+   "Black-and-White Checkerboard",
+   "Terracotta Tiles",
+   "Polished Concrete",
+   "Large Pale Tiles"
+  ],
+  "spatial_layout": [
+   "Island Centered",
+   "L-Shape Corner",
+   "Straight Single-Wall"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Cool Bright Overhead",
+   "Pendant Row",
+   "Under-Cabinet Glow",
+   "Wall Sconces"
+  ],
+  "dining_seating": [
+   "Bar Stools at Counter",
+   "Small Dining Table",
+   "Built-in Banquette",
+   "No Seating"
+  ],
+  "decor_theme": [
+   "Bare Counters",
+   "Cookware on Display",
+   "Potted Herbs",
+   "Art & Ceramics"
+  ]
+ },
+ "descriptions": {
+  "cabinet_color": {
+   "White": "The cabinet fronts are painted plain white.",
+   "Light Oak": "Cabinet doors in pale natural oak with visible grain.",
+   "Sage Green": "Cabinet doors painted a soft grey-green.",
+   "Navy Blue": "Cabinet doors painted a dark navy blue.",
+   "Matte Black": "Cabinet doors in flat, matte black."
+  },
+  "upper_cabinets": {
+   "Closed Wall Cabinets": "Closed cabinets with plain doors line the wall above the counters.",
+   "Glass-Front Cabinets": "Wall cabinets with glass doors show stacked dishes inside.",
+   "Open Shelves": "Open shelves hold plates, bowls and jars above the counters.",
+   "No Upper Storage": "The wall above the counters is left bare."
+  },
+  "countertop_material": {
+   "Engineered Quartz": "Uniform white or grey counters with a fine, even speckle.",
+   "Butcher Block Wood": "Thick wooden counters made of visible strips of wood.",
+   "Polished Concrete": "Smooth grey concrete counters.",
+   "Natural Marble": "Marble counters with visible veins.",
+   "Classic Granite": "Dark speckled granite counters with mineral flecks.",
+   "Stainless Steel": "Brushed metal counters with a steel sheen."
+  },
+  "backsplash_type": {
+   "Full Slab Extension": "The countertop material continues up the wall behind the counters.",
+   "Exposed Brick": "Bare brick with mortar lines on the wall behind the counters.",
+   "White Subway Tile": "Glossy white rectangular tiles behind the counters.",
+   "Hexagon Mosaic": "Small hexagonal mosaic tiles behind the counters.",
+   "Patterned Cement Tile": "Square tiles with a bold, repeating printed pattern behind the counters."
+  },
+  "wall_color": {
+   "Warm White": "Walls painted a soft, warm white.",
+   "Dusty Blue": "Walls painted a soft greyish blue.",
+   "Terracotta": "Walls painted a warm orange-brown clay colour.",
+   "Deep Green": "Walls painted a dark forest green.",
+   "Charcoal": "Walls painted a very dark grey, almost black.",
+   "Blush Pink": "Walls painted a pale, soft pink."
+  },
+  "flooring_type": {
+   "Wide Plank Wood": "Wide, straight wooden floorboards.",
+   "Black-and-White Checkerboard": "Black and white square tiles laid like a chessboard.",
+   "Terracotta Tiles": "Square unglazed orange-brown clay tiles.",
+   "Polished Concrete": "A smooth, slightly shiny grey concrete floor.",
+   "Large Pale Tiles": "Large plain cream-coloured tiles with thin grout lines."
+  },
+  "spatial_layout": {
+   "Island Centered": "Counters along the walls plus a freestanding island in the middle of the room.",
+   "L-Shape Corner": "Counters run along two adjoining walls and form an L.",
+   "Straight Single-Wall": "All counters and appliances stand along one wall."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight streams through the window; no lamps are lit.",
+   "Cool Bright Overhead": "Evening: bright, cool bluish-white light from spotlights on ceiling tracks fills the room; the window is dark.",
+   "Pendant Row": "Evening: three glowing pendant lamps hang low on long cords.",
+   "Under-Cabinet Glow": "Evening: bright strips just above the counters light the backsplash; the rest of the room is dim.",
+   "Wall Sconces": "Evening: warm wall lamps glow on the walls above the counters."
+  },
+  "dining_seating": {
+   "Bar Stools at Counter": "Two to four tall bar stools stand in the kitchen.",
+   "Small Dining Table": "A small freestanding table with chairs.",
+   "Built-in Banquette": "A built-in upholstered bench along the wall with a table in front of it.",
+   "No Seating": "There is no seating in the kitchen."
+  },
+  "decor_theme": {
+   "Bare Counters": "Nothing stands on the counters and no art or ornaments are on show.",
+   "Cookware on Display": "Pots, pans and utensils hang from a wall rail and stand on the counters.",
+   "Potted Herbs": "Many potted herbs and plants on the counters and the window sill.",
+   "Art & Ceramics": "Framed art on the walls and decorative ceramic vases on the counters."
+  }
+ },
+ "definitions": {
+  "cabinet_color": "The colour or wood finish of the cabinet doors and drawer fronts.",
+  "upper_cabinets": "What is on the wall above the counters: closed cabinets, glass cabinets, open shelves or nothing.",
+  "countertop_material": "The material of the counter tops and of the island top.",
+  "backsplash_type": "The wall surface between the counters and the wall cabinets.",
+  "wall_color": "The paint colour of the walls that are not covered by cabinets or the backsplash.",
+  "flooring_type": "The floor surface of the kitchen.",
+  "spatial_layout": "The plan of the counter runs: along which walls they stand and whether there is an island or a peninsula.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "dining_seating": "The seats for eating in the kitchen.",
+  "decor_theme": "The decorative and everyday objects on the counters, the window sill and the walls (the crockery on open shelves or behind glass doors belongs to the upper storage)."
+ },
+ "groups": {
+  "cabinet_color": "furniture",
+  "upper_cabinets": "furniture",
+  "countertop_material": "furniture",
+  "backsplash_type": "envelope",
+  "wall_color": "envelope",
+  "flooring_type": "envelope",
+  "spatial_layout": "spatial",
+  "lighting_scheme": "lighting",
+  "dining_seating": "furniture",
+  "decor_theme": "accessories"
+ },
+ "operators": {
+  "cabinet_color": {
+   "White": "fronts paint #f2f1ec, satin",
+   "Light Oak": "fronts Wood texture, light",
+   "Sage Green": "fronts paint #8fa38a",
+   "Navy Blue": "fronts paint #24324f",
+   "Matte Black": "fronts paint #1c1c1c, roughness 0.8"
+  },
+  "upper_cabinets": {
+   "Closed Wall Cabinets": "build.wall_cabinets kind=closed",
+   "Glass-Front Cabinets": "build.wall_cabinets kind=glass + dishes",
+   "Open Shelves": "open shelves with dishes",
+   "No Upper Storage": "no uppers; backsplash up to 1.45 m, paint above"
+  },
+  "countertop_material": {
+   "Engineered Quartz": "v2 (JEV over Marble/Terrazzo/Granite)",
+   "Butcher Block Wood": "v2 (Wood)",
+   "Polished Concrete": "v2 (Concrete)",
+   "Natural Marble": "v2 (Marble)",
+   "Classic Granite": "v2 (Granite)",
+   "Stainless Steel": "v2 steel shader"
+  },
+  "backsplash_type": {
+   "Full Slab Extension": "v2 same=True",
+   "Exposed Brick": "v2 Bricks",
+   "White Subway Tile": "v2 Tiles[subway]",
+   "Hexagon Mosaic": "v2 pat hexmosaic (fixed colours instead of the palette)",
+   "Patterned Cement Tile": "procedural 'encaustic' pattern, fixed colours"
+  },
+  "wall_color": {
+   "Warm White": "wall paint #f0ebe1",
+   "Dusty Blue": "wall paint #8ea6bf",
+   "Terracotta": "wall paint #b8653f",
+   "Deep Green": "wall paint #2f5240",
+   "Charcoal": "wall paint #3a3d42",
+   "Blush Pink": "wall paint #ebc6c2"
+  },
+  "flooring_type": {
+   "Wide Plank Wood": "WoodFloor",
+   "Black-and-White Checkerboard": "procedural floor_skin 'checker'",
+   "Terracotta Tiles": "Tiles tinted terracotta or procedural square tiles #b4633e",
+   "Polished Concrete": "Concrete + gloss skin",
+   "Large Pale Tiles": "Tiles/Porcelain, cream"
+  },
+  "spatial_layout": {
+   "Island Centered": "v2 island",
+   "L-Shape Corner": "v2 L (walls 2 and 3)",
+   "Straight Single-Wall": "v2 single (wall 2)"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W, lamps off",
+   "Cool Bright Overhead": "night: two black ceiling tracks (rods 0.3 m), 5 spot cans each with glowing lenses (strength 1500), ceiling 80 W 5600 K, wb_r -3.5, ev -0.6",
+   "Pendant Row": "night: 3 opal globe pendants (strength 150) over the island, the dining table or the bar counter; ev -2.2",
+   "Under-Cabinet Glow": "night: emissive strips under the wall cabinets (strength 2400), 3000 K; ev -2.6 (rest of the room dim)",
+   "Wall Sconces": "night: sconces on walls 2/3"
+  },
+  "dining_seating": {
+   "Bar Stools at Counter": "v2 stools (JEV)",
+   "Small Dining Table": "v2 table",
+   "Built-in Banquette": "v2 banquette (front-left corner)",
+   "No Seating": "v2 none"
+  },
+  "decor_theme": {
+   "Bare Counters": "no decor",
+   "Cookware on Display": "wall rail with pans on wall 2/3 + cookware and small appliances on counters",
+   "Potted Herbs": "7 plants",
+   "Art & Ceramics": "2-3 frames on free wall + 3-4 vases"
+  }
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "instance_id": "children_room_g8_p1",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g8",
+ "query": "Could you design a children’s room that feels bright, happy, and full of energy? I’d love a playful look with bold color and a space that works for art, play, and everyday life.",
+ "persona": {
+  "name": "Tessa Bloom",
+  "age": 28,
+  "occupation": "Preschool aide and mural assistant",
+  "lifestyle": "She spends her days with crayons, sticker charts, and paint samples, so she has a strong sense of what children gravitate toward. At home she is upbeat and playful, and she likes interiors that feel cheerful without becoming messy.",
+  "personality_traits": [
+   "bright",
+   "inventive",
+   "friendly"
+  ],
+  "living_situation": "She lives with her partner in a small house and is setting up a room for their first child.",
+  "desires": [
+   "She wants the room to feel bold and happy, with oversized dot motifs, a cheerful yellow palette, and furniture in red, blue, and yellow accents. She would like a colorful pendant lamp, a making area with supplies, and framed artwork that gives the room a gallery-like energy. The room should feel playful enough for imagination and still tidy enough for everyday life.",
+   "She likes a room that looks joyful in the afternoon sun and lively in the evening. She would enjoy a soft carpet and plenty of storage for toys and art bits. The room should feel upbeat rather than delicate.",
+   "She is drawn to expressive rooms that celebrate color and creativity."
+  ],
+  "dislikes": [
+   "She dislikes bland rooms that feel afraid of fun. She also dislikes overly precious decor that children cannot interact with. A room with no sense of humor would feel wrong to her."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Polka Dots",
+  "wall_color": "Sunny Yellow",
+  "flooring_type": "Wall-to-Wall Carpet",
+  "bed_type": "Low Floor Bed",
+  "furniture_finish": "Bright Primary Colours",
+  "storage_solution": "Toy Chest",
+  "activity_zone": "Art & Craft Corner",
+  "lighting_scheme": "Playful Pendant",
+  "window_treatment": "Patterned Curtains",
+  "decor_theme": "Framed Prints"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I love rooms that feel cheerful and full of imagination without becoming messy. I want the long side wall covered in large coloured spots, and the other walls in a vivid yellow that feels sunny and bright. Soft carpet across the whole floor would make the room feel inviting, and I’d choose a mattress on a very low frame just above the floor. Furniture painted in red, yellow, and blue would make the space sing, with a large chest with a lift-up lid at the foot of the bed. I’d add an easel and a small table for art supplies, a large colourful pendant lamp hanging low, bold printed curtains, and several pictures in frames on the walls.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Polka Dots",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 1.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sunny Yellow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 1.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 1.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 1.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 1.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 1.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 1.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Prints",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 1.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2353
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Tessa wants a bold, happy room with color, playful graphics, art-making space, and a lively pendant light. g8 delivers exactly that energetic creative-pop atmosphere with bright yellow walls, dots, primary colors, and a strong visual identity.",
+  "persona_index": 14,
+  "call": "v4_assign_children_room_c2"
+ }
+}

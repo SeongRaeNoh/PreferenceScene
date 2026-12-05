@@ -1,0 +1,538 @@
+{
+ "instance_id": "kitchen_g1_p1",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g1",
+ "query": "I’d love a bright, calm kitchen with plain white cabinet fronts and glossy white tile behind the counters. Keep the counters in an L, and please give me a small table by the window for coffee and casual meals. I’d also like the room to feel open and airy in the daylight, with just a few herbs around rather than a lot of fuss.",
+ "persona": {
+  "name": "Alice Montero",
+  "age": 34,
+  "occupation": "Food stylist for a lifestyle magazine",
+  "lifestyle": "She spends her weekdays testing recipes, styling plates, and bringing leftovers to friends after work. At home she likes an unhurried routine: coffee, a short walk, then dinner made from whatever is freshest at the market. She is tidy without being fussy and prefers a room that helps her reset after a busy day.",
+  "personality_traits": [
+   "calm",
+   "observant",
+   "practical"
+  ],
+  "living_situation": "She rents a renovated two-bedroom flat with one close friend and keeps the kitchen as the social heart of the home.",
+  "desires": [
+   "I want the kitchen to feel bright and quiet, with pale surfaces and plenty of breathing room. I like a simple L-shaped layout that keeps the work area practical but not cramped. A little greenery on the counters and sill would be lovely if it feels intentional and easy to tend."
+  ],
+  "dislikes": [
+   "I dislike clutter that makes cooking feel rushed or cramped. I do not want a room that feels glossy, theatrical, or overly formal. Heavy dark finishes would make the space feel smaller than it is, and I want to avoid that."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "White",
+  "upper_cabinets": "Closed Wall Cabinets",
+  "countertop_material": "Engineered Quartz",
+  "backsplash_type": "White Subway Tile",
+  "wall_color": "Warm White",
+  "flooring_type": "Wide Plank Wood",
+  "spatial_layout": "L-Shape Corner",
+  "lighting_scheme": "Bright Daylight",
+  "dining_seating": "Small Dining Table",
+  "decor_theme": "Potted Herbs"
+ },
+ "revealed_attributes": [
+  "cabinet_color",
+  "backsplash_type",
+  "spatial_layout",
+  "lighting_scheme",
+  "dining_seating",
+  "decor_theme"
+ ],
+ "taste_narrative": "I want a kitchen that feels calm the moment I step in after work: clean, airy, and easy to reset. The cabinet fronts should be a plain pale cream, with simple closed uppers above the counters. I like a pale grey counter with a fine speckle, glossy rectangular tiles behind it, and soft cream walls around the edges. Long straight floorboards would keep it natural, while the counters turning two corners into an L would suit the room. I want strong sunlight pouring through the window, a little freestanding table with chairs, and plenty of pots of herbs and leafy plants on the counter and sill.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "cabinet_color",
+    "value": "White",
+    "match": "white"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 106,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": 0.94,
+     "correct": true,
+     "confidence": 0.92,
+     "probs": {
+      "White": 0.94,
+      "Light Oak": 0.06,
+      "Sage Green": 0.0,
+      "Navy Blue": 0.0,
+      "Matte Black": 0.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Closed Wall Cabinets": 1.0,
+      "Glass-Front Cabinets": 0.0,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 0.0
+     }
+    },
+    "countertop_material": {
+     "pred": "Engineered Quartz",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 1.0,
+      "Butcher Block Wood": 0.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 0.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 0.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 1.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 1.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 0.0,
+      "L-Shape Corner": 1.0,
+      "Straight Single-Wall": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 0.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Small Dining Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 0.0,
+      "Small Dining Table": 1.0,
+      "Built-in Banquette": 0.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Potted Herbs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 0.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 1.0,
+      "Art & Ceramics": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2408
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 0.93,
+     "correct": true,
+     "confidence": 0.91
+    },
+    "dining_seating": {
+     "pred": "Small Dining Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Potted Herbs",
+     "p_true": 0.9,
+     "correct": true,
+     "confidence": 0.87
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1849
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Engineered Quartz",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Small Dining Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Potted Herbs",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "3b63e8e25926a76c",
+   "answer": {
+    "cabinet_color": "White",
+    "upper_cabinets": "Closed Wall Cabinets",
+    "countertop_material": "Engineered Quartz",
+    "backsplash_type": "White Subway Tile",
+    "wall_color": "Warm White",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Bright Daylight",
+    "dining_seating": "Small Dining Table",
+    "decor_theme": "Potted Herbs"
+   },
+   "prompt_tokens": 1518,
+   "completion_tokens": 115
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Small Dining Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Potted Herbs",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "77969809f87afa15",
+   "answer": {
+    "cabinet_color": "White",
+    "backsplash_type": "White Subway Tile",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Bright Daylight",
+    "dining_seating": "Small Dining Table",
+    "decor_theme": "Potted Herbs"
+   },
+   "prompt_tokens": 1276,
+   "completion_tokens": 70
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Engineered Quartz",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Small Dining Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Potted Herbs",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "3b63e8e25926a76c",
+   "answer": {
+    "cabinet_color": "White",
+    "upper_cabinets": "Closed Wall Cabinets",
+    "countertop_material": "Engineered Quartz",
+    "backsplash_type": "White Subway Tile",
+    "wall_color": "Warm White",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Bright Daylight",
+    "dining_seating": "Small Dining Table",
+    "decor_theme": "Potted Herbs"
+   },
+   "prompt_tokens": 1453,
+   "completion_tokens": 114
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Small Dining Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Potted Herbs",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "77969809f87afa15",
+   "answer": {
+    "cabinet_color": "White",
+    "backsplash_type": "White Subway Tile",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Bright Daylight",
+    "dining_seating": "Small Dining Table",
+    "decor_theme": "Potted Herbs"
+   },
+   "prompt_tokens": 1217,
+   "completion_tokens": 63
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 106,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 6,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Alice wants a bright, quiet kitchen with pale surfaces, natural wood, and a sense of breathing room, which lines up closely with this airy Nordic minimal profile. The white cabinets, warm white walls, wide-plank wood floor, and herb-filled window area fit her calm, practical routine without feeling fussy.",
+  "persona_index": 0,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

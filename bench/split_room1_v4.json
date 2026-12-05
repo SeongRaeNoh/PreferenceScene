@@ -1,0 +1,28 @@
+{
+ "test": [
+  "dining_room_g1_p1",
+  "dining_room_g1_p2",
+  "dining_room_g3_p1",
+  "dining_room_g3_p2",
+  "dining_room_g4_p1",
+  "dining_room_g4_p2",
+  "dining_room_g5_p1",
+  "dining_room_g5_p2",
+  "dining_room_g7_p1",
+  "dining_room_g7_p2",
+  "dining_room_g8_p1",
+  "dining_room_g8_p2",
+  "office_g1_p1",
+  "office_g1_p2",
+  "office_g2_p1",
+  "office_g2_p2",
+  "office_g4_p1",
+  "office_g4_p2",
+  "office_g5_p1",
+  "office_g5_p2",
+  "office_g7_p1",
+  "office_g7_p2",
+  "office_g8_p1",
+  "office_g8_p2"
+ ]
+}

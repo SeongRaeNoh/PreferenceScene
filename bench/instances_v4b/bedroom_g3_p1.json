@@ -1,0 +1,199 @@
+{
+ "instance_id": "bedroom_g3_p1",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g3",
+ "query": "I want the bedroom to feel private and a bit dramatic, but still very functional. Keep the layout spare, the storage practical, and the overall mood dark and quiet.",
+ "persona": {
+  "name": "Jada Mensah",
+  "age": 31,
+  "occupation": "Night-shift digital forensics analyst",
+  "lifestyle": "Jada works overnight, so her bedroom has to help her wind down in the morning and sleep when the city is still busy. She is private, organized, and fond of spaces that feel a little dramatic but not fussy.",
+  "personality_traits": [
+   "private",
+   "focused",
+   "independent"
+  ],
+  "living_situation": "She lives in a warehouse conversion with a long, narrow bedroom that she has made as functional as possible.",
+  "desires": [
+   "She wants a room with a strong, urban character and materials that feel honest and a little raw.",
+   "She prefers a spare layout with practical storage and very little decorative noise.",
+   "She likes darker tones, simple bedding, and a bedroom that feels like a protected hideaway from the street below."
+  ],
+  "dislikes": [
+   "She dislikes overly polished interiors that feel fragile or decorative rather than lived in.",
+   "She is turned off by cheerful clutter, soft romance, or too many ornaments collecting dust.",
+   "She does not want a bedroom that feels sunny and airy all day; she prefers a more private atmosphere."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Raw Concrete",
+  "flooring_type": "Polished Concrete",
+  "bed_frame_material": "Metal Frame",
+  "bedding": "Slate Grey",
+  "storage_solution": "Open Clothes Rail",
+  "furniture_layout": "Corner Bed",
+  "lighting_scheme": "Hidden Cove Glow",
+  "window_treatment": "Venetian Blinds",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "Because I sleep in the daytime, I want the room to feel dark, private, and a little dramatic. The painted walls should be very dark grey, almost black, while the back wall is bare cast concrete with visible formwork marks. I want a smooth, slightly shiny grey concrete floor, a bed with a slim black metal bed and a rail headboard, and a mid-to-dark grey duvet and pillows. Storage should be a freestanding metal rail with hanging clothes and shoes below it. The bed belongs tucked into a corner against two walls with one bedside table. I want soft light from hidden strips high along the walls, a dark window behind horizontal metal slat blinds, and no art, plants, or ornaments anywhere.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 1.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Metal Frame",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 0.0,
+      "Metal Frame": 1.0
+     }
+    },
+    "bedding": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 1.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Open Clothes Rail",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 1.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Corner Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 1.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2509
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Jada wants a private hideaway with raw materials, darker tones, and very little decorative noise, which is exactly what this industrial room offers. The charcoal walls, concrete feature wall, metal bed, and hidden-cove lighting create the moody refuge she would use to unwind after night shifts.",
+  "persona_index": 4,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

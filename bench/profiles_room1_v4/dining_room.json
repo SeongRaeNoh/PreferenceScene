@@ -1,0 +1,325 @@
+{
+ "scene_type": "dining_room",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "dining_room_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Plain Paint",
+    "flooring_type": "Wide Plank Hardwood",
+    "lighting_scheme": "Bright Daylight",
+    "furniture_style": "Scandinavian",
+    "table_shape": "Round Table",
+    "seating_arrangement": "Chairs All Around",
+    "storage_solution": "Low Sideboard",
+    "window_treatment": "Sheer Curtains",
+    "table_setting": "Bare Table"
+   },
+   "style_note": {
+    "design style": "Soft Nordic Calm: An airy Scandinavian dining room that feels uncluttered, bright and easy to live in.",
+    "target mood": "Quiet Morning Light: The room should feel fresh, serene and sunlit, like a peaceful everyday breakfast space."
+   },
+   "reasons": {
+    "wall_color": "Warm White keeps the room bright and gentle, matching the light, pared-back Scandinavian feeling.",
+    "feature_wall": "Plain Paint preserves the clean, uninterrupted envelope that suits a minimal, airy room.",
+    "flooring_type": "Wide Plank Hardwood adds natural warmth under the simple furnishings and keeps the space relaxed.",
+    "lighting_scheme": "Bright Daylight reinforces the open, optimistic mood and lets the natural materials read clearly.",
+    "furniture_style": "Scandinavian furniture is the most direct fit for the pale wood, slim-legged look this room wants.",
+    "table_shape": "A Round Table softens the room and suits an intimate, casual everyday setting for four.",
+    "seating_arrangement": "Chairs All Around keeps the composition open and symmetrical, which suits the uncluttered style.",
+    "storage_solution": "A Low Sideboard provides hidden storage without adding visual weight to the calm room.",
+    "window_treatment": "Sheer Curtains filter the daylight softly while preserving the light, breezy atmosphere.",
+    "table_setting": "Bare Table keeps the dining surface visually quiet and reinforces the minimalist Scandinavian mood."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "dining_room_g2",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "lighting_scheme": "Pendant Row",
+    "furniture_style": "Mid-Century Modern",
+    "table_shape": "Oval Table",
+    "seating_arrangement": "Bench and Chairs",
+    "storage_solution": "Glass-Front Cabinet",
+    "window_treatment": "Linen Side Panels",
+    "table_setting": "Full Place Settings"
+   },
+   "style_note": {
+    "design style": "Retro Walnut Elegance: A mid-century dining room with warm wood, subtle colour and polished but comfortable charm.",
+    "target mood": "Evening Dinner Party: The space should feel welcoming, stylish and ready for leisurely conversations over dinner."
+   },
+   "reasons": {
+    "wall_color": "Dusty Blue gives the room a cool, refined backdrop that flatters the warm walnut tones.",
+    "feature_wall": "Wood Panelling adds mid-century texture and a tailored architectural feel behind the table.",
+    "flooring_type": "Herringbone Parquet brings classic pattern and movement that elevate the mid-century palette.",
+    "lighting_scheme": "Pendant Row focuses light directly over the table in a way that feels both social and design-led.",
+    "furniture_style": "Mid-Century Modern furniture gives the room the walnut finish and tapered profile this style needs.",
+    "table_shape": "An Oval Table keeps the dining flow soft and conversational while still seating six comfortably.",
+    "seating_arrangement": "Bench and Chairs makes the room feel informal enough for gatherings while keeping the seating arrangement intentional.",
+    "storage_solution": "Glass-Front Cabinet lets favorite tableware become part of the decor, which suits a collected mid-century look.",
+    "window_treatment": "Linen Side Panels frame the windows with a relaxed softness that complements the warm wood.",
+    "table_setting": "Full Place Settings suits the dinner-party mood and makes the table feel ready for guests."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "dining_room_g3",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Pendant Row",
+    "furniture_style": "Industrial",
+    "table_shape": "Long Rectangular Table",
+    "seating_arrangement": "Bench and Chairs",
+    "storage_solution": "Wine Rack Wall",
+    "window_treatment": "Venetian Blinds",
+    "table_setting": "Bare Table"
+   },
+   "style_note": {
+    "design style": "Urban Warehouse: A raw industrial dining room with exposed structure, strong lines and a distinctly loft-like edge.",
+    "target mood": "Loft Night Out: The room should feel gritty, social and a little dramatic, like a converted city loft after dark."
+   },
+   "reasons": {
+    "wall_color": "Charcoal deepens the industrial mood and makes the metal and wood surfaces feel more graphic.",
+    "feature_wall": "Exposed Brick is the classic loft backdrop and gives the room the authenticity this style depends on.",
+    "flooring_type": "Polished Concrete continues the industrial language and keeps the room hard-edged and urban.",
+    "lighting_scheme": "Pendant Row echoes factory lighting and creates a focused, utilitarian glow over the table.",
+    "furniture_style": "Industrial furniture with black steel and dark wood is the clearest match for the warehouse-inspired design.",
+    "table_shape": "A Long Rectangular Table suits a roomy loft plan and reinforces the linear, communal feel.",
+    "seating_arrangement": "Bench and Chairs feels informal and efficient, which works well in a hard-edged industrial room.",
+    "storage_solution": "Wine Rack Wall adds a practical, hospitality-minded feature that fits the social loft atmosphere.",
+    "window_treatment": "Venetian Blinds keep the windows crisp and architectural while echoing the room's utilitarian character.",
+    "table_setting": "Bare Table keeps the setting stripped back so the texture of the materials stays the focus."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "dining_room_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Deep Green",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "lighting_scheme": "Statement Chandelier",
+    "furniture_style": "Traditional",
+    "table_shape": "Long Rectangular Table",
+    "seating_arrangement": "Chairs All Around",
+    "storage_solution": "Low Sideboard",
+    "window_treatment": "Heavy Velvet Drapes",
+    "table_setting": "White Tablecloth"
+   },
+   "style_note": {
+    "design style": "Heritage Formal: A classic traditional dining room with rich colour, polished wood and ceremonial elegance.",
+    "target mood": "Quiet Evening Formality: The room should feel dignified, warm and polished enough for special family dinners."
+   },
+   "reasons": {
+    "wall_color": "Deep Green creates a rich, enveloping backdrop that suits a traditional formal dining room.",
+    "feature_wall": "Wood Panelling adds the heritage detail and weight expected in a classic formal interior.",
+    "flooring_type": "Herringbone Parquet feels timeless and refined, adding pattern without breaking the traditional tone.",
+    "lighting_scheme": "Statement Chandelier provides the ceremonial focal point that a formal dining room should have.",
+    "furniture_style": "Traditional furniture with dark glossy wood and moulded edges is the natural partner to this formal setting.",
+    "table_shape": "A Long Rectangular Table supports larger formal dinners and gives the room a stately presence.",
+    "seating_arrangement": "Chairs All Around makes the layout feel proper and balanced, which suits a formal dining room.",
+    "storage_solution": "A Low Sideboard offers discreet storage while leaving the room elegant and uncluttered.",
+    "window_treatment": "Heavy Velvet Drapes add richness, privacy and a sense of ceremony to the windows.",
+    "table_setting": "White Tablecloth is the classic formal finishing touch and makes the table feel properly dressed."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "dining_room_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Blush Pink",
+    "feature_wall": "Patterned Wallpaper",
+    "flooring_type": "Marble Checkerboard",
+    "lighting_scheme": "Statement Chandelier",
+    "furniture_style": "Art Deco",
+    "table_shape": "Square Table",
+    "seating_arrangement": "Chairs All Around",
+    "storage_solution": "Glass-Front Cabinet",
+    "window_treatment": "Venetian Blinds",
+    "table_setting": "Flower Centrepiece"
+   },
+   "style_note": {
+    "design style": "Deco Glamour: A glamorous Art Deco dining room with ornamental surfaces, luxe contrast and a polished party feel.",
+    "target mood": "Cocktail Hour Sparkle: The room should feel festive, chic and slightly theatrical, like a boutique hotel dining room."
+   },
+   "reasons": {
+    "wall_color": "Blush Pink softens the room's glamour and adds a flattering, sophisticated warmth.",
+    "feature_wall": "Patterned Wallpaper supplies the bold decorative punch that Art Deco spaces love.",
+    "flooring_type": "Marble Checkerboard gives the room a high-contrast, luxurious base that feels unmistakably Deco.",
+    "lighting_scheme": "Statement Chandelier acts like jewellery for the room and heightens the glamorous mood.",
+    "furniture_style": "Art Deco furniture with lacquer and brass trim is the most authentic fit for this decorative style.",
+    "table_shape": "A Square Table creates a compact, social focal point that feels chic and slightly formal.",
+    "seating_arrangement": "Chairs All Around keeps the look symmetrical and refined, which is ideal for Deco geometry.",
+    "storage_solution": "Glass-Front Cabinet displays elegant tableware and adds a polished, boutique-like quality.",
+    "window_treatment": "Venetian Blinds sharpen the silhouette of the windows and suit the streamlined Deco aesthetic.",
+    "table_setting": "Flower Centrepiece adds a lush, celebratory accent that complements the room's glamorous tone."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "dining_room_g6",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_color": "Warm White",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Wall Sconces",
+    "furniture_style": "Contemporary",
+    "table_shape": "Square Table",
+    "seating_arrangement": "Chairs All Around",
+    "storage_solution": "Open Plate Shelves",
+    "window_treatment": "Wooden Shutters",
+    "table_setting": "Bare Table"
+   },
+   "style_note": {
+    "design style": "Gallery Minimal: A contemporary dining room that feels crisp, architectural and intentionally sparse.",
+    "target mood": "Clean Creative Focus: The space should feel calm, modern and slightly gallery-like, with no unnecessary clutter."
+   },
+   "reasons": {
+    "wall_color": "Warm White keeps the room bright and neutral so the architectural lines stay front and center.",
+    "feature_wall": "Raw Concrete adds an honest, contemporary texture that gives the minimalist room character.",
+    "flooring_type": "Polished Concrete extends the modern material palette and makes the room feel seamless.",
+    "lighting_scheme": "Wall Sconces provide soft perimeter light that flatters the clean surfaces without adding visual clutter.",
+    "furniture_style": "Contemporary furniture with glossy white and chrome keeps the room sleek and precise.",
+    "table_shape": "A Square Table reinforces the tidy, geometric language of the room and suits four people neatly.",
+    "seating_arrangement": "Chairs All Around preserves the open, balanced layout that a minimalist room needs.",
+    "storage_solution": "Open Plate Shelves add a functional display element that feels light and architectural.",
+    "window_treatment": "Wooden Shutters give the windows a crisp finish while controlling light in a clean, modern way.",
+    "table_setting": "Bare Table keeps the surface uncluttered and consistent with the restrained contemporary mood."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "dining_room_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Terracotta",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Terracotta Tiles",
+    "lighting_scheme": "Warm Lamp Glow",
+    "furniture_style": "Traditional",
+    "table_shape": "Round Table",
+    "seating_arrangement": "Corner Banquette",
+    "storage_solution": "Low Sideboard",
+    "window_treatment": "Linen Side Panels",
+    "table_setting": "Flower Centrepiece"
+   },
+   "style_note": {
+    "design style": "Tuscan Hearth: A rustic Mediterranean dining room with earthy surfaces, warm colour and an inviting old-world feel.",
+    "target mood": "Family Supper Warmth: The room should feel welcoming, grounded and perfect for long, informal meals."
+   },
+   "reasons": {
+    "wall_color": "Terracotta wraps the room in an earthy warmth that immediately evokes a Mediterranean dining space.",
+    "feature_wall": "Exposed Brick adds rustic texture and a lived-in quality that suits this old-world mood.",
+    "flooring_type": "Terracotta Tiles continue the earthy palette underfoot and make the room feel sunbaked and authentic.",
+    "lighting_scheme": "Warm Lamp Glow creates an intimate evening atmosphere that feels relaxed and homey.",
+    "furniture_style": "Traditional furniture brings the substantial, timeworn character that complements the rustic setting.",
+    "table_shape": "A Round Table encourages easy conversation and works well in a cozy family dining room.",
+    "seating_arrangement": "Corner Banquette maximizes comfort and gives the room a casual, built-in farmhouse feel.",
+    "storage_solution": "A Low Sideboard offers practical storage without interrupting the room's rustic openness.",
+    "window_treatment": "Linen Side Panels soften the windows with an unfussy texture that suits the warm, natural palette.",
+    "table_setting": "Flower Centrepiece brings a fresh, welcoming note that livens up the earthy materials."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "dining_room_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Warm Lamp Glow",
+    "furniture_style": "Contemporary",
+    "table_shape": "Long Rectangular Table",
+    "seating_arrangement": "Bench and Chairs",
+    "storage_solution": "Low Sideboard",
+    "window_treatment": "Heavy Velvet Drapes",
+    "table_setting": "Full Place Settings"
+   },
+   "style_note": {
+    "design style": "Monochrome Luxe: A moody contemporary dining room that pairs dark surfaces with tailored, upscale restraint.",
+    "target mood": "Private Late-Night Dining: The room should feel intimate, urban and a little dramatic, like a refined dinner spot after hours."
+   },
+   "reasons": {
+    "wall_color": "Charcoal creates the dark, cocooning backdrop that gives the room its moody luxury.",
+    "feature_wall": "Raw Concrete introduces a hard-edged architectural surface that keeps the room modern rather than ornate.",
+    "flooring_type": "Polished Concrete supports the monochrome palette and gives the room a smooth, upscale finish.",
+    "lighting_scheme": "Warm Lamp Glow softens the dark palette and makes the room feel intimate rather than severe.",
+    "furniture_style": "Contemporary furniture keeps the lines crisp and the glossy finishes aligned with the upscale mood.",
+    "table_shape": "A Long Rectangular Table suits a more serious dining setup and anchors the room with presence.",
+    "seating_arrangement": "Bench and Chairs adds a slightly lounge-like flexibility that works in a modern, moody dining room.",
+    "storage_solution": "A Low Sideboard keeps storage quiet and low-profile so the dark finishes can remain the focus.",
+    "window_treatment": "Heavy Velvet Drapes deepen the atmosphere and give the windows a luxurious, theater-like feel.",
+    "table_setting": "Full Place Settings makes the room feel ready for an elegant dinner, which suits the private evening mood."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_dining_room_c1"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-03",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

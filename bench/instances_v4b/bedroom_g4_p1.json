@@ -1,0 +1,199 @@
+{
+ "instance_id": "bedroom_g4_p1",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g4",
+ "query": "I’d love the bedroom to feel warm and welcoming, with some earthy color and a handmade kind of character. It should feel personal and cozy, but still organized enough to live in easily.",
+ "persona": {
+  "name": "Priya Sethi",
+  "age": 27,
+  "occupation": "Ceramic artist and part-time studio assistant",
+  "lifestyle": "Priya works with clay all day, so she is naturally drawn to warm textures, handmade things, and color with some depth to it. She shares a house with two friends and has turned her bedroom into the most personal room in the place.",
+  "personality_traits": [
+   "creative",
+   "warm-hearted",
+   "expressive"
+  ],
+  "living_situation": "She rents a small bedroom in a shared house and has to make every inch work hard for her mood and storage.",
+  "desires": [
+   "She wants a room that feels inviting and sun-warmed, with earthy color and a sense of handmade character.",
+   "She likes layered textiles, a few plants, and a bed area that feels slightly elevated and special.",
+   "She prefers a room that shows personality without becoming messy, with enough softness to feel lived in."
+  ],
+  "dislikes": [
+   "She dislikes sterile rooms that feel unloved or too controlled to relax in.",
+   "She is not fond of pale, characterless spaces that feel like temporary rentals with no soul.",
+   "She avoids bedrooms that are too rigid or too minimal, because she likes a little visual richness."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Terracotta",
+  "feature_wall": "Patterned Wallpaper",
+  "flooring_type": "Hardwood",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Patterned Quilt",
+  "storage_solution": "Open Bookshelves",
+  "furniture_layout": "Raised Platform",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Bamboo Roman Shades",
+  "decor_theme": "Indoor Jungle"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I love warm, handmade-feeling spaces, so I want the walls painted a warm orange-brown clay colour and the back wall covered in bold repeating patterned wallpaper. Straight wooden floorboards would suit me perfectly. I want a bed with a thick padded, fabric-covered headboard and frame, dressed in a quilt with a bold, many-coloured patchwork pattern. A tall open bookcase full of books and boxes should hold my things, and the bed and bedside tables should sit on a low wooden platform that steps up from the floor. In the evening I want amber light from the lamps, the window dark behind a woven bamboo shade folded up at the top, and lots of large potted and hanging plants everywhere.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c5"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 1.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Patterned Wallpaper",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 1.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 1.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Patterned Quilt",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Open Bookshelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 1.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Raised Platform",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Indoor Jungle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2510
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Priya is drawn to warmth, handmade character, layered textiles, and a room with personality, so the earthy boho palette fits her naturally. The terracotta walls, patterned quilt, plants, and raised bed platform create the sun-warmed, expressive bedroom she wants.",
+  "persona_index": 6,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "instance_id": "dining_room_g7_p2",
+ "room_type": "dining_room",
+ "split": "test",
+ "profile_id": "dining_room_g7",
+ "query": "I want a dining room that feels grounded and friendly, like the natural center of a busy home. Something practical and inviting, with textures and furniture that can stand up to everyday use.",
+ "persona": {
+  "name": "Lucia Ferraro",
+  "age": 48,
+  "occupation": "Cooking workshop coordinator and weekend supper host",
+  "lifestyle": "She spends her week organizing food events and her weekends feeding friends, neighbors, and family. She likes interiors that can handle good conversation, generous meals, and a bit of mess without losing their charm.",
+  "personality_traits": [
+   "warm-hearted",
+   "resourceful",
+   "convivial"
+  ],
+  "living_situation": "She lives with her husband in a busy house where the dining area is the natural meeting point.",
+  "desires": [
+   "She wants a dining room that feels earthy, grounded, and ready for long, lively meals.",
+   "She likes rougher textures alongside practical seating and a table that feels like the center of the home.",
+   "She would enjoy a space that feels authentic, friendly, and strong enough to suit everyday family life."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too polished to sit down in comfortably.",
+   "She is not fond of pale, delicate interiors that seem afraid of real use.",
+   "She does not want a dining room that feels distant, contrived, or too precious for shared meals."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Terracotta",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Terracotta Tiles",
+  "lighting_scheme": "Warm Lamp Glow",
+  "furniture_style": "Traditional",
+  "table_shape": "Round Table",
+  "seating_arrangement": "Corner Banquette",
+  "storage_solution": "Low Sideboard",
+  "window_treatment": "Linen Side Panels",
+  "table_setting": "Flower Centrepiece"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that can welcome a crowd without losing its charm. The walls should be warm orange-brown clay, the back wall bare brick with the mortar left visible, and the floor made of square unglazed clay tiles. At night, I want two amber floor lamps by the walls and no other light, with the windows dark. The furniture should be very dark, glossy wood with turned legs and moulded edges. A round table for four, set in front of an L-shaped built-in bench with a padded back in the corner, feels perfect. I’d want a long low cabinet, beige linen curtains at the windows, and a big vase of fresh flowers to keep the room lively and welcoming.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1",
+   "v4_write_dining_room_c4"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_dining_room_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 1.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 1.0,
+      "Polished Concrete": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 0.0,
+      "Wall Sconces": 0.0,
+      "Warm Lamp Glow": 1.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 1.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "table_shape": {
+     "pred": "Round Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 0.0,
+      "Oval Table": 0.0,
+      "Round Table": 1.0,
+      "Square Table": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Corner Banquette",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 0.0,
+      "Bench and Chairs": 0.0,
+      "Corner Banquette": 1.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 1.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 0.0,
+      "Wine Rack Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "table_setting": {
+     "pred": "Flower Centrepiece",
+     "p_true": 0.64,
+     "correct": true,
+     "confidence": 0.52,
+     "probs": {
+      "Bare Table": 0.21,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 0.15,
+      "Flower Centrepiece": 0.64
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2609
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Lucia wants a grounded, earthy room that can handle long, lively meals and a bit of everyday mess, so this rustic Tuscan profile fits her hospitality style well. The warm terracotta, sturdy wood, and inviting banquette make it feel like the natural center of a busy home.",
+  "persona_index": 19,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

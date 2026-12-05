@@ -1,0 +1,598 @@
+{
+ "instance_id": "office_g2_p2",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g2",
+ "query": "I’m looking for a sharp editing room with very dark grey walls, a raw brick back wall, and bright cool light from the ceiling. I’d like the L-shaped desk, the tall narrow drawer cabinets, a whiteboard with a cork pinboard, and no extra seating anywhere so I can move quickly between tasks.",
+ "persona": {
+  "name": "Nia Johnson",
+  "age": 27,
+  "occupation": "Documentary editor",
+  "lifestyle": "She works long hours when a cut is due, then sleeps late and resets the next morning with coffee and a walk. She shares an apartment with her sister and keeps her work life tight and practical so it does not spill into everything else.",
+  "personality_traits": [
+   "focused",
+   "observant",
+   "witty"
+  ],
+  "living_situation": "She lives with a roommate and uses a spare room as a small editing base.",
+  "desires": [
+   "She wants a crisp, task-oriented room with very dark grey walls and a raw brick back wall that feels sharp and industrial.",
+   "The polished concrete floor and bright cool light from the ceiling should keep the space alert for editing.",
+   "She also likes an L-shaped desk, tall narrow drawer cabinets, a whiteboard with a cork pinboard, and an open floor with no extra seating."
+  ],
+  "dislikes": [
+   "She dislikes fussy styling that competes with the work for attention.",
+   "Soft, romantic rooms feel out of sync with her editing schedule and make the space seem too gentle.",
+   "She also hates layouts that waste space or make it hard to move quickly between tasks."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Cool Bright Overhead",
+  "furniture_style": "Industrial",
+  "desk_type": "L-Shaped Desk",
+  "storage_solution": "Filing Cabinets",
+  "seating_area": "No Extra Seating",
+  "window_treatment": "Venetian Blinds",
+  "decor_theme": "Whiteboard & Pinboard"
+ },
+ "revealed_attributes": [
+  "wall_color",
+  "feature_wall",
+  "flooring_type",
+  "desk_type",
+  "seating_area",
+  "decor_theme"
+ ],
+ "taste_narrative": "My ideal editing room is practical, sharp, and built for work that runs late. I want the painted walls nearly black, with a bare brick back wall showing its mortar lines. Underfoot, a smooth polished concrete floor suits me, and bright cool ceiling spots should light everything evenly while the windows stay dark. The furniture should have black steel frames and dark rough wood tops, with an L-shaped desk so I can spread out. Tall narrow drawer cabinets belong against the wall, and I want horizontal metal slat blinds at the windows. A whiteboard and a cork pinboard full of notes would help me keep track, and I do not want any extra seating in the room.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c2",
+   "v4_write_office_c6"
+  ],
+  "revisions": 2
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   },
+   {
+    "attribute": "furniture_style",
+    "value": "Industrial",
+    "match": "industrial"
+   },
+   {
+    "attribute": "desk_type",
+    "value": "L-Shaped Desk",
+    "match": "L-shaped desk"
+   },
+   {
+    "attribute": "desk_type",
+    "value": "L-Shaped Desk",
+    "match": "L-shaped desk"
+   },
+   {
+    "attribute": "seating_area",
+    "value": "No Extra Seating",
+    "match": "no extra seating"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "desk_type",
+    "value": "L-Shaped Desk",
+    "match": "L-shaped desk"
+   },
+   {
+    "attribute": "desk_type",
+    "value": "L-Shaped Desk",
+    "match": "L-shaped desk"
+   },
+   {
+    "attribute": "seating_area",
+    "value": "No Extra Seating",
+    "match": "no extra seating"
+   }
+  ],
+  "label_hits_narrative": [
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   },
+   {
+    "attribute": "desk_type",
+    "value": "L-Shaped Desk",
+    "match": "L-shaped desk"
+   },
+   {
+    "attribute": "desk_type",
+    "value": "L-Shaped Desk",
+    "match": "L-shaped desk"
+   }
+  ],
+  "narrative_words": 117,
+  "query_sentences": 2,
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 1.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Filing Cabinets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 1.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 0.0
+     }
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 0.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 1.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2637
+  },
+  "stated_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1980
+  },
+  "narrative_qwen": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Filing Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "5aa80827ac956cf1",
+   "answer": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Cool Bright Overhead",
+    "furniture_style": "Industrial",
+    "desk_type": "L-Shaped Desk",
+    "storage_solution": "Filing Cabinets",
+    "seating_area": "No Extra Seating",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Whiteboard & Pinboard"
+   },
+   "prompt_tokens": 1708,
+   "completion_tokens": 112
+  },
+  "stated_qwen": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "bdfc7698a58598e9",
+   "answer": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "desk_type": "L-Shaped Desk",
+    "seating_area": "No Extra Seating",
+    "decor_theme": "Whiteboard & Pinboard"
+   },
+   "prompt_tokens": 1365,
+   "completion_tokens": 68
+  },
+  "narrative_glm": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Filing Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "5aa80827ac956cf1",
+   "answer": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Cool Bright Overhead",
+    "furniture_style": "Industrial",
+    "desk_type": "L-Shaped Desk",
+    "storage_solution": "Filing Cabinets",
+    "seating_area": "No Extra Seating",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Whiteboard & Pinboard"
+   },
+   "prompt_tokens": 1641,
+   "completion_tokens": 111
+  },
+  "stated_glm": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "bdfc7698a58598e9",
+   "answer": {
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Polished Concrete",
+    "desk_type": "L-Shaped Desk",
+    "seating_area": "No Extra Seating",
+    "decor_theme": "Whiteboard & Pinboard"
+   },
+   "prompt_tokens": 1298,
+   "completion_tokens": 67
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 11,
+   "narrative_words": 117,
+   "query_sentences": 2,
+   "narrative_for_current_persona": true,
+   "stated_n": 6,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Nia wants a crisp, task-oriented office with practical furniture, visible planning space, and a bit of urban edge. The utilitarian industrial look, filing cabinets, and note-heavy walls match her editing workflow better than a softer or more decorative room.",
+  "persona_index": 3,
+  "call": "v4_assign_office_c1"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "instance_id": "gallery_g5_p2",
+ "room_type": "gallery",
+ "split": "test",
+ "profile_id": "gallery_g5",
+ "query": "I’m after a gallery that feels bright, simple, and easy to move through. Keep it welcoming and uncluttered, with enough warmth to make people want to stay a while.",
+ "persona": {
+  "name": "Hannah Kline",
+  "age": 56,
+  "occupation": "School principal",
+  "lifestyle": "She keeps a full calendar, but her home life is orderly and restorative. She likes to come back to rooms that feel practical, bright, and quietly optimistic.",
+  "personality_traits": [
+   "steady",
+   "no-nonsense",
+   "kind"
+  ],
+  "living_situation": "She lives with her husband in a suburban house with a small garden and a lot of family photographs.",
+  "desires": [
+   "She wants a room that feels calm, open, and easy to move through.",
+   "She likes pale walls, daylight, simple framed photos, and a few plants that make the room feel alive.",
+   "She prefers the furnishings to be uncomplicated and useful rather than showy."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel gloomy or overdecorated.",
+   "She avoids heavy furniture that makes the space seem crowded.",
+   "She is not drawn to extremes of style, whether too spare or too ornate."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Symmetrical Grid",
+  "art_type": "Black-and-White Photographs",
+  "wall_color": "Gallery White",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "display_fixtures": "White Plinths",
+  "seating_integration": "Simple Benches",
+  "furniture_arrangement": "Along the Walls",
+  "lighting_scheme": "Bright Daylight",
+  "decor_theme": "Floor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels practical, optimistic, and neatly composed. The works should be equal-sized black-and-white photographs arranged in a grid of rows and columns, with clean bright white walls and a back wall finished in wooden panels with visible grain. I want a herringbone floor in wood blocks, white box plinths at different heights, and one or two plain backless benches. The displays and seats should sit along the sides so the center stays open and easy to read. Strong daylight should fill the room through the window, with no lamps at all. Several large potted plants would make it feel welcoming and alive without losing its order.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 0.0,
+      "Symmetrical Grid": 1.0,
+      "Hung from Rail": 0.0
+     }
+    },
+    "art_type": {
+     "pred": "Black-and-White Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 0.0,
+      "Black-and-White Photographs": 1.0,
+      "Classical Paintings": 0.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Gallery White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 1.0,
+      "Terracotta": 0.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Large Format Tile": 0.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "White Plinths",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 1.0,
+      "Glass Vitrines": 0.0,
+      "Freestanding Partitions": 0.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Simple Benches",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 1.0,
+      "Lounge Sofas": 0.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Along the Walls",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.98,
+     "probs": {
+      "Along the Walls": 0.99,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 0.01
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Picture Lights in the Dark": 0.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Floor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 1.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2293
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Hannah wants a calm, open, optimistic room that is easy to move through and easy to live with. The bright daylight, pale walls, simple photographs, and understated plants in this profile match her no-nonsense but kind personality very well.",
+  "persona_index": 9,
+  "call": "v4_assign_gallery_c4"
+ }
+}

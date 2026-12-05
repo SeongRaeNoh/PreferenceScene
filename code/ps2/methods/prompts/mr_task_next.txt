@@ -1,0 +1,1 @@
+Infer the person's preferences from the critiques and the scores. Then propose the plan for round $k. The person will see a room built from this plan and will critique it.

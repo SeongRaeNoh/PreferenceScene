@@ -1,0 +1,201 @@
+{
+ "instance_id": "bathroom_g5_p1",
+ "room_type": "bathroom",
+ "split": "test",
+ "profile_id": "bathroom_g5",
+ "query": "Could you keep the bathroom bright, fresh, and easy to stay on top of during busy weekdays? A cheerful, practical space with good storage would make a big difference.",
+ "persona": {
+  "name": "Nina Becker",
+  "age": 35,
+  "occupation": "Elementary school teacher",
+  "lifestyle": "Nina starts early, packs lunches, and likes to keep her home running smoothly for her family. She is practical by nature, but she also enjoys a quiet, cheerful atmosphere that helps the day begin gently.",
+  "personality_traits": [
+   "organized",
+   "patient",
+   "optimistic"
+  ],
+  "living_situation": "She lives with her spouse and two children in a practical apartment close to her school.",
+  "desires": [
+   "She wants a bathroom that feels bright, fresh, and easy to keep tidy on busy weekdays.",
+   "Simple glazed tile, a soft blue-toned wall color, and tidy storage would help the room feel calm rather than crowded.",
+   "She also likes a family-friendly look with a few framed memories and enough light to make mornings easier."
+  ],
+  "dislikes": [
+   "She dislikes dark, moody bathrooms that make getting ready feel heavy.",
+   "She is frustrated by surfaces that show mess instantly or need constant polishing.",
+   "She also avoids overly delicate styling because the room has to survive daily family use."
+  ]
+ },
+ "hidden_profile": {
+  "wall_tile": "White Subway Tile",
+  "wall_color": "Dusty Blue",
+  "flooring_type": "Wood-look Planks",
+  "vanity_layout": "Floating Double Vanity",
+  "shower_configuration": "Bathtub with Curtain",
+  "storage_solution": "Tall Closed Cabinet",
+  "mirror_type": "Tri-Fold Medicine Cabinet",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Framed Prints"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a bright, practical bathroom that feels easy in the morning: glossy white rectangular tiles laid in a brick pattern, soft grey-blue paint above, and long wood-grain planks underfoot. The basin should sit in a wall-hung cabinet with two sinks and open floor beneath it, while the bath runs along the wall with a fabric curtain. A tall closed cabinet can store the rest, and three mirrored doors in a shallow box above the basin would suit the room. I want strong daylight coming in with no lamps lit, white louvered panels on the window, and four or five framed pictures so it feels cheerful without losing order.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bathroom_c3",
+   "v4_write_bathroom_c3",
+   "v4_narratives_bathroom_c2"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_bathroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "White Subway Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Subway Tile": 1.0,
+      "Large Beige Porcelain": 0.0,
+      "White Marble": 0.0,
+      "Patterned Cement Tile": 0.0,
+      "Smooth Concrete": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wood-look Planks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large Pale Tiles": 0.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Small Hexagon Mosaic": 0.0,
+      "Wood-look Planks": 1.0,
+      "Polished Concrete": 0.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "vanity_layout": {
+     "pred": "Floating Double Vanity",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floating Double Vanity": 1.0,
+      "Washstand on Legs": 0.0,
+      "Wall-Hung Console": 0.0,
+      "Built-In Vanity Cabinet": 0.0,
+      "Pedestal Sink": 0.0
+     }
+    },
+    "shower_configuration": {
+     "pred": "Bathtub with Curtain",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Frameless Glass Walk-in": 0.0,
+      "Black-Framed Glass Enclosure": 0.0,
+      "Bathtub with Curtain": 1.0,
+      "Open Shower with Bench": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Tall Closed Cabinet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Tall Closed Cabinet": 1.0,
+      "Open Towel Shelves": 0.0,
+      "Wall Niches": 0.0,
+      "Over-Toilet Cabinet": 0.0,
+      "No Extra Storage": 0.0
+     }
+    },
+    "mirror_type": {
+     "pred": "Tri-Fold Medicine Cabinet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Oversized Full Wall": 0.0,
+      "Antique Ornate Frame": 0.0,
+      "Tri-Fold Medicine Cabinet": 1.0,
+      "Asymmetrical Cluster": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Cool Bright Overhead": 0.0,
+      "Mirror Sconces": 0.0,
+      "Bare Bulb Pendants": 0.0,
+      "Hidden Strip Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Frosted Glass": 0.0,
+      "Stained Glass": 0.0,
+      "Bamboo Roman Shade": 0.0,
+      "Venetian Blinds": 0.01,
+      "Wooden Shutters": 0.99
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Prints",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Potted Plants": 0.0,
+      "Framed Prints": 1.0,
+      "Woven Baskets": 0.0,
+      "Ceramic Vessels": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2614
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Nina needs a bright, tidy, family-friendly bathroom that stays calm during busy mornings. The white subway tile, dusty blue walls, double vanity, and framed prints fit her organized, optimistic style and her desire for easy maintenance.",
+  "persona_index": 8,
+  "call": "v4_assign_bathroom_c3"
+ }
+}

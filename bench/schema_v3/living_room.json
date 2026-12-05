@@ -1,0 +1,259 @@
+{
+ "scene_type": "living_room",
+ "version": "v3",
+ "attributes": {
+  "furniture_style": [
+   "Scandinavian",
+   "Industrial",
+   "Mid-Century Modern",
+   "Traditional",
+   "Rattan & Cane",
+   "Contemporary"
+  ],
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "feature_wall": [
+   "Plain Paint",
+   "Exposed Brick",
+   "Wood Slats",
+   "Patterned Wallpaper",
+   "Raw Concrete"
+  ],
+  "flooring": [
+   "Wide Plank Hardwood",
+   "Herringbone Parquet",
+   "Polished Concrete",
+   "Large Format Tile",
+   "Wall-to-Wall Carpet",
+   "Large Patterned Rug"
+  ],
+  "upholstery": [
+   "Cognac Leather",
+   "Emerald Velvet",
+   "Oatmeal Linen",
+   "Slate Grey",
+   "Mustard Yellow",
+   "Navy Blue"
+  ],
+  "seating_config": [
+   "Large U-Sectional",
+   "Sofa & Accent Chairs",
+   "Classic 3-Piece Set",
+   "Low Floor Cushions",
+   "Paired Loveseats",
+   "Bench & Ottoman Cluster"
+  ],
+  "layout_type": [
+   "Conversation Circle",
+   "TV-Facing",
+   "Wall-Lined",
+   "Lounge + Dining"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Warm Lamp Glow",
+   "Large Pendant",
+   "Cool Bright Overhead",
+   "Hidden Cove Glow"
+  ],
+  "window_treatment": [
+   "Sheer Curtains",
+   "Linen Side Panels",
+   "Heavy Velvet Drapes",
+   "Venetian Blinds",
+   "Bamboo Roman Shades",
+   "Wooden Shutters"
+  ],
+  "decor_theme": [
+   "Bare Surfaces",
+   "Statement Pieces",
+   "Gallery Wall",
+   "Indoor Jungle",
+   "Collector Shelves"
+  ]
+ },
+ "descriptions": {
+  "furniture_style": {
+   "Scandinavian": "Pale blond wood furniture with slim, round, tapered legs and soft, simple shapes.",
+   "Industrial": "Furniture with black steel frames and dark, rough wood tops; open shelving made of black metal.",
+   "Mid-Century Modern": "Warm orange-brown walnut furniture on angled, tapered legs, with a long, low sideboard.",
+   "Traditional": "Very dark, glossy wood furniture with turned legs and moulded edges.",
+   "Rattan & Cane": "Furniture woven from light tan rattan and cane: round woven tables, cane-fronted cabinets and wicker frames.",
+   "Contemporary": "Glossy white furniture with chrome legs and glass tabletops in flat, plain shapes."
+  },
+  "wall_color": {
+   "Warm White": "Where the walls are painted, they are a soft, warm white.",
+   "Dusty Blue": "Where the walls are painted, they are a soft greyish blue.",
+   "Terracotta": "Where the walls are painted, they are a warm orange-brown clay colour.",
+   "Deep Green": "Where the walls are painted, they are a dark forest green.",
+   "Charcoal": "Where the walls are painted, they are a very dark grey, almost black.",
+   "Blush Pink": "Where the walls are painted, they are a pale, soft pink."
+  },
+  "feature_wall": {
+   "Plain Paint": "The back wall is painted like the other walls, with no special finish.",
+   "Exposed Brick": "The back wall is bare brick with visible mortar lines.",
+   "Wood Slats": "The back wall is covered with narrow vertical wooden slats.",
+   "Patterned Wallpaper": "The back wall is covered with a bold, repeating patterned wallpaper.",
+   "Raw Concrete": "The back wall is bare cast concrete with visible formwork marks."
+  },
+  "flooring": {
+   "Wide Plank Hardwood": "Wide, straight wooden floorboards.",
+   "Herringbone Parquet": "Wooden blocks laid in a zigzag herringbone pattern.",
+   "Polished Concrete": "A smooth polished concrete floor with a soft sheen.",
+   "Large Format Tile": "Large, plain, cream-coloured tiles with clearly visible grout lines.",
+   "Wall-to-Wall Carpet": "Soft, plain carpet in one colour covers the whole floor from wall to wall.",
+   "Large Patterned Rug": "A large rug with a bold, repeating pattern and a border covers most of the floor."
+  },
+  "upholstery": {
+   "Cognac Leather": "Smooth tan-brown leather seats.",
+   "Emerald Velvet": "Deep green velvet seats with a soft sheen.",
+   "Oatmeal Linen": "Light beige linen seats with a matte, woven look.",
+   "Slate Grey": "Mid-to-dark grey woven fabric seats.",
+   "Mustard Yellow": "Bright golden-yellow fabric seats.",
+   "Navy Blue": "Dark blue fabric seats."
+  },
+  "seating_config": {
+   "Large U-Sectional": "One large U-shaped sofa with three connected sides.",
+   "Sofa & Accent Chairs": "One sofa with two separate armchairs.",
+   "Classic 3-Piece Set": "A sofa, a smaller two-seat sofa and one armchair.",
+   "Low Floor Cushions": "Large cushions and poufs on the floor instead of a sofa.",
+   "Paired Loveseats": "Two small two-seat sofas.",
+   "Bench & Ottoman Cluster": "Backless benches and ottomans instead of a sofa."
+  },
+  "layout_type": {
+   "Conversation Circle": "Seats face each other around a coffee table in the middle of the room.",
+   "TV-Facing": "All seats face a TV on a low stand against a wall.",
+   "Wall-Lined": "Seats stand against the walls, leaving the middle of the floor open.",
+   "Lounge + Dining": "A small seating area plus a dining table with chairs in the other half of the room."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight streams through the windows; no lamps are lit.",
+   "Warm Lamp Glow": "Evening light: several table and floor lamps glow amber and the windows are dark.",
+   "Cool Bright Overhead": "Evening light: bright, cool bluish-white light from ceiling spotlights fills the room evenly; the windows are dark.",
+   "Hidden Cove Glow": "Soft light glows from hidden strips along the top of the walls; the windows are dark.",
+   "Large Pendant": "Evening light: one large decorative pendant lamp hangs low over the seating and lights the room; the windows are dark."
+  },
+  "window_treatment": {
+   "Sheer Curtains": "Thin, see-through white curtains hang at the windows.",
+   "Linen Side Panels": "Opaque beige linen curtains hang at both sides of each window.",
+   "Heavy Velvet Drapes": "Thick, floor-length deep red curtains with a soft sheen.",
+   "Venetian Blinds": "Horizontal metal slat blinds cover the windows.",
+   "Bamboo Roman Shades": "Woven bamboo shades folded up at the top of the windows.",
+   "Wooden Shutters": "White louvred shutter panels cover the windows."
+  },
+  "decor_theme": {
+   "Bare Surfaces": "No art, plants or ornaments anywhere in the room.",
+   "Statement Pieces": "One large painting over the seating and one large floor vase; nothing else.",
+   "Gallery Wall": "Many framed pictures hang close together on one wall.",
+   "Indoor Jungle": "Many large potted and hanging plants fill the room.",
+   "Collector Shelves": "Shelves crowded with books, globes, clocks and vintage objects."
+  }
+ },
+ "definitions": {
+  "furniture_style": "The design of the furniture pieces other than the seat fabric: the frames and legs of the seats, the coffee and side tables, the shelving, the sideboard and the TV stand, and their wood, metal or cane finish.",
+  "wall_color": "The paint colour of the walls; when the feature wall has its own finish, the paint colour of the other walls.",
+  "feature_wall": "The finish of the back wall, the wall opposite the room's entrance.",
+  "flooring": "The floor surface of the room.",
+  "upholstery": "The fabric of the sofa, armchairs, floor cushions, ottomans and throw pillows.",
+  "seating_config": "Which seat pieces the room has (their types and number), not their fabric or their arrangement.",
+  "layout_type": "How the seats are arranged: where they stand and which way they face.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "window_treatment": "What covers the windows.",
+  "decor_theme": "The decorative objects: art, plants and ornaments on the walls, shelves, tables and floor."
+ },
+ "groups": {
+  "furniture_style": "furniture",
+  "wall_color": "envelope",
+  "feature_wall": "envelope",
+  "flooring": "envelope",
+  "upholstery": "soft_furnishings",
+  "seating_config": "furniture",
+  "layout_type": "spatial",
+  "lighting_scheme": "lighting",
+  "window_treatment": "soft_furnishings",
+  "decor_theme": "accessories"
+ },
+ "operators": {
+  "furniture_style": {
+   "Scandinavian": "kit scandi: pale oak (procedural tables, sideboard, shelving), round tapered legs; catalogue seats ranked by the v2 Scandinavian style prior",
+   "Industrial": "kit industrial: black steel box frames, dark rough wood tops, black metal open shelving",
+   "Mid-Century Modern": "kit midcentury: walnut, splayed tapered legs, long low sideboard",
+   "Traditional": "kit traditional: dark glossy mahogany, turned legs, moulded tops",
+   "Rattan & Cane": "kit rattan: woven rattan drums and cane-fronted cabinets on light wood frames",
+   "Contemporary": "kit contemporary: white gloss cabinets, chrome legs, glass tops"
+  },
+  "wall_color": {
+   "Warm White": "wall paint #f0ebe1",
+   "Dusty Blue": "wall paint #8ea6bf",
+   "Terracotta": "wall paint #b8653f",
+   "Deep Green": "wall paint #2f5240",
+   "Charcoal": "wall paint #3a3d42",
+   "Blush Pink": "wall paint #ebc6c2"
+  },
+  "feature_wall": {
+   "Plain Paint": "no skin on wall 2",
+   "Exposed Brick": "brick skin on wall 2",
+   "Wood Slats": "procedural vertical oak slats over wall 2",
+   "Patterned Wallpaper": "procedural large-motif wallpaper on wall 2 in fixed colours",
+   "Raw Concrete": "concrete skin on wall 2"
+  },
+  "flooring": {
+   "Wide Plank Hardwood": "v2 operator (JEV surface choice)",
+   "Herringbone Parquet": "v2 operator (JEV surface choice, herringbone tag)",
+   "Polished Concrete": "v2 operator (JEV surface choice, gloss skin)",
+   "Large Format Tile": "procedural 0.9 m light tile grid with grout lines, glossy",
+   "Wall-to-Wall Carpet": "plain carpet surface acg:Carpet016 over the whole floor, no rug",
+   "Large Patterned Rug": "wood floor + a rug covering about 75% of the floor"
+  },
+  "upholstery": {
+   "Cognac Leather": "seat colour #8e5129, leather; leather assets preferred",
+   "Emerald Velvet": "seat colour #1e5a45, velvet",
+   "Oatmeal Linen": "seat colour #d6cab2, linen",
+   "Slate Grey": "seat colour #5d646d, wool",
+   "Mustard Yellow": "seat colour #c8952a, cotton",
+   "Navy Blue": "seat colour #22355c, cotton"
+  },
+  "seating_config": {
+   "Large U-Sectional": "v2 operator",
+   "Sofa & Accent Chairs": "v2 operator",
+   "Classic 3-Piece Set": "v2 operator",
+   "Low Floor Cushions": "v2 operator",
+   "Paired Loveseats": "v2 operator",
+   "Bench & Ottoman Cluster": "v2 operator"
+  },
+  "layout_type": {
+   "Conversation Circle": "v2 conversation pattern",
+   "TV-Facing": "v2 tv pattern",
+   "Wall-Lined": "new wall pattern: seats on walls 2 and 3, open centre",
+   "Lounge + Dining": "v2 hybrid pattern"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W, lamps off, no fixtures",
+   "Warm Lamp Glow": "night: window ~0, lamps on (2 table + 2 floor), 2400 K",
+   "Cool Bright Overhead": "night: ceiling downlight grid 6500 K at 400 W, dark windows; 30% of the cool cast kept",
+   "Hidden Cove Glow": "night: bright cove strips on walls 2 and 3, 2900 K",
+   "Large Pendant": "night: large lit drum pendant over the coffee table, 3000 K, dark windows"
+  },
+  "window_treatment": {
+   "Sheer Curtains": "v2 sheer",
+   "Linen Side Panels": "beige linen panels only (no sheer)",
+   "Heavy Velvet Drapes": "velvet drapes in fixed deep red",
+   "Venetian Blinds": "aluminium slat blinds",
+   "Bamboo Roman Shades": "v2 roman",
+   "Wooden Shutters": "white-painted louvred shutters"
+  },
+  "decor_theme": {
+   "Bare Surfaces": "no decor, no art, no plants; closed storage",
+   "Statement Pieces": "one 1.4 m canvas + one floor vase",
+   "Gallery Wall": "10-12 frames on the left wall",
+   "Indoor Jungle": "6 floor plants, 3 hanging plants, plants on tops",
+   "Collector Shelves": "two full bookcases + objects, wall clock"
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "instance_id": "office_g1_p1",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g1",
+ "query": "Can you make the office feel open and quiet, with light wood and a lot of breathing room around the desk? I’d like it to stay visually simple, with the practical stuff tucked away.",
+ "persona": {
+  "name": "Lena Sørensen",
+  "age": 29,
+  "occupation": "Freelance motion designer for small cultural clients",
+  "lifestyle": "She lives alone in a compact apartment near the city center and works best in long, quiet stretches. She bikes everywhere, cooks simple meals, and likes to keep her tools, chargers, and sketchbooks sorted out of sight.",
+  "personality_traits": [
+   "calm",
+   "precise",
+   "independent"
+  ],
+  "living_situation": "A one-bedroom apartment with a dedicated work nook and very little extra furniture.",
+  "desires": [
+   "She wants a room that feels open and airy, with pale wood tones and plenty of breathing room around the desk.",
+   "She prefers a work area that encourages standing now and then, so she can stay alert without feeling trapped in one position.",
+   "She likes a space that stays almost empty visually, with storage that hides the practical things and leaves the rest serene."
+  ],
+  "dislikes": [
+   "She gets restless in rooms that feel crowded, busy, or overdesigned.",
+   "She avoids heavy dark finishes and anything that makes the room feel closed in.",
+   "She dislikes decorative objects collecting dust on every surface, because they distract her from deep work."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Wide Plank Hardwood",
+  "lighting_scheme": "Bright Daylight",
+  "furniture_style": "Scandinavian",
+  "desk_type": "Standing Desk",
+  "storage_solution": "Cube Shelving",
+  "seating_area": "No Extra Seating",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want my office to feel bright, quiet, and beautifully stripped back. The walls should read as a soft ivory, and the back wall should simply match them so nothing interrupts the calm. Underfoot, I love wide straight wooden floorboards, and I want strong daylight pouring in with no lamps needed. My furniture should be pale blond wood with slim tapered legs and gentle simple forms. I need a tall work desk at standing height with a high stool, plus a low grid of open cubbies for boxes and binders. The rest of the floor should stay empty. At the windows, I like thin white curtains, and I want absolutely no pictures, plants, boards, or ornaments anywhere.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c2"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 1.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Scandinavian",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 1.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Standing Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Cube Shelving",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 1.0,
+      "Low Credenza": 0.0
+     }
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 0.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2639
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Lena wants a room that feels open, pale, and almost visually empty, which matches the Nordic Minimalism setup with warm white walls, blond wood, and bare surfaces. The standing desk also fits her wish to shift positions while working, and the overall quiet, uncluttered mood suits her calm, precise style.",
+  "persona_index": 0,
+  "call": "v4_assign_office_c1"
+ }
+}

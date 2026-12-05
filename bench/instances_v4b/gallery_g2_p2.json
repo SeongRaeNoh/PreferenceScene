@@ -1,0 +1,191 @@
+{
+ "instance_id": "gallery_g2_p2",
+ "room_type": "gallery",
+ "split": "test",
+ "profile_id": "gallery_g2",
+ "query": "Could you make the gallery feel like a private, well-kept collection rather than a bare display room? I’m after something composed and slightly ceremonial, with a sense of history in it.",
+ "persona": {
+  "name": "Gareth Wolff",
+  "age": 72,
+  "occupation": "Former diplomat and part-time adviser to a cultural foundation",
+  "lifestyle": "He lives quietly now, but he still likes receiving guests for long conversations over tea or sherry. His days are slow, exacting, and shaped by long memory and a taste for formality.",
+  "personality_traits": [
+   "courtly",
+   "reflective",
+   "old-school"
+  ],
+  "living_situation": "He occupies a large townhouse with a housekeeper who comes in several mornings a week.",
+  "desires": [
+   "He prefers a room that feels like a private museum, with layered walls and a sense of inherited history.",
+   "He likes classical portrait and landscape works, polished dark wood, and a composed arrangement that feels ceremonial.",
+   "He enjoys a room with a few substantial objects that suggest travel, scholarship, and good stories."
+  ],
+  "dislikes": [
+   "He dislikes rooms that feel temporary or too casually assembled.",
+   "He avoids cold, empty interiors with little sense of age or gravity.",
+   "He does not care for harsh minimalism or anything that feels like a showroom."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Salon Hang",
+  "art_type": "Classical Paintings",
+  "wall_color": "Deep Red",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "display_fixtures": "Glass Vitrines",
+  "seating_integration": "Lounge Sofas",
+  "furniture_arrangement": "Along the Walls",
+  "lighting_scheme": "Picture Lights in the Dark",
+  "decor_theme": "Clock, Trunk & Globe"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I am happiest in a room that feels cultivated and measured, with dozens of works in mixed sizes rising from low to high all around me. They should be old-fashioned portraits and landscapes in heavy gold frames, set off by deep crimson walls and a back wall finished in wooden panels with visible grain. I want a herringbone wooden floor, glass cases on solid bases, and a sofa with two armchairs and a low table. Everything should be arranged to the sides so the middle remains open. The ceiling lights ought to be off, each painting lit by its own small lamp, and I would keep a grandfather clock, an old travel trunk, and a large globe close by.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "hanging_style": {
+     "pred": "Salon Hang",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 1.0,
+      "Symmetrical Grid": 0.0,
+      "Hung from Rail": 0.0
+     }
+    },
+    "art_type": {
+     "pred": "Classical Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 0.0,
+      "Black-and-White Photographs": 0.0,
+      "Classical Paintings": 1.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Deep Red",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 0.0,
+      "Terracotta": 0.0,
+      "Deep Red": 1.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Large Format Tile": 0.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "Glass Vitrines",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 0.0,
+      "Glass Vitrines": 1.0,
+      "Freestanding Partitions": 0.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Lounge Sofas",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 0.0,
+      "Lounge Sofas": 1.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Along the Walls",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 1.0,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Picture Lights in the Dark",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Picture Lights in the Dark": 1.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Clock, Trunk & Globe",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 0.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 1.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2298
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Gareth prefers a ceremonial, historically grounded room with classical art, polished wood, and a sense of inherited gravity. This profile’s old-world salon mood, gold-framed paintings, and layered decorative details match his courtly taste very well.",
+  "persona_index": 3,
+  "call": "v4_assign_gallery_c4"
+ }
+}

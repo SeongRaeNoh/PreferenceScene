@@ -1,0 +1,200 @@
+{
+ "instance_id": "dining_room_g3_p2",
+ "room_type": "dining_room",
+ "split": "test",
+ "profile_id": "dining_room_g3",
+ "query": "I need a dining room with strong character and a bit of edge, somewhere that can handle group meals and late-night planning. It should feel real, sturdy, and not too polished.",
+ "persona": {
+  "name": "Tessa Mwangi",
+  "age": 31,
+  "occupation": "Muralist and community arts organizer",
+  "lifestyle": "She splits her time between painting commissions, running workshops for local teens, and cooking with roommates when everyone is home at once. Her schedule is chaotic, but she likes interiors that feel sturdy, expressive, and a little rough around the edges.",
+  "personality_traits": [
+   "energetic",
+   "direct",
+   "artistic"
+  ],
+  "living_situation": "She shares a warehouse apartment with two roommates and a rotating collection of art supplies.",
+  "desires": [
+   "She wants a dining room that has strong character, dark mood, and a sense of honesty in the materials.",
+   "She likes a table that can handle group meals, paint talk, and late-night planning sessions without feeling precious.",
+   "She would welcome a space that feels like a creative studio and a dinner room at the same time."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel overly polished, quiet, or staged for photos rather than real use.",
+   "She is put off by tiny decorative extras and anything that looks too fragile for everyday life.",
+   "She does not like spaces that feel sweet, shy, or overly delicate."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Pendant Row",
+  "furniture_style": "Industrial",
+  "table_shape": "Long Rectangular Table",
+  "seating_arrangement": "Bench and Chairs",
+  "storage_solution": "Wine Rack Wall",
+  "window_treatment": "Venetian Blinds",
+  "table_setting": "Bare Table"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "My home can be messy with paint samples and half-finished ideas, but the dining room itself should feel strong and a little rough around the edges. I want very dark grey walls, almost black, and a back wall of bare brick with the mortar left visible. The floor should be smooth polished concrete, and at night I want three glowing pendant lamps low over the table with the windows dark behind them. I’d choose furniture with black steel frames and dark, rough wood tops. A long, narrow rectangular table for eight works best, with a backless bench on one side and chairs on the others. I’d finish it with a wine-bottle rack, metal slat blinds, and no clutter on the table.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1",
+   "v4_write_dining_room_c4"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_dining_room_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 1.0,
+      "Wall Sconces": 0.0,
+      "Warm Lamp Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "table_shape": {
+     "pred": "Long Rectangular Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 1.0,
+      "Oval Table": 0.0,
+      "Round Table": 0.0,
+      "Square Table": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Bench and Chairs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 0.0,
+      "Bench and Chairs": 1.0,
+      "Corner Banquette": 0.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wine Rack Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 0.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 0.0,
+      "Wine Rack Wall": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "table_setting": {
+     "pred": "Bare Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 1.0,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 0.0,
+      "Flower Centrepiece": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2611
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Tessa likes strong character, rougher materials, and a space that can handle creative chaos, which makes this industrial profile a strong fit. The gritty textures, bench seating, and dramatic after-dark mood suit her studio-like way of living and hosting.",
+  "persona_index": 5,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

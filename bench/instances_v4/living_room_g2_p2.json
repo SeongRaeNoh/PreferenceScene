@@ -1,0 +1,537 @@
+{
+ "instance_id": "living_room_g2_p2",
+ "room_type": "living_room",
+ "split": "test",
+ "profile_id": "living_room_g2",
+ "query": "Please make the room feel straightforward and controlled, with polished concrete flooring and a large U-shaped sofa facing the TV. I’d like the windows covered with horizontal metal blinds, and I want the storage to show books and collections rather than hide everything away.",
+ "persona": {
+  "name": "Viktor Petrov",
+  "age": 44,
+  "occupation": "Data analyst at a shipping company",
+  "lifestyle": "Viktor spends long hours at a desk and likes coming home to a room that feels controlled and predictable. He bikes to work, cooks one-pan dinners, and spends most evenings listening to podcasts or checking sports results. He does not mind a little edge in his surroundings, as long as everything has a clear place.",
+  "personality_traits": [
+   "methodical",
+   "reserved",
+   "practical"
+  ],
+  "living_situation": "He lives alone in a city apartment and wants the living room to work hard without feeling fussy.",
+  "desires": [
+   "Viktor wants polished concrete underfoot, because it feels clean and practical. He prefers a large U-shaped sofa facing the television, with horizontal metal blinds at the windows to keep the room efficient after dark. He also likes shelves packed with books and collections, since he prefers to know exactly where things are."
+  ],
+  "dislikes": [
+   "He dislikes decorative excess that needs constant tidying. He avoids light, delicate pieces that would feel out of place in a room he uses every day. He does not want anything ornate or too precious to sit on comfortably."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring": "Polished Concrete",
+  "upholstery": "Slate Grey",
+  "seating_config": "Large U-Sectional",
+  "layout_type": "TV-Facing",
+  "lighting_scheme": "Cool Bright Overhead",
+  "window_treatment": "Venetian Blinds",
+  "decor_theme": "Collector Shelves"
+ },
+ "revealed_attributes": [
+  "flooring",
+  "seating_config",
+  "layout_type",
+  "window_treatment",
+  "decor_theme"
+ ],
+ "taste_narrative": "I need the room to feel controlled, practical, and a little sharp, like everything has a clear place. Black steel frames, dark rough wood tops, and open black metal shelving fit that mood, with walls in a very dark grey that nearly reads black and a back wall of bare brick with the mortar showing. I want a smooth polished concrete floor, mid-to-dark grey woven seats, and one large U-shaped sofa all turned toward a TV on a low stand. Bright cool bluish-white spotlights from the ceiling, horizontal metal slat blinds, and shelves packed with books, globes, clocks, and vintage objects would make the whole place feel deliberate.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_living_room_c4",
+   "v4_write_living_room_c4",
+   "v4_narratives_living_room_c4"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "flooring",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "flooring",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "label_hits_narrative": [
+   {
+    "attribute": "flooring",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "narrative_words": 108,
+  "query_sentences": 2,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Slats": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Polished Concrete": 1.0,
+      "Large Format Tile": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Large Patterned Rug": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 1.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_config": {
+     "pred": "Large U-Sectional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large U-Sectional": 1.0,
+      "Sofa & Accent Chairs": 0.0,
+      "Classic 3-Piece Set": 0.0,
+      "Low Floor Cushions": 0.0,
+      "Paired Loveseats": 0.0,
+      "Bench & Ottoman Cluster": 0.0
+     }
+    },
+    "layout_type": {
+     "pred": "TV-Facing",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Conversation Circle": 0.0,
+      "TV-Facing": 1.0,
+      "Wall-Lined": 0.0,
+      "Lounge + Dining": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Large Pendant": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 1.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Collector Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Pieces": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0,
+      "Collector Shelves": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2797
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "flooring": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "seating_config": {
+     "pred": "Large U-Sectional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "layout_type": {
+     "pred": "TV-Facing",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Collector Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1820
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_config": {
+     "pred": "Large U-Sectional",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "TV-Facing",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Collector Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "f28afd01bd19ba5c",
+   "answer": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring": "Polished Concrete",
+    "upholstery": "Slate Grey",
+    "seating_config": "Large U-Sectional",
+    "layout_type": "TV-Facing",
+    "lighting_scheme": "Cool Bright Overhead",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Collector Shelves"
+   },
+   "prompt_tokens": 1799,
+   "completion_tokens": 110
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "flooring": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_config": {
+     "pred": "Large U-Sectional",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "TV-Facing",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Collector Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "3f3e0bf33d4d3f92",
+   "answer": {
+    "flooring": "Polished Concrete",
+    "seating_config": "Large U-Sectional",
+    "layout_type": "TV-Facing",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Collector Shelves"
+   },
+   "prompt_tokens": 1234,
+   "completion_tokens": 60
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_config": {
+     "pred": "Large U-Sectional",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "TV-Facing",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Collector Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "f28afd01bd19ba5c",
+   "answer": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "feature_wall": "Exposed Brick",
+    "flooring": "Polished Concrete",
+    "upholstery": "Slate Grey",
+    "seating_config": "Large U-Sectional",
+    "layout_type": "TV-Facing",
+    "lighting_scheme": "Cool Bright Overhead",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Collector Shelves"
+   },
+   "prompt_tokens": 1727,
+   "completion_tokens": 109
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "flooring": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_config": {
+     "pred": "Large U-Sectional",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "TV-Facing",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Collector Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "3f3e0bf33d4d3f92",
+   "answer": {
+    "flooring": "Polished Concrete",
+    "seating_config": "Large U-Sectional",
+    "layout_type": "TV-Facing",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Collector Shelves"
+   },
+   "prompt_tokens": 1174,
+   "completion_tokens": 59
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 3,
+   "narrative_words": 108,
+   "query_sentences": 2,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Viktor likes a controlled, functional room with dark walls, black metal details, visible storage, and a clear TV focus. g2 gives him exactly that industrial structure, plus the shelving and cool ceiling light that keep things orderly after dark. It feels hard-working without becoming ornate or fussy.",
+  "persona_index": 3,
+  "call": "v4_assign_living_room_c4"
+ }
+}

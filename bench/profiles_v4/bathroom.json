@@ -1,0 +1,325 @@
+{
+ "scene_type": "bathroom",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "bathroom_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_tile": "Large Beige Porcelain",
+    "wall_color": "Warm White",
+    "flooring_type": "Large Pale Tiles",
+    "vanity_layout": "Floating Double Vanity",
+    "shower_configuration": "Frameless Glass Walk-in",
+    "storage_solution": "Tall Closed Cabinet",
+    "mirror_type": "Oversized Full Wall",
+    "lighting_scheme": "Hidden Strip Glow",
+    "window_treatment": "Frosted Glass",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Soft Spa Minimalism: A pared-back, warm contemporary bathroom that feels clean, quiet and restorative.",
+    "target mood": "Calm Retreat: The room should feel like a private spa where the clutter disappears and the light stays gentle."
+   },
+   "reasons": {
+    "wall_tile": "Large seamless surfaces keep the room serene and spa-like.",
+    "wall_color": "It softens the beige tile and keeps the space bright without feeling cold.",
+    "flooring_type": "The understated floor reinforces the calm, continuous look.",
+    "vanity_layout": "Two basins suit an orderly, hotel-like routine while the open floor keeps it airy.",
+    "shower_configuration": "The nearly invisible enclosure preserves the minimal, spacious mood.",
+    "storage_solution": "Hidden storage keeps toiletries out of sight and maintains the uncluttered feel.",
+    "mirror_type": "A single large mirror amplifies light and makes the vanity area feel expansive.",
+    "lighting_scheme": "Warm concealed light creates a soft evening atmosphere rather than a harsh clinical one.",
+    "window_treatment": "Privacy is essential in a spa-like bathroom and the milky window keeps the composition simple.",
+    "decor_theme": "This person wants the room to feel meditative and free of visual noise."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bathroom_g2",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_tile": "White Marble",
+    "wall_color": "Warm White",
+    "flooring_type": "Black-and-White Checkerboard",
+    "vanity_layout": "Built-In Vanity Cabinet",
+    "shower_configuration": "Bathtub with Curtain",
+    "storage_solution": "Over-Toilet Cabinet",
+    "mirror_type": "Antique Ornate Frame",
+    "lighting_scheme": "Mirror Sconces",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Framed Prints"
+   },
+   "style_note": {
+    "design style": "Heritage Hotel: A polished, traditional bathroom with refined details and a timeless sense of luxury.",
+    "target mood": "Elegant and Composed: It should feel poised, slightly formal and welcoming, like a well-kept boutique suite."
+   },
+   "reasons": {
+    "wall_tile": "The veining and polish immediately signal classic luxury.",
+    "wall_color": "It brightens the marble and keeps the room gracious rather than heavy.",
+    "flooring_type": "The crisp pattern gives the room its traditional hotel character.",
+    "vanity_layout": "A substantial cabinet feels tailored and suits a classic, permanent look.",
+    "shower_configuration": "A curtain-covered tub is traditional, practical and in keeping with the heritage style.",
+    "storage_solution": "Closed upper storage keeps essentials handy without breaking the classical symmetry.",
+    "mirror_type": "A gilded frame adds the decorative formality this style needs.",
+    "lighting_scheme": "Side lighting flatters the mirror and reinforces the old-world ambience.",
+    "window_treatment": "Painted louvres are more architectural and timeless than softer window dressings.",
+    "decor_theme": "A few tasteful pictures give the room a collected, hotel-like polish."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bathroom_g3",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_tile": "Smooth Concrete",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "vanity_layout": "Wall-Hung Console",
+    "shower_configuration": "Black-Framed Glass Enclosure",
+    "storage_solution": "Open Towel Shelves",
+    "mirror_type": "Oversized Full Wall",
+    "lighting_scheme": "Cool Bright Overhead",
+    "window_treatment": "Venetian Blinds",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Urban Industrial: A stripped-back bathroom with raw materials, sharp lines and a distinctly city-loft attitude.",
+    "target mood": "Cool and Graphic: The room should feel crisp, masculine and slightly dramatic without becoming fussy."
+   },
+   "reasons": {
+    "wall_tile": "The jointless surface reads as raw architecture rather than decoration.",
+    "wall_color": "The dark walls deepen the loft mood and make the fixtures stand out.",
+    "flooring_type": "The floor matches the industrial language and keeps the palette monolithic.",
+    "vanity_layout": "A slim, suspended basin keeps the room visually light against the heavy materials.",
+    "shower_configuration": "The metal outline gives the shower a factory-inspired edge.",
+    "storage_solution": "Visible shelving suits a practical loft and keeps the room casual.",
+    "mirror_type": "A large frameless mirror expands the compact urban feel and echoes the glass and metal surfaces.",
+    "lighting_scheme": "Bright bluish track lighting sharpens the hard materials and suits an evening working loft.",
+    "window_treatment": "Metal slats are a classic industrial window treatment and control light precisely.",
+    "decor_theme": "This style relies on material expression rather than accessories."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bathroom_g4",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "wall_tile": "Patterned Cement Tile",
+    "wall_color": "Terracotta",
+    "flooring_type": "Terrazzo",
+    "vanity_layout": "Washstand on Legs",
+    "shower_configuration": "Bathtub with Curtain",
+    "storage_solution": "Wall Niches",
+    "mirror_type": "Asymmetrical Cluster",
+    "lighting_scheme": "Bare Bulb Pendants",
+    "window_treatment": "Bamboo Roman Shade",
+    "decor_theme": "Woven Baskets"
+   },
+   "style_note": {
+    "design style": "Boho Artisan: A warm, collected bathroom layered with color, texture and handmade character.",
+    "target mood": "Relaxed and Playful: It should feel personal, expressive and a little relaxed around the edges."
+   },
+   "reasons": {
+    "wall_tile": "The bold repeat gives the room an artisanal, global accent.",
+    "wall_color": "The clay tone warms the pattern and creates a cozy, earthy envelope.",
+    "flooring_type": "The speckled surface adds lively texture without competing with the walls.",
+    "vanity_layout": "The lighter furniture feels handmade and fits the informal, collected mood.",
+    "shower_configuration": "A fabric curtain softens the room and suits a laid-back, lived-in atmosphere.",
+    "storage_solution": "Recessed storage keeps the look open while still allowing small objects to be displayed.",
+    "mirror_type": "Mismatched mirrors add an eclectic, curated quality that boho interiors love.",
+    "lighting_scheme": "The warm dangling bulbs give the room a casual, creative glow.",
+    "window_treatment": "Woven bamboo adds natural texture and reinforces the relaxed bohemian character.",
+    "decor_theme": "Baskets bring tactile warmth and useful decoration in one simple element."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bathroom_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_tile": "White Subway Tile",
+    "wall_color": "Dusty Blue",
+    "flooring_type": "Wood-look Planks",
+    "vanity_layout": "Floating Double Vanity",
+    "shower_configuration": "Bathtub with Curtain",
+    "storage_solution": "Tall Closed Cabinet",
+    "mirror_type": "Tri-Fold Medicine Cabinet",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Framed Prints"
+   },
+   "style_note": {
+    "design style": "Scandi Fresh: A bright, practical bathroom with clean lines, soft color and family-friendly order.",
+    "target mood": "Airy and Cheerful: The space should feel calm in the morning and easy to keep tidy every day."
+   },
+   "reasons": {
+    "wall_tile": "It is clean, familiar and pairs naturally with a light Scandinavian palette.",
+    "wall_color": "The muted blue adds gentle color without disrupting the bright, fresh feeling.",
+    "flooring_type": "The wood tone warms the room and softens the hard surfaces.",
+    "vanity_layout": "Two sinks and visible floor space make the room efficient for a family.",
+    "shower_configuration": "The tub is useful for children and the curtain keeps the look light.",
+    "storage_solution": "A simple vertical cabinet holds family necessities while staying visually calm.",
+    "mirror_type": "The mirrored storage is practical and fits the tidy, functional aesthetic.",
+    "lighting_scheme": "This style values natural brightness and an open, cheerful daytime feel.",
+    "window_treatment": "Painted shutters feel crisp, architectural and appropriate for a Scandinavian room.",
+    "decor_theme": "A few simple artworks add warmth and personality without cluttering the clean design."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bathroom_g6",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_tile": "White Marble",
+    "wall_color": "Deep Green",
+    "flooring_type": "Terrazzo",
+    "vanity_layout": "Built-In Vanity Cabinet",
+    "shower_configuration": "Black-Framed Glass Enclosure",
+    "storage_solution": "Tall Closed Cabinet",
+    "mirror_type": "Oversized Full Wall",
+    "lighting_scheme": "Hidden Strip Glow",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Ceramic Vessels"
+   },
+   "style_note": {
+    "design style": "Dark Jewel Luxury: A dramatic, high-end bathroom with deep color, polished finishes and a glamorous edge.",
+    "target mood": "Intimate and Lavish: It should feel cocooning at night, like a private boutique spa."
+   },
+   "reasons": {
+    "wall_tile": "The luminous stone contrasts beautifully with darker paint and reads as expensive.",
+    "wall_color": "The rich forest tone creates the jewel-box atmosphere this style needs.",
+    "flooring_type": "The refined speckled floor adds sophistication and a slight vintage luxury note.",
+    "vanity_layout": "A substantial integrated cabinet feels bespoke and anchor-like in a luxurious room.",
+    "shower_configuration": "The dark frame ties into the moody palette and looks tailored.",
+    "storage_solution": "Concealed storage keeps the room immaculate and maintains the high-end feel.",
+    "mirror_type": "A broad mirror amplifies the dramatic palette and makes the space feel grand.",
+    "lighting_scheme": "Concealed amber lighting creates the soft, expensive evening atmosphere this room needs.",
+    "window_treatment": "The shuttered window feels substantial and suits the tailored luxury of the design.",
+    "decor_theme": "A few sculptural vessels add quiet, gallery-like elegance without visual clutter."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bathroom_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_tile": "Smooth Concrete",
+    "wall_color": "Warm White",
+    "flooring_type": "Large Pale Tiles",
+    "vanity_layout": "Wall-Hung Console",
+    "shower_configuration": "Open Shower with Bench",
+    "storage_solution": "Wall Niches",
+    "mirror_type": "Oversized Full Wall",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Frosted Glass",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Japanese Zen: A restrained, nature-inspired bathroom that values quiet, balance and precise simplicity.",
+    "target mood": "Serene and Grounded: The room should feel meditative, uncluttered and connected to daylight."
+   },
+   "reasons": {
+    "wall_tile": "The seamless surface looks calm and architectural rather than decorative.",
+    "wall_color": "The soft white keeps the room peaceful and lets the materials read naturally.",
+    "flooring_type": "The pale, broad floor plane supports the quiet, spacious feeling.",
+    "vanity_layout": "The slim basin keeps the floor open and emphasizes simplicity.",
+    "shower_configuration": "The barrier-free layout feels practical, spa-like and closely tied to Japanese bathing traditions.",
+    "storage_solution": "Recessed storage preserves the clean lines and avoids adding bulky furniture.",
+    "mirror_type": "The large plain mirror extends the sense of openness without ornament.",
+    "lighting_scheme": "The design depends on honest natural light to feel calm and alive.",
+    "window_treatment": "It protects privacy while allowing soft diffuse light to wash the room.",
+    "decor_theme": "This aesthetic is defined by restraint and the absence of unnecessary objects."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "bathroom_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "wall_tile": "Patterned Cement Tile",
+    "wall_color": "Blush Pink",
+    "flooring_type": "Small Hexagon Mosaic",
+    "vanity_layout": "Washstand on Legs",
+    "shower_configuration": "Bathtub with Curtain",
+    "storage_solution": "No Extra Storage",
+    "mirror_type": "Tri-Fold Medicine Cabinet",
+    "lighting_scheme": "Mirror Sconces",
+    "window_treatment": "Stained Glass",
+    "decor_theme": "Ceramic Vessels"
+   },
+   "style_note": {
+    "design style": "Retro Pop: A cheerful, vintage-inspired bathroom with playful color and a lively mid-century sensibility.",
+    "target mood": "Bright and Nostalgic: It should feel fun, optimistic and a little bit like a stylish old movie set."
+   },
+   "reasons": {
+    "wall_tile": "The graphic tile gives the room a bold vintage identity.",
+    "wall_color": "The soft pink adds upbeat retro charm without feeling childish.",
+    "flooring_type": "The tiny pattern reads as authentically vintage and keeps the room energetic.",
+    "vanity_layout": "The light open stand suits a retro look and keeps the room visually buoyant.",
+    "shower_configuration": "A fabric curtain is practical and reinforces the nostalgic bathroom story.",
+    "storage_solution": "The person prefers a simple, uncluttered footprint that lets the tile and fixtures shine.",
+    "mirror_type": "The mirrored cabinet feels period-appropriate and practical in a compact retro bath.",
+    "lighting_scheme": "Side-mounted lights are classic, flattering and perfect for a vintage mood.",
+    "window_treatment": "A colored pane adds playful old-fashioned character and a focal point of light.",
+    "decor_theme": "Sculptural ceramics echo the vintage palette and add a cheerful collected touch."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_bathroom_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

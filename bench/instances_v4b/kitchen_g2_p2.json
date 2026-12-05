@@ -1,0 +1,198 @@
+{
+ "instance_id": "kitchen_g2_p2",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g2",
+ "query": "Could you make my kitchen feel refined and efficient, with a bit of character so it doesn’t read too bare? I’d like it to be easy to tidy up, but still nice enough for the occasional dinner at home.",
+ "persona": {
+  "name": "Priya Desai",
+  "age": 29,
+  "occupation": "Corporate lawyer",
+  "lifestyle": "Her schedule is demanding, so she relies on a kitchen that is efficient, elegant, and easy to tidy at the end of the night. On weekends she hosts close friends for pasta or tea and enjoys adding small personal touches. She is polished, disciplined, and secretly sentimental about the homes she grew up in.",
+  "personality_traits": [
+   "ambitious",
+   "warm",
+   "disciplined"
+  ],
+  "living_situation": "She lives alone in a period apartment and keeps her home organized so it can switch from work mode to hosting mode quickly.",
+  "desires": [
+   "She wants a refined kitchen that feels calm after long days at the office.",
+   "She likes a mix of classic detailing and practical surfaces that can handle real use.",
+   "She would enjoy a little drama in the evening, but only if the room still feels welcoming."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too clinical or overly minimal.",
+   "She avoids spaces that look temporary or unfinished.",
+   "She does not want a kitchen that feels loud, busy, or difficult to keep orderly."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "Navy Blue",
+  "upper_cabinets": "Glass-Front Cabinets",
+  "countertop_material": "Natural Marble",
+  "backsplash_type": "Hexagon Mosaic",
+  "wall_color": "Dusty Blue",
+  "flooring_type": "Black-and-White Checkerboard",
+  "spatial_layout": "L-Shape Corner",
+  "lighting_scheme": "Wall Sconces",
+  "dining_seating": "Built-in Banquette",
+  "decor_theme": "Art & Ceramics"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want my kitchen to feel polished enough for a long workday, but still warm when I come home. Give me deep blue cabinet fronts, glass-doored cupboards with stacked dishes inside, and marble counters with clear veining. I like small six-sided mosaic tiles behind them, soft blue-grey walls, and black-and-cream floor squares that add a little rhythm. The counters should run in an L, with wall lamps glowing in the evening above them. A built-in upholstered bench with a table in front, plus framed art and ceramic vases, would make it feel composed, elegant, and lived in.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_kitchen_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Navy Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White": 0.0,
+      "Light Oak": 0.0,
+      "Sage Green": 0.0,
+      "Navy Blue": 1.0,
+      "Matte Black": 0.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "Glass-Front Cabinets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Closed Wall Cabinets": 0.0,
+      "Glass-Front Cabinets": 1.0,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 0.0
+     }
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 0.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 1.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "Hexagon Mosaic",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 0.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 0.0,
+      "Hexagon Mosaic": 1.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Black-and-White Checkerboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 0.0,
+      "Black-and-White Checkerboard": 1.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 0.0,
+      "L-Shape Corner": 1.0,
+      "Straight Single-Wall": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 0.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 1.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Built-in Banquette",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 0.0,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 1.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 0.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2407
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Priya wants a refined kitchen that can move between work mode and hosting mode, with some classic detailing and a touch of drama. This profile gives her polished materials, practical storage, and an elegant evening mood without feeling too clinical or bare.",
+  "persona_index": 3,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

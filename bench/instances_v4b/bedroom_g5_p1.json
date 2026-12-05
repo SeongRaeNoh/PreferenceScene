@@ -1,0 +1,195 @@
+{
+ "instance_id": "bedroom_g5_p1",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g5",
+ "query": "I’d like the bedroom to feel elegant and finished, with a really polished evening atmosphere. Think rich fabrics, a tailored layout, and one statement light that gives the room presence.",
+ "persona": {
+  "name": "Sienna Patel",
+  "age": 33,
+  "occupation": "Event planner for a boutique hotel group",
+  "lifestyle": "Sienna spends her workdays creating polished experiences for other people, so her own home is where she indulges a softer version of that same taste. She likes beautiful lighting, good linens, and a room that feels like a personal reward at the end of the day.",
+  "personality_traits": [
+   "stylish",
+   "attentive",
+   "self-curating"
+  ],
+  "living_situation": "She lives alone in a city condo and uses her bedroom as a private escape from client meetings and long event days.",
+  "desires": [
+   "She wants a bedroom that feels elegant, pampering, and unmistakably finished.",
+   "She likes richer textiles, a tailored layout, and one striking ceiling fixture that gives the room presence.",
+   "She prefers a room that feels refined and calm in the evening, with a sense of hotel comfort rather than casual clutter."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Blush Pink",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Plush Carpet",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Navy Blue",
+  "storage_solution": "Built-in Wardrobe Wall",
+  "furniture_layout": "Centred Symmetrical",
+  "lighting_scheme": "Statement Chandelier",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Statement Art"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a polished bedroom with a little hotel glamour, so I want the walls a pale soft pink and the back wall clad in vertical wooden boards. I’d like soft wall-to-wall carpet underfoot, a bed with a thick padded, fabric-covered headboard and frame, and dark blue duvet and pillows. One full-height run of closed wardrobe doors should keep everything tucked away. The bed should be centred on the back wall with matching bedside tables and lamps on both sides, and one large chandelier should hang low over the bed and light the room. Thin, see-through white curtains belong at the window, and I want one large painting on the back wall with one tall floor vase, nothing else.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 1.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Plush Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 1.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Navy Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 1.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 1.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Centred Symmetrical",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 1.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Statement Chandelier",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 1.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2505
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Sienna’s love of beautiful lighting, good linens, and a room that feels like a personal reward makes this polished glam scheme a strong fit. The blush walls, chandelier, rich textiles, and hotel-like symmetry deliver the elegant, pampering finish she wants.",
+  "persona_index": 8,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

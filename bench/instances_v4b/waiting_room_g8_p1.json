@@ -1,0 +1,205 @@
+{
+ "instance_id": "waiting_room_g8_p1",
+ "room_type": "waiting_room",
+ "split": "test",
+ "profile_id": "waiting_room_g8",
+ "query": "Please create a waiting room that feels premium and atmospheric, like a really well-designed hotel lounge. I’d like it to have strong character and a comfortable, adult feel.",
+ "persona": {
+  "name": "Francesca Rossi",
+  "age": 45,
+  "occupation": "Boutique hotel manager",
+  "lifestyle": "She oversees guest experience, staffing, and the visual tone of a small design-led hotel. She lives alone in a city apartment, enjoys entertaining friends, and is very aware of how lighting and materials shape mood.",
+  "personality_traits": [
+   "polished",
+   "social",
+   "tasteful"
+  ],
+  "living_situation": "She lives in a one-bedroom apartment near the old town.",
+  "desires": [
+   "She prefers a waiting room that feels premium and atmospheric, with rich materials and a hotel-lounge level of comfort.",
+   "She likes a room that is moody but not oppressive, elegant but still easy to sit in for a while.",
+   "She would appreciate strong character in the furnishings and a sense that the space has been carefully edited for adults."
+  ],
+  "dislikes": [
+   "She dislikes cheap-looking finishes and anything that undermines the sense of hospitality.",
+   "She is not fond of bright, anonymous interiors that could belong to any office in any city.",
+   "She also avoids cluttered decor, since she believes a good room should feel composed from the first glance."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Deep Green",
+  "upholstery": "Cognac Leather",
+  "seating_layout": "L-Shaped Sofa Corner",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Hidden Cove Glow",
+  "wall_decoration": "One Large Painting",
+  "accessory_theme": "Side Tables",
+  "acoustic_treatment": "Wood Slats",
+  "window_treatment": "Wooden Shutters"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a waiting room with drama, depth, and a sense of hotel-level polish. I want black steel frames with dark, rough wood tops, dark forest green walls, and smooth tan-brown leather seats. The seating should be an L-shaped sofa around a coffee table, over a smooth grey concrete floor with a slight shine. Soft warm light should glow from concealed strips near the ceiling line while the windows stay dark. On the back wall, I want one oversized framed painting with plenty of empty wall around it. Several small extra side tables should be spread around, with vertical wooden slats behind the desk and white louvred shutter panels at the windows. It should feel moody, premium, and comfortable.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4",
+   "v4_write_waiting_room_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_waiting_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 1.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "L-Shaped Sofa Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 0.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 0.0,
+      "Bench Rows": 0.0,
+      "L-Shaped Sofa Corner": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Terrazzo": 0.0,
+      "Large Ceramic Tiles": 0.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Large Pendants": 0.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "One Large Painting",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 1.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 0.0,
+      "Living Green Wall": 0.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Side Tables",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 1.0,
+      "Digital Info Screen": 0.0,
+      "Pottery & Books Shelf": 0.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 1.0,
+      "Plain Wall": 0.0,
+      "Cork Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2660
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Francesca wants premium atmosphere and hotel-lounge comfort, which this moody industrial lounge profile captures very well. The deep green walls, cognac leather, rich contrast, and carefully edited furnishings create the kind of adult, hospitality-driven space she would admire.",
+  "persona_index": 14,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

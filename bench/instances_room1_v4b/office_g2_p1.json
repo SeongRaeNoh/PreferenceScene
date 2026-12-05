@@ -1,0 +1,201 @@
+{
+ "instance_id": "office_g2_p1",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g2",
+ "query": "Design the office like a real production room, not a display space, with a tougher feel and plenty of room for gear and notes. I want everything easy to grab when I’m moving fast.",
+ "persona": {
+  "name": "Marcus Vega",
+  "age": 35,
+  "occupation": "Podcast producer and small media-studio founder",
+  "lifestyle": "He works late, juggles clients, and often edits audio while half the neighborhood is asleep. He lives in a converted loft with a roommate and likes rooms that can handle fast turnover, gear, and constant note-taking.",
+  "personality_traits": [
+   "energetic",
+   "direct",
+   "deadline-driven"
+  ],
+  "living_situation": "A loft apartment with a dedicated work room shared with creative equipment and cables.",
+  "desires": [
+   "He wants a hard-working room with a strong utility feel, where every item has a clear job.",
+   "He likes darker tones, rougher materials, and a setup that feels made for production rather than display.",
+   "He appreciates a place to post notes, plans, and rough ideas where they are easy to see during a project sprint."
+  ],
+  "dislikes": [
+   "He dislikes delicate finishes that look great but cannot take real use.",
+   "He gets impatient with rooms that feel soft, decorative, or too precious to work in.",
+   "He avoids anything that slows him down when he needs quick access to tools and references."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Cool Bright Overhead",
+  "furniture_style": "Industrial",
+  "desk_type": "L-Shaped Desk",
+  "storage_solution": "Filing Cabinets",
+  "seating_area": "No Extra Seating",
+  "window_treatment": "Venetian Blinds",
+  "decor_theme": "Whiteboard & Pinboard"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like an office that feels tough, focused, and ready for long edits. The painted walls should be almost black, while the back wall should be bare brick with the mortar showing. I want a smooth polished concrete floor, and the whole room lit by bright cool ceiling spots with the windows kept dark. The furniture should mix black steel frames with dark rough wood tops, and I need an L-shaped work surface with a long run and a shorter side return. Tall narrow drawer cabinets can line one wall, and I want horizontal metal slat blinds at the windows. For the walls, a whiteboard and a cork pinboard covered in notes are perfect, and I do not want any extra seating.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "L-Shaped Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 1.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Filing Cabinets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 1.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 0.0
+     }
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 0.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Whiteboard & Pinboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 1.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2640
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Marcus needs a hard-working, utility-first room that can handle gear, notes, and late-night production work. The industrial finishes, dark palette, exposed brick, and whiteboard/pinboard setup fit his deadline-driven, hands-on style very well.",
+  "persona_index": 2,
+  "call": "v4_assign_office_c1"
+ }
+}

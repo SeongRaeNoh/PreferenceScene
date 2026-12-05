@@ -1,0 +1,518 @@
+{
+ "instance_id": "kitchen_g6_p2",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g6",
+ "query": "Please give me a kitchen with plain white cabinet fronts, glass-front wall cabinets for my dishes, and thick wooden counters made of visible strips of wood. I’d like soft pink walls, wide wooden floorboards, and counters that run along two adjoining walls in an L shape. Three glowing pendant lamps in the evening would be lovely, along with a few framed prints and ceramic vases to keep it feeling homey.",
+ "persona": {
+  "name": "Beatrice Novak",
+  "age": 67,
+  "occupation": "Retired librarian",
+  "lifestyle": "She spends mornings reading, afternoons gardening, and evenings cooking simple meals while listening to the radio. She keeps sentimental objects, but only the ones that earn their place. Her tastes are quiet, thoughtful, and rooted in memory rather than fashion.",
+  "personality_traits": [
+   "gentle",
+   "introspective",
+   "orderly"
+  ],
+  "living_situation": "She lives alone in a small house and welcomes grandchildren on Sundays.",
+  "desires": [
+   "I want a comforting, timeless kitchen that is easy to move around in. I like a little decorative charm, some framed art, and places for treasured dishes, so the room can feel personal without getting fussy. Soft colors and a calm, homely atmosphere matter more to me than anything dramatic."
+  ],
+  "dislikes": [
+   "I dislike rooms that feel too stark or impersonal. Overly dark, severe spaces make the house feel smaller, and I do not want the kitchen to feel heavy. I also do not like kitchens that seem designed for photos instead of everyday life."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "White",
+  "upper_cabinets": "Glass-Front Cabinets",
+  "countertop_material": "Butcher Block Wood",
+  "backsplash_type": "White Subway Tile",
+  "wall_color": "Blush Pink",
+  "flooring_type": "Wide Plank Wood",
+  "spatial_layout": "L-Shape Corner",
+  "lighting_scheme": "Pendant Row",
+  "dining_seating": "Built-in Banquette",
+  "decor_theme": "Art & Ceramics"
+ },
+ "revealed_attributes": [
+  "cabinet_color",
+  "countertop_material",
+  "wall_color",
+  "spatial_layout",
+  "lighting_scheme"
+ ],
+ "taste_narrative": "I like a kitchen that feels comforting, slightly nostalgic, and easy to live with. Give me fresh cream cabinet fronts, glass-doored cupboards with stacked dishes, and strip-wood counters that look as if they’ve been loved for years. I want glossy rectangular backsplash tiles, pale pink walls, and broad straight floorboards underfoot. The counters should form an L, with three low pendant lamps glowing in the evening above a built-in upholstered bench and a little table. Framed pictures and ceramic vases would make it feel personal without clutter, like the sort of room you linger in after dessert.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2",
+   "v4_write_kitchen_c6"
+  ],
+  "revisions": 1
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "cabinet_color",
+    "value": "White",
+    "match": "white"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 98,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": 0.89,
+     "correct": true,
+     "confidence": 0.86,
+     "probs": {
+      "White": 0.89,
+      "Light Oak": 0.1,
+      "Sage Green": 0.01,
+      "Navy Blue": 0.0,
+      "Matte Black": 0.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "Glass-Front Cabinets",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Closed Wall Cabinets": 0.01,
+      "Glass-Front Cabinets": 0.99,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 0.0
+     }
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 1.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 0.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 0.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 1.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 1.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 0.0,
+      "L-Shape Corner": 1.0,
+      "Straight Single-Wall": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 1.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Built-in Banquette",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 0.0,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 1.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 0.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2407
+  },
+  "stated_jev": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1680
+  },
+  "narrative_qwen": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "Glass-Front Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Built-in Banquette",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "769c732ee89cf1c2",
+   "answer": {
+    "cabinet_color": "White",
+    "upper_cabinets": "Glass-Front Cabinets",
+    "countertop_material": "Butcher Block Wood",
+    "backsplash_type": "White Subway Tile",
+    "wall_color": "Blush Pink",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Pendant Row",
+    "dining_seating": "Built-in Banquette",
+    "decor_theme": "Art & Ceramics"
+   },
+   "prompt_tokens": 1514,
+   "completion_tokens": 119
+  },
+  "stated_qwen": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "a956d05539947819",
+   "answer": {
+    "cabinet_color": "White",
+    "countertop_material": "Butcher Block Wood",
+    "wall_color": "Blush Pink",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Pendant Row"
+   },
+   "prompt_tokens": 1140,
+   "completion_tokens": 59
+  },
+  "narrative_glm": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "Glass-Front Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "White Subway Tile",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Built-in Banquette",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "769c732ee89cf1c2",
+   "answer": {
+    "cabinet_color": "White",
+    "upper_cabinets": "Glass-Front Cabinets",
+    "countertop_material": "Butcher Block Wood",
+    "backsplash_type": "White Subway Tile",
+    "wall_color": "Blush Pink",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Pendant Row",
+    "dining_seating": "Built-in Banquette",
+    "decor_theme": "Art & Ceramics"
+   },
+   "prompt_tokens": 1449,
+   "completion_tokens": 118
+  },
+  "stated_glm": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "L-Shape Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "a956d05539947819",
+   "answer": {
+    "cabinet_color": "White",
+    "countertop_material": "Butcher Block Wood",
+    "wall_color": "Blush Pink",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Pendant Row"
+   },
+   "prompt_tokens": 1082,
+   "completion_tokens": 53
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 98,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Beatrice likes comforting, timeless rooms with a little decorative charm and space for treasured dishes. The soft color, classic cabinetry, and welcoming banquette create a cared-for, traditional atmosphere that matches her thoughtful, nostalgic sensibility.",
+  "persona_index": 11,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

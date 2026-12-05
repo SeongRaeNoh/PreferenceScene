@@ -1,0 +1,194 @@
+{
+ "instance_id": "children_room_g1_p2",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g1",
+ "query": "I’m looking for a children’s room that feels neat, calm, and welcoming, with a practical layout that won’t be a hassle to keep in order. Please make it bright and comfortable, with a spot for books and everyday routines.",
+ "persona": {
+  "name": "Gabriel Mensah",
+  "age": 57,
+  "occupation": "Retired ferry engineer and part-time caregiver for his grandson",
+  "lifestyle": "He is retired now, but he still likes a working-man's routine and spends a lot of time cooking, walking, and helping with school runs. He is patient and affectionate, though he appreciates rooms that stay neat and do not need constant fussing.",
+  "personality_traits": [
+   "steady",
+   "warm",
+   "unfussy"
+  ],
+  "living_situation": "He shares a family apartment with his daughter and helps care for his grandson several nights a week.",
+  "desires": [
+   "He wants the room to feel calm, simple, and bright, with off-white walls and pale timber furniture that looks solid and honest. A low bed with a roof-like outline would feel playful without being noisy, and a quiet corner for books would suit his evening routine. He would like storage that hides the mess but still feels easy for a child to use.",
+   "He prefers window coverings that are light and breezy during the day. A soft rug over wooden boards would keep the room comfortable underfoot. He wants the room to feel peaceful enough for naps and stories, not just play.",
+   "He likes spaces that feel thoughtful, useful, and not overdone."
+  ],
+  "dislikes": [
+   "He dislikes clutter that seems impossible to put away. He also dislikes rooms that rely on harsh color or too many separate themes at once. He would rather avoid anything that feels flashy or fussy."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Plain Paint",
+  "wall_color": "Warm White",
+  "flooring_type": "Hardwood with Rug",
+  "bed_type": "House-Frame Bed",
+  "furniture_finish": "Natural Light Wood",
+  "storage_solution": "Wall Shelves",
+  "activity_zone": "Reading Nook",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a children’s room that stays neat, calm, and easy to live with, because that is what helps us settle after a busy day. The long side wall should be plain like the others, and I want the walls in a soft ivory shade. Light wooden floorboards with one large rug in the middle suit me best. I’d choose a low bed inside a house-shaped frame with a pointed roof, all the furniture in pale natural wood, open shelves fixed to the wall with boxes and baskets, and a corner with a bean bag and floor cushions. I want strong daylight, thin white curtains, and no pictures, map, chalkboard, or soft toys around.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c8"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 1.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "House-Frame Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 1.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Natural Light Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 1.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wall Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 1.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 1.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2357
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Gabriel prefers a calm, simple, bright room with off-white walls, pale timber furniture, and storage that hides mess without fuss. g1 matches his unfussy routine well, especially the low house-frame bed, open but orderly shelving, and soft daylight for stories and naps.",
+  "persona_index": 1,
+  "call": "v4_assign_children_room_c2"
+ }
+}

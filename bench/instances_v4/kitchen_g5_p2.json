@@ -1,0 +1,532 @@
+{
+ "instance_id": "kitchen_g5_p2",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g5",
+ "query": "I’d like a very controlled kitchen with matte black cabinets, no upper cabinets, and marble counters with the same stone running up the wall. Keep the room dark and quiet with charcoal walls, polished concrete underfoot, and a central island. I also want bright under-counter lighting at night, bar stools for seating, and absolutely nothing left out on the counters.",
+ "persona": {
+  "name": "Claire Donnelly",
+  "age": 50,
+  "occupation": "Museum registrar",
+  "lifestyle": "She spends her workdays cataloging objects, so she pays attention to detail and condition without being flashy about it. At home she cooks simple dinners, reads in the evening, and likes surroundings that feel composed. Her taste is modern, collected, and a little dramatic in the right light.",
+  "personality_traits": [
+   "meticulous",
+   "cultured",
+   "reserved"
+  ],
+  "living_situation": "She lives alone in a city flat and entertains one close friend at a time rather than large groups.",
+  "desires": [
+   "I want a kitchen that feels sleek, edited, and quietly sophisticated. Dark finishes and strong lines help the room feel settled, and I like when the architecture does most of the talking. I prefer a space that feels composed rather than decorative."
+  ],
+  "dislikes": [
+   "I dislike clutter and unnecessary ornament. Soft, casual, or overly cheerful rooms are not to my taste. I do not want anything that looks overfilled or visually hectic."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "Matte Black",
+  "upper_cabinets": "No Upper Storage",
+  "countertop_material": "Natural Marble",
+  "backsplash_type": "Full Slab Extension",
+  "wall_color": "Charcoal",
+  "flooring_type": "Polished Concrete",
+  "spatial_layout": "Island Centered",
+  "lighting_scheme": "Under-Cabinet Glow",
+  "dining_seating": "Bar Stools at Counter",
+  "decor_theme": "Bare Counters"
+ },
+ "revealed_attributes": [
+  "cabinet_color",
+  "backsplash_type",
+  "spatial_layout",
+  "dining_seating",
+  "decor_theme"
+ ],
+ "taste_narrative": "I want my kitchen to feel controlled, elegant, and a little dramatic, without losing its ease. Ink-black cabinet fronts, a blank wall above the counters, and veined marble on the counters and island would give me that crisp city feel. I want the stone to continue straight up the wall behind the worktops, with very dark graphite walls beyond and a smooth grey concrete floor below. The counters should run around a central island, and in the evening slim light strips above them should leave the rest of the room dim. A couple of tall stools are fine, but I want the surfaces completely bare.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "cabinet_color",
+    "value": "Matte Black",
+    "match": "matte black"
+   },
+   {
+    "attribute": "countertop_material",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   },
+   {
+    "attribute": "wall_color",
+    "value": "Charcoal",
+    "match": "charcoal"
+   },
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 105,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White": 0.0,
+      "Light Oak": 0.0,
+      "Sage Green": 0.0,
+      "Navy Blue": 0.0,
+      "Matte Black": 1.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Closed Wall Cabinets": 0.01,
+      "Glass-Front Cabinets": 0.0,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 0.99
+     }
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 0.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 1.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 1.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 0.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 0.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 1.0,
+      "L-Shape Corner": 0.0,
+      "Straight Single-Wall": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 0.0,
+      "Under-Cabinet Glow": 0.99,
+      "Wall Sconces": 0.01
+     }
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": 0.98,
+     "correct": true,
+     "confidence": 0.97,
+     "probs": {
+      "Bar Stools at Counter": 0.98,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 0.0,
+      "No Seating": 0.02
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 1.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2400
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1571
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "4ba34f51daf69ddb",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "backsplash_type": "Full Slab Extension",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Under-Cabinet Glow",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Bare Counters"
+   },
+   "prompt_tokens": 1512,
+   "completion_tokens": 119
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "4957c29fb9307adc",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "backsplash_type": "Full Slab Extension",
+    "spatial_layout": "Island Centered",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Bare Counters"
+   },
+   "prompt_tokens": 1074,
+   "completion_tokens": 64
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "4ba34f51daf69ddb",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "backsplash_type": "Full Slab Extension",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Under-Cabinet Glow",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Bare Counters"
+   },
+   "prompt_tokens": 1448,
+   "completion_tokens": 118
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "4957c29fb9307adc",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "backsplash_type": "Full Slab Extension",
+    "spatial_layout": "Island Centered",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Bare Counters"
+   },
+   "prompt_tokens": 1021,
+   "completion_tokens": 58
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 4,
+   "narrative_words": 105,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Claire prefers sleek, edited spaces with strong lines and a quietly sophisticated mood, which this high-contrast profile delivers. The dark palette, minimal surfaces, and architectural simplicity fit her reserved, meticulous taste very well.",
+  "persona_index": 18,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

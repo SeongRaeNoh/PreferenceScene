@@ -1,0 +1,530 @@
+{
+ "instance_id": "bathroom_g1_p1",
+ "room_type": "bathroom",
+ "split": "test",
+ "profile_id": "bathroom_g1",
+ "query": "I'm after a very quiet bathroom with large beige wall tiles and cream floor tiles, plus a wall-hung double basin so the floor stays open. I’d like a walk-in shower with just one clear glass panel, and please keep it free of clutter and decoration. Soft amber evening light would be perfect, with the window glass left milky and bare.",
+ "persona": {
+  "name": "Claire Benoit",
+  "age": 34,
+  "occupation": "Emergency room nurse",
+  "lifestyle": "Claire works long shifts and likes coming home to a quiet apartment where everything has a place. She runs early in the morning, cooks simple dinners, and uses weekends to reset her home so it feels calm again.",
+  "personality_traits": [
+   "calm under pressure",
+   "orderly",
+   "sensitive to atmosphere"
+  ],
+  "living_situation": "She lives alone in a city apartment with high ceilings and not much floor space to waste.",
+  "desires": [
+   "She wants the room to feel hushed and restorative, with warm cream and beige stone surfaces and soft warm white above the tile so the bathroom stays quiet.",
+   "She likes a wall-hung double basin, a large frameless mirror, and a walk-in shower with one clear glass panel because they keep the room visually open.",
+   "At night she wants the light to come from hidden amber strips, with the milky window left bare and the counter kept empty."
+  ],
+  "dislikes": [
+   "She dislikes busy patterns, shiny clutter, and anything that makes the room feel frantic before an early shift.",
+   "She does not want bulky furniture on the floor or storage pieces that make cleaning awkward.",
+   "She avoids plants, pictures, and decorative extras because she wants the room to stay serene rather than staged."
+  ]
+ },
+ "hidden_profile": {
+  "wall_tile": "Large Beige Porcelain",
+  "wall_color": "Warm White",
+  "flooring_type": "Large Pale Tiles",
+  "vanity_layout": "Floating Double Vanity",
+  "shower_configuration": "Frameless Glass Walk-in",
+  "storage_solution": "Tall Closed Cabinet",
+  "mirror_type": "Oversized Full Wall",
+  "lighting_scheme": "Hidden Strip Glow",
+  "window_treatment": "Frosted Glass",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [
+  "wall_tile",
+  "flooring_type",
+  "vanity_layout",
+  "shower_configuration",
+  "decor_theme"
+ ],
+ "taste_narrative": "After a long shift, I want my bathroom to feel like it has nothing to prove: large plain beige slabs on the lower walls and shower, with the upper walls painted a soft creamy white, and big cream floor tiles with thin grout lines underfoot. I like a wall-mounted cabinet with two basins and open floor beneath it, plus a walk-in shower formed by one clear glass panel that stays open at one end. A tall closed cabinet can hold what I need, while one frameless mirror spans above the basin. At night I want gentle amber light from concealed strips near the ceiling, a dark window of opaque milky glass, and absolutely no plants, pictures, or ornaments cluttering the room.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bathroom_c3",
+   "v4_write_bathroom_c3",
+   "v4_narratives_bathroom_c2"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "wall_color",
+    "value": "Warm White",
+    "match": "warm white"
+   }
+  ],
+  "label_hits_query": [],
+  "label_hits_narrative": [
+   {
+    "attribute": "storage_solution",
+    "value": "Tall Closed Cabinet",
+    "match": "tall closed cabinet"
+   }
+  ],
+  "narrative_words": 121,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "Large Beige Porcelain",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Subway Tile": 0.0,
+      "Large Beige Porcelain": 1.0,
+      "White Marble": 0.0,
+      "Patterned Cement Tile": 0.0,
+      "Smooth Concrete": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Large Pale Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large Pale Tiles": 1.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Small Hexagon Mosaic": 0.0,
+      "Wood-look Planks": 0.0,
+      "Polished Concrete": 0.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "vanity_layout": {
+     "pred": "Floating Double Vanity",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floating Double Vanity": 1.0,
+      "Washstand on Legs": 0.0,
+      "Wall-Hung Console": 0.0,
+      "Built-In Vanity Cabinet": 0.0,
+      "Pedestal Sink": 0.0
+     }
+    },
+    "shower_configuration": {
+     "pred": "Frameless Glass Walk-in",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Frameless Glass Walk-in": 1.0,
+      "Black-Framed Glass Enclosure": 0.0,
+      "Bathtub with Curtain": 0.0,
+      "Open Shower with Bench": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Tall Closed Cabinet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Tall Closed Cabinet": 1.0,
+      "Open Towel Shelves": 0.0,
+      "Wall Niches": 0.0,
+      "Over-Toilet Cabinet": 0.0,
+      "No Extra Storage": 0.0
+     }
+    },
+    "mirror_type": {
+     "pred": "Oversized Full Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Oversized Full Wall": 1.0,
+      "Antique Ornate Frame": 0.0,
+      "Tri-Fold Medicine Cabinet": 0.0,
+      "Asymmetrical Cluster": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Strip Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Mirror Sconces": 0.0,
+      "Bare Bulb Pendants": 0.0,
+      "Hidden Strip Glow": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Frosted Glass",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Frosted Glass": 1.0,
+      "Stained Glass": 0.0,
+      "Bamboo Roman Shade": 0.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Potted Plants": 0.0,
+      "Framed Prints": 0.0,
+      "Woven Baskets": 0.0,
+      "Ceramic Vessels": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2629
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "Large Beige Porcelain",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "flooring_type": {
+     "pred": "Large Pale Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "vanity_layout": {
+     "pred": "Floating Double Vanity",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "shower_configuration": {
+     "pred": "Frameless Glass Walk-in",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1804
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "Large Beige Porcelain",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Large Pale Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "vanity_layout": {
+     "pred": "Floating Double Vanity",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shower_configuration": {
+     "pred": "Frameless Glass Walk-in",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Tall Closed Cabinet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "mirror_type": {
+     "pred": "Oversized Full Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Strip Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Frosted Glass",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "a14a85fbbb180cce",
+   "answer": {
+    "wall_tile": "Large Beige Porcelain",
+    "wall_color": "Warm White",
+    "flooring_type": "Large Pale Tiles",
+    "vanity_layout": "Floating Double Vanity",
+    "shower_configuration": "Frameless Glass Walk-in",
+    "storage_solution": "Tall Closed Cabinet",
+    "mirror_type": "Oversized Full Wall",
+    "lighting_scheme": "Hidden Strip Glow",
+    "window_treatment": "Frosted Glass",
+    "decor_theme": "Bare Surfaces"
+   },
+   "prompt_tokens": 1672,
+   "completion_tokens": 117
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "Large Beige Porcelain",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Large Pale Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "vanity_layout": {
+     "pred": "Floating Double Vanity",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shower_configuration": {
+     "pred": "Frameless Glass Walk-in",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "0d1a521305c583a5",
+   "answer": {
+    "wall_tile": "Large Beige Porcelain",
+    "flooring_type": "Large Pale Tiles",
+    "vanity_layout": "Floating Double Vanity",
+    "shower_configuration": "Frameless Glass Walk-in",
+    "decor_theme": "Bare Surfaces"
+   },
+   "prompt_tokens": 1234,
+   "completion_tokens": 62
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "Large Beige Porcelain",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Large Pale Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "vanity_layout": {
+     "pred": "Floating Double Vanity",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shower_configuration": {
+     "pred": "Frameless Glass Walk-in",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Tall Closed Cabinet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "mirror_type": {
+     "pred": "Oversized Full Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Strip Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Frosted Glass",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "a14a85fbbb180cce",
+   "answer": {
+    "wall_tile": "Large Beige Porcelain",
+    "wall_color": "Warm White",
+    "flooring_type": "Large Pale Tiles",
+    "vanity_layout": "Floating Double Vanity",
+    "shower_configuration": "Frameless Glass Walk-in",
+    "storage_solution": "Tall Closed Cabinet",
+    "mirror_type": "Oversized Full Wall",
+    "lighting_scheme": "Hidden Strip Glow",
+    "window_treatment": "Frosted Glass",
+    "decor_theme": "Bare Surfaces"
+   },
+   "prompt_tokens": 1604,
+   "completion_tokens": 116
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "Large Beige Porcelain",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Large Pale Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "vanity_layout": {
+     "pred": "Floating Double Vanity",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "shower_configuration": {
+     "pred": "Frameless Glass Walk-in",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "0d1a521305c583a5",
+   "answer": {
+    "wall_tile": "Large Beige Porcelain",
+    "flooring_type": "Large Pale Tiles",
+    "vanity_layout": "Floating Double Vanity",
+    "shower_configuration": "Frameless Glass Walk-in",
+    "decor_theme": "Bare Surfaces"
+   },
+   "prompt_tokens": 1173,
+   "completion_tokens": 61
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 2,
+   "narrative_words": 121,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Claire’s need for a hushed, restorative space fits the soft spa minimalism very well. The large beige wall slabs, warm white walls, frameless walk-in shower, and hidden amber glow all support her preference for a quiet, uncluttered bathroom that feels calming before and after long shifts.",
+  "persona_index": 0,
+  "call": "v4_assign_bathroom_c3"
+ }
+}

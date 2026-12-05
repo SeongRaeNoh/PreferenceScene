@@ -1,0 +1,202 @@
+{
+ "instance_id": "library_g1_p1",
+ "room_type": "library",
+ "split": "test",
+ "profile_id": "library_g1",
+ "query": "Could you make this library feel bright, calm, and easy to settle into, with plenty of daylight and room to breathe? I’d love soft materials, pale wood, and a cozy reading bench by the window without the space feeling crowded.",
+ "persona": {
+  "name": "Leonie West",
+  "age": 34,
+  "occupation": "Children's librarian at a city branch",
+  "lifestyle": "She starts work early, bikes home before dusk, and likes to spend the last hour of the evening reading with tea instead of scrolling on her phone. Her apartment is tidy but lived in, with a few well-loved books, soft throws, and a habit of buying fresh bread on the way home. Friends describe her as the kind of person who notices when a room feels tense and quietly makes it calmer.",
+  "personality_traits": [
+   "gentle",
+   "organized",
+   "patient"
+  ],
+  "living_situation": "She shares a bright two-bedroom apartment with her partner and a rescue cat.",
+  "desires": [
+   "She wants a room that feels open and restorative, with pale wood, soft textures, and plenty of breathing space between objects.",
+   "She likes strong sun through the windows, a comfortable bench beneath them, and shelves that do not interrupt the flow of the walls.",
+   "She would rather have a calm, uncluttered room than anything heavy, formal, or overly dark."
+  ],
+  "dislikes": [
+   "She dislikes heavy furniture that makes a room feel boxed in.",
+   "She is uncomfortable with harsh contrast, noisy ornament, and the feeling that every surface must be filled.",
+   "She does not enjoy rooms that feel stern, overly ceremonial, or too dim for afternoon reading."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Scandinavian",
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Polished Hardwood",
+  "upholstery": "Oatmeal Linen",
+  "shelving_configuration": "Floating Wall Shelves",
+  "seating_arrangement": "Window Seats",
+  "workspace_integration": "No Desk",
+  "lighting_scheme": "Bright Daylight",
+  "decor_theme": "Indoor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a room that feels airy and kind, with pale blond wood furniture on slim, round legs and soft, simple shapes. The walls should read as a gentle off-white with a warm cast, and the back wall should match them, nothing special. I love glossy wooden floorboards, light beige linen seats, and shelves that run in clean rows without visible brackets, leaving open wall between them. Built-in cushioned benches should sit beneath the windows, and I do not want any desk or work table. Clear sunlight should pour in with no lamps lit, and I want many potted plants placed on shelves, tables, and the floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4",
+   "v4_write_library_c8"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_library_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Scandinavian",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 1.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 0.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 1.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Oatmeal Linen",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 1.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Floating Wall Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 0.0,
+      "Freestanding Bookcases": 0.0,
+      "Floating Wall Shelves": 1.0,
+      "Central Book Stacks": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Window Seats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 1.0,
+      "Lounge Groups": 0.0,
+      "Reading Corner": 0.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "No Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 0.0,
+      "Long Shared Table": 0.0,
+      "Study Carrels": 0.0,
+      "No Desk": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Lit Bookshelves": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Indoor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 0.0,
+      "Indoor Plants": 1.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 0.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2569
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Leonie explicitly wants a room that feels open, restorative, and sunlit, with pale wood, soft textures, and breathing space between objects. The Scandinavian pale-wood furniture, bright daylight, window seats, and uncluttered plant-filled layout fit her calm reading habits very closely.",
+  "persona_index": 0,
+  "call": "v4_assign_library_c2"
+ }
+}

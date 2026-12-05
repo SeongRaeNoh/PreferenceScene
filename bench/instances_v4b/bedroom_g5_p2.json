@@ -1,0 +1,195 @@
+{
+ "instance_id": "bedroom_g5_p2",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g5",
+ "query": "Could you give the bedroom a calm, upscale feel without making it look overdone? I’d like it to feel neat, soft, and carefully put together from morning to night.",
+ "persona": {
+  "name": "Fiona McGill",
+  "age": 52,
+  "occupation": "Private clinic manager",
+  "lifestyle": "Fiona runs a busy office during the day and is very deliberate about creating a peaceful home. She enjoys tidy surfaces, soft fabrics, and a bedroom that feels like a small luxury after work.",
+  "personality_traits": [
+   "organized",
+   "refined",
+   "careful"
+  ],
+  "living_situation": "She lives with her husband in a renovated apartment and likes the bedroom to feel especially calm and well put together.",
+  "desires": [
+   "She wants a bedroom that feels elegant, restful, and quietly upscale without looking overdone.",
+   "She likes a neat layout, soft finishes, and details that make the room feel considered from morning to night.",
+   "She prefers a room with a composed atmosphere, like a well-designed boutique suite that still feels personal."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Blush Pink",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Plush Carpet",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Navy Blue",
+  "storage_solution": "Built-in Wardrobe Wall",
+  "furniture_layout": "Centred Symmetrical",
+  "lighting_scheme": "Statement Chandelier",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Statement Art"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a room that feels like a small luxury at the end of the day, with pale soft pink walls and a back wall clad in vertical wooden boards. Soft wall-to-wall carpet would make it feel inviting, and I want a bed with a thick padded, fabric-covered headboard and frame, dressed in dark blue duvet and pillows. One full-height run of closed wardrobe doors should keep the room tidy. The bed should be centred on the back wall with matching bedside tables and lamps on both sides, and one large chandelier should hang low over the bed. Thin, see-through white curtains belong at the window, and I want one large painting on the back wall with one tall floor vase, nothing else.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c9"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 1.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Plush Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 1.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Navy Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 1.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 1.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Centred Symmetrical",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 1.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Statement Chandelier",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 1.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2507
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Fiona wants a bedroom that feels elegant, restful, and quietly upscale, and this modern glam scheme delivers that sense of small luxury. The soft palette, tailored symmetry, plush finishes, and chandelier make it feel carefully put together and calm.",
+  "persona_index": 18,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "instance_id": "living_room_g1_p2",
+ "room_type": "living_room",
+ "split": "test",
+ "profile_id": "living_room_g1",
+ "query": "I’d like the living room to feel restful and uncomplicated, but still ready if a friend drops by. Something comfortable for reading and working at home, with a sense of order and a little warmth at night.",
+ "persona": {
+  "name": "Mateo Alvarez",
+  "age": 52,
+  "occupation": "Freelance copy editor and part-time tutor",
+  "lifestyle": "Mateo works from home several days a week, usually with music on low and a notebook beside him. He lives alone in a renovated duplex and likes to keep his place neat enough for a last-minute visit from friends. He cooks simply, reads late into the night, and prefers furniture that does not demand attention.",
+  "personality_traits": [
+   "thoughtful",
+   "self-sufficient",
+   "sensible"
+  ],
+  "living_situation": "He lives alone in a quiet duplex and uses the living room for reading, editing, and hosting a few close friends.",
+  "desires": [
+   "He wants light wood, soft woven fabrics, and a room that feels restful rather than showy.",
+   "He would choose a compact seating group around a central table so the room supports conversation and reading in equal measure.",
+   "He likes a few framed pictures hung close together and warm-toned lamp light that makes evenings feel unhurried."
+  ],
+  "dislikes": [
+   "He dislikes rooms that feel visually noisy or filled with objects that have no purpose.",
+   "He avoids harsh finishes and anything that makes the room feel cold or impersonal.",
+   "He does not want a room that feels like a showroom; it should feel lived in and comfortable."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Scandinavian",
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring": "Wide Plank Hardwood",
+  "upholstery": "Oatmeal Linen",
+  "seating_config": "Sofa & Accent Chairs",
+  "layout_type": "Conversation Circle",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Gallery Wall"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a living room that stays quiet and unshowy, but still feels warm when I come in from work. Pale blond wood furniture with slim, round, tapered legs suits me best, along with soft creamy walls and the same painted finish on the back wall. I want wide straight floorboards, light beige linen seating, one sofa and two separate armchairs, and the chairs should face one another around a coffee table. In the evening, amber lamps should do the lighting while the windows stay dark. Thin see-through white curtains and a close grouping of framed pictures on one wall would make it feel settled and lived in.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_living_room_c4",
+   "v4_write_living_room_c4",
+   "v4_narratives_living_room_c4"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_living_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Scandinavian",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 1.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring": {
+     "pred": "Wide Plank Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 1.0,
+      "Herringbone Parquet": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Format Tile": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Large Patterned Rug": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Oatmeal Linen",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 1.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_config": {
+     "pred": "Sofa & Accent Chairs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large U-Sectional": 0.0,
+      "Sofa & Accent Chairs": 1.0,
+      "Classic 3-Piece Set": 0.0,
+      "Low Floor Cushions": 0.0,
+      "Paired Loveseats": 0.0,
+      "Bench & Ottoman Cluster": 0.0
+     }
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Conversation Circle": 1.0,
+      "TV-Facing": 0.0,
+      "Wall-Lined": 0.0,
+      "Lounge + Dining": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Large Pendant": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Gallery Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Pieces": 0.0,
+      "Gallery Wall": 1.0,
+      "Indoor Jungle": 0.0,
+      "Collector Shelves": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2790
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Mateo wants light wood, woven fabrics, and a restful room that supports reading and a few close friends without feeling showy. g1 gives him the compact conversation group, warm lamp light, and closely hung art he likes, while staying simple and lived-in. It matches his sensible, low-noise lifestyle better than more dramatic profiles.",
+  "persona_index": 1,
+  "call": "v4_assign_living_room_c4"
+ }
+}

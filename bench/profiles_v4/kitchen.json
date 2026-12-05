@@ -1,0 +1,325 @@
+{
+ "scene_type": "kitchen",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "kitchen_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "cabinet_color": "White",
+    "upper_cabinets": "Closed Wall Cabinets",
+    "countertop_material": "Engineered Quartz",
+    "backsplash_type": "White Subway Tile",
+    "wall_color": "Warm White",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Bright Daylight",
+    "dining_seating": "Small Dining Table",
+    "decor_theme": "Potted Herbs"
+   },
+   "style_note": {
+    "design style": "Nordic Soft Minimalism: A clean, light kitchen with natural textures and simple lines that feels practical, fresh, and quietly welcoming.",
+    "target mood": "Airy Everyday Calm: The room should feel bright and uncluttered, like a peaceful place for cooking, coffee, and a relaxed daily routine."
+   },
+   "reasons": {
+    "cabinet_color": "White cabinets keep the room crisp and understated, which matches the light, minimal Scandinavian feel.",
+    "upper_cabinets": "Closed cabinets preserve the tidy, calm look that this style needs by hiding visual clutter.",
+    "countertop_material": "Engineered quartz gives a clean, durable surface that suits a practical, light-filled kitchen.",
+    "backsplash_type": "White subway tile reinforces the fresh, simple palette while adding a subtle classic texture.",
+    "wall_color": "Warm white walls make the kitchen feel bright and soft without turning cold.",
+    "flooring_type": "Wide plank wood adds warmth under the clean finishes and keeps the room feeling natural.",
+    "spatial_layout": "An L-shape creates an efficient, open working zone that fits a modest, casual family kitchen.",
+    "lighting_scheme": "Strong daylight supports the airy mood and lets the simple materials feel fresh and honest.",
+    "dining_seating": "A small table keeps the room friendly and usable for everyday meals without interrupting the open feel.",
+    "decor_theme": "Potted herbs add a gentle lived-in touch that suits the natural, unfussy character of the design."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "kitchen_g2",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "cabinet_color": "Navy Blue",
+    "upper_cabinets": "Glass-Front Cabinets",
+    "countertop_material": "Natural Marble",
+    "backsplash_type": "Hexagon Mosaic",
+    "wall_color": "Dusty Blue",
+    "flooring_type": "Black-and-White Checkerboard",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Wall Sconces",
+    "dining_seating": "Built-in Banquette",
+    "decor_theme": "Art & Ceramics"
+   },
+   "style_note": {
+    "design style": "Parisian Heritage Elegance: A refined, slightly romantic kitchen that blends classic detailing with a polished city-apartment sophistication.",
+    "target mood": "Intimate and Elegant: The kitchen should feel warm, graceful, and a little moody, like a room made for slow dinners and attentive hosting."
+   },
+   "reasons": {
+    "cabinet_color": "Navy blue cabinets create a rich, tailored look that feels more formal and metropolitan.",
+    "upper_cabinets": "Glass-front cabinets add a traditional showcase quality that suits a composed, elegant interior.",
+    "countertop_material": "Natural marble brings the refined veining and classic luxury this Parisian-inspired kitchen calls for.",
+    "backsplash_type": "Hexagon mosaic tile adds a period-inspired texture that feels graceful without becoming fussy.",
+    "wall_color": "Dusty blue walls deepen the mood while keeping the palette soft and historically resonant.",
+    "flooring_type": "Black-and-white checkerboard flooring gives the kitchen a timeless, townhouse character with visual energy.",
+    "spatial_layout": "An L-shape keeps the room efficient while leaving space for an elegant dining zone to feel intentional.",
+    "lighting_scheme": "Warm wall sconces create the flattering, intimate glow that suits a romantic evening kitchen.",
+    "dining_seating": "A built-in banquette feels architectural and cozy, which fits the tailored Parisian atmosphere.",
+    "decor_theme": "Framed art and decorative ceramics add the cultivated, collected feeling this style relies on."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "kitchen_g3",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "Open Shelves",
+    "countertop_material": "Stainless Steel",
+    "backsplash_type": "Exposed Brick",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "spatial_layout": "Straight Single-Wall",
+    "lighting_scheme": "Cool Bright Overhead",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Cookware on Display"
+   },
+   "style_note": {
+    "design style": "Urban Industrial Loft: A raw, functional kitchen with strong materials and an open, working-studio character.",
+    "target mood": "Bold and Utilitarian: The room should feel practical, slightly edgy, and ready for serious cooking without decorative softness."
+   },
+   "reasons": {
+    "cabinet_color": "Matte black cabinets give the kitchen a tough, graphic presence that fits an industrial loft.",
+    "upper_cabinets": "Open shelves keep the wall visually light while showing off the working nature of the kitchen.",
+    "countertop_material": "Stainless steel is durable, honest, and perfectly aligned with a professional loft aesthetic.",
+    "backsplash_type": "Exposed brick adds the rough texture and building-history character that define the style.",
+    "wall_color": "Charcoal walls intensify the moody, urban atmosphere and make the metal surfaces feel grounded.",
+    "flooring_type": "Polished concrete continues the industrial language while keeping the room unified and hard-wearing.",
+    "spatial_layout": "A single-wall plan feels direct and space-efficient, like a converted studio kitchen should.",
+    "lighting_scheme": "Cool overhead track lighting gives the room the crisp, task-focused brightness this style needs at night.",
+    "dining_seating": "Bar stools turn the counter into a casual workstation and fit the loft’s informal social style.",
+    "decor_theme": "Visible pots and utensils reinforce the working-kitchen look and make the room feel active and authentic."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "kitchen_g4",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "cabinet_color": "Light Oak",
+    "upper_cabinets": "Open Shelves",
+    "countertop_material": "Butcher Block Wood",
+    "backsplash_type": "Patterned Cement Tile",
+    "wall_color": "Terracotta",
+    "flooring_type": "Terracotta Tiles",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Pendant Row",
+    "dining_seating": "Small Dining Table",
+    "decor_theme": "Potted Herbs"
+   },
+   "style_note": {
+    "design style": "Mediterranean Rustic Sunroom: A warm, tactile kitchen that feels relaxed, earthy, and gently handmade with a sun-baked charm.",
+    "target mood": "Warm, Lived-In Cheer: The kitchen should feel welcoming and fragrant, like a place where family cooking naturally gathers everyone."
+   },
+   "reasons": {
+    "cabinet_color": "Light oak cabinets bring the sun-warmed, natural grain that fits a rustic Mediterranean mood.",
+    "upper_cabinets": "Open shelves keep the room informal and make everyday pottery and jars part of the scene.",
+    "countertop_material": "Butcher block wood adds rustic warmth and a handcrafted feeling that works beautifully in this setting.",
+    "backsplash_type": "Patterned cement tile introduces the lively, artisanal color and pattern typical of Mediterranean interiors.",
+    "wall_color": "Terracotta walls echo clay and sun-baked plaster, giving the room its warm, earthy backdrop.",
+    "flooring_type": "Terracotta tile floors complete the rustic Mediterranean palette and make the room feel grounded and regional.",
+    "spatial_layout": "An island centered layout encourages gathering and relaxed meal prep, which suits a convivial family kitchen.",
+    "lighting_scheme": "A row of glowing pendants gives the kitchen a casual, festive warmth over the central work area.",
+    "dining_seating": "A small table makes the kitchen feel usable for long meals and easy conversation without becoming formal.",
+    "decor_theme": "Potted herbs strengthen the fresh, kitchen-garden feeling that belongs in a Mediterranean-inspired space."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "kitchen_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "backsplash_type": "Full Slab Extension",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Under-Cabinet Glow",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Bare Counters"
+   },
+   "style_note": {
+    "design style": "Sleek Contemporary Monolith: A crisp, high-end kitchen with minimal detailing, strong geometry, and a streamlined architectural presence.",
+    "target mood": "Quietly Luxurious: The room should feel controlled, polished, and slightly dramatic, like a design-forward city penthouse kitchen."
+   },
+   "reasons": {
+    "cabinet_color": "Matte black cabinets create the sleek, monolithic look that anchors the contemporary scheme.",
+    "upper_cabinets": "Leaving the wall clear preserves the architectural simplicity and keeps the room visually pure.",
+    "countertop_material": "Natural marble adds a luxurious surface that contrasts beautifully with the dark cabinetry and minimal envelope.",
+    "backsplash_type": "Extending the slab up the wall creates a seamless, high-end finish that suits the minimalist agenda.",
+    "wall_color": "Charcoal walls make the kitchen feel dramatic and gallery-like without competing with the marble.",
+    "flooring_type": "Polished concrete reinforces the streamlined, urban quality and keeps the palette restrained.",
+    "spatial_layout": "An island centered layout gives the kitchen a sculptural focal point and supports a social, open-plan feel.",
+    "lighting_scheme": "Under-cabinet lighting creates a precise, ambient night atmosphere that highlights the clean horizontal lines.",
+    "dining_seating": "Bar stools maintain the crisp, contemporary look while keeping dining flexible and informal.",
+    "decor_theme": "Bare counters preserve the severe, curated simplicity that defines this style."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "kitchen_g6",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "cabinet_color": "White",
+    "upper_cabinets": "Glass-Front Cabinets",
+    "countertop_material": "Butcher Block Wood",
+    "backsplash_type": "White Subway Tile",
+    "wall_color": "Blush Pink",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "L-Shape Corner",
+    "lighting_scheme": "Pendant Row",
+    "dining_seating": "Built-in Banquette",
+    "decor_theme": "Art & Ceramics"
+   },
+   "style_note": {
+    "design style": "Country Cottage Charm: A soft, welcoming kitchen with cheerful color, classic detailing, and a homely handmade feeling.",
+    "target mood": "Sweet and Homely: The kitchen should feel comforting and a little nostalgic, like a favorite room for baking and conversation."
+   },
+   "reasons": {
+    "cabinet_color": "White cabinets keep the room bright and quaint, which is ideal for a cottage-inspired kitchen.",
+    "upper_cabinets": "Glass-front cabinets add a delicate, traditional note that fits the collected cottage look.",
+    "countertop_material": "Butcher block wood brings warmth and a home-baked quality that suits the style perfectly.",
+    "backsplash_type": "White subway tile is a classic cottage choice that keeps the room feeling fresh and familiar.",
+    "wall_color": "Blush pink walls add a gentle sweetness that feels charming without becoming overly playful.",
+    "flooring_type": "Wide plank wood floors make the room feel lived-in, cozy, and historically rooted.",
+    "spatial_layout": "An L-shape works well in a compact cottage kitchen and keeps the room feeling informal and efficient.",
+    "lighting_scheme": "A row of pendants gives the kitchen a friendly, domestic glow over the main working area.",
+    "dining_seating": "A built-in banquette creates the snug breakfast-nook feeling that is central to cottage comfort.",
+    "decor_theme": "Framed art and decorative ceramics add the quaint, collected personality this style loves."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "kitchen_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "cabinet_color": "Light Oak",
+    "upper_cabinets": "Closed Wall Cabinets",
+    "countertop_material": "Classic Granite",
+    "backsplash_type": "Hexagon Mosaic",
+    "wall_color": "Dusty Blue",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Pendant Row",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Art & Ceramics"
+   },
+   "style_note": {
+    "design style": "Mid-Century Social Kitchen: A warm, upbeat kitchen with clean lines, warm wood, and a retro sense of easy entertaining.",
+    "target mood": "Retro Cheerful Ease: The kitchen should feel open, stylish, and relaxed, like a place designed for conversation as much as cooking."
+   },
+   "reasons": {
+    "cabinet_color": "Light oak cabinets capture the warm wood emphasis that is central to mid-century design.",
+    "upper_cabinets": "Closed cabinets keep the geometry tidy and echo the neat built-in look of mid-century cabinetry.",
+    "countertop_material": "Classic granite gives a practical, slightly retro surface that grounds the warm wood finishes.",
+    "backsplash_type": "Hexagon mosaic tile adds a subtle geometric note that feels playful and period-appropriate.",
+    "wall_color": "Dusty blue walls bring a soft retro color that complements the wood tones without overwhelming them.",
+    "flooring_type": "Wide plank wood keeps the kitchen warm and helps the space feel like a cohesive living area.",
+    "spatial_layout": "An island centered layout supports casual hosting and gives the kitchen the open, social feel of mid-century planning.",
+    "lighting_scheme": "A pendant row gives the room a stylish retro focal point and provides warm task lighting.",
+    "dining_seating": "Bar stools reinforce the convivial, cocktail-hour-friendly spirit of the mid-century kitchen.",
+    "decor_theme": "Art and ceramics add the curated, design-conscious personality that suits a mid-century interior."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "kitchen_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "cabinet_color": "Light Oak",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "backsplash_type": "Full Slab Extension",
+    "wall_color": "Warm White",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "Straight Single-Wall",
+    "lighting_scheme": "Bright Daylight",
+    "dining_seating": "No Seating",
+    "decor_theme": "Bare Counters"
+   },
+   "style_note": {
+    "design style": "Japanese-Inspired Serenity: A restrained kitchen that emphasizes natural materials, visual calm, and a highly organized sense of space.",
+    "target mood": "Still and Meditative: The room should feel quiet, balanced, and uncluttered, like a place for focused preparation and mental ease."
+   },
+   "reasons": {
+    "cabinet_color": "Light oak cabinets bring warmth and natural grain without breaking the calm, minimal mood.",
+    "upper_cabinets": "Leaving the wall bare keeps the composition open and serene, which is essential to the design.",
+    "countertop_material": "Natural marble gives the kitchen a refined, quiet surface that feels calm rather than flashy.",
+    "backsplash_type": "A full slab extension creates a seamless wall treatment that strengthens the room’s simplicity.",
+    "wall_color": "Warm white walls provide a soft, neutral backdrop that supports the meditative atmosphere.",
+    "flooring_type": "Wide plank wood adds organic warmth and keeps the room connected to natural materials.",
+    "spatial_layout": "A single-wall layout feels disciplined and uncluttered, which suits a minimal Japanese-inspired kitchen.",
+    "lighting_scheme": "Natural daylight enhances the calm, honest feeling of the room and keeps it visually restful.",
+    "dining_seating": "No seating preserves the spare, focused layout and prevents the kitchen from feeling crowded.",
+    "decor_theme": "Bare counters align with the restraint and clear surfaces that define this serene aesthetic."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_kitchen_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

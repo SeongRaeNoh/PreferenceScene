@@ -1,0 +1,1 @@
+Then propose the plan for round $k. The user will see a scene built from this plan and will critique it.

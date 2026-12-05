@@ -1,0 +1,201 @@
+{
+ "instance_id": "library_g7_p1",
+ "room_type": "library",
+ "split": "test",
+ "profile_id": "library_g7",
+ "query": "Please design a library that feels private and contemplative, with a slightly secluded mood. I’m thinking built-in storage, a quiet reading chair, soft shelf lighting, and a few touches of greenery.",
+ "persona": {
+  "name": "Harun Sayegh",
+  "age": 49,
+  "occupation": "Literary translator",
+  "lifestyle": "He works from home most days and likes to begin with translation before the phone starts ringing. In the evenings he reads slowly, walks when the weather is mild, and keeps conversations with friends to a small circle. His home is quiet by design, and he prefers rooms that encourage concentration without feeling impersonal.",
+  "personality_traits": [
+   "introverted",
+   "careful",
+   "intellectual"
+  ],
+  "living_situation": "He lives alone in a mid-rise apartment and has turned the spare room into a reading and work room.",
+  "desires": [
+   "He wants a room with a deep, contemplative atmosphere, subtle greenery, and strong built-in storage.",
+   "He likes a quiet armchair, individual study booths, and shelf lighting that gives the books a soft presence in the dark.",
+   "He prefers a room that feels private, composed, and slightly secluded from the rest of the house."
+  ],
+  "dislikes": [
+   "He dislikes bright, exposed rooms with no sense of shelter.",
+   "He is not fond of loud color or decorative excess.",
+   "He avoids spaces that are too social, too open, or too visually restless."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Scandinavian",
+  "wall_color": "Deep Green",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Cork Tiles",
+  "upholstery": "Navy Blue",
+  "shelving_configuration": "Floor-to-Ceiling Built-ins",
+  "seating_arrangement": "Reading Corner",
+  "workspace_integration": "Study Carrels",
+  "lighting_scheme": "Lit Bookshelves",
+  "decor_theme": "Indoor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a quiet room that helps me think: pale blond wood furniture with slim round legs, walls in a dark forest green, and the back wall clad in raised wooden panels. The floor should be speckled light-brown cork, with dark blue fabric seating. I prefer full-height built-in shelving with a rolling ladder, one armchair with a footstool and side table tucked into a corner, and a row of three small study bays separated by tall side panels. At evening, the shelves themselves should be softly lit while the rest of the room stays dark, and many potted plants would keep it from feeling severe.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_library_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Scandinavian",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 1.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Cork Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 0.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 1.0
+     }
+    },
+    "upholstery": {
+     "pred": "Navy Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 1.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Floor-to-Ceiling Built-ins",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 1.0,
+      "Freestanding Bookcases": 0.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Reading Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 0.0,
+      "Reading Corner": 1.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "Study Carrels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 0.0,
+      "Long Shared Table": 0.0,
+      "Study Carrels": 1.0,
+      "No Desk": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Lit Bookshelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Lit Bookshelves": 1.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Indoor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 0.0,
+      "Indoor Plants": 1.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 0.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2566
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Harun is introverted and careful, and he wants a deep, contemplative atmosphere with built-in storage, subtle greenery, and soft book lighting. The moody Nordic study profile gives him that private, secluded feeling while still keeping the room calm and organized.",
+  "persona_index": 12,
+  "call": "v4_assign_library_c2"
+ }
+}

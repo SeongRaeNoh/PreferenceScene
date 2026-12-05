@@ -1,0 +1,207 @@
+{
+ "instance_id": "living_room_g4_p1",
+ "room_type": "living_room",
+ "split": "test",
+ "profile_id": "living_room_g4",
+ "query": "I want the living room to feel composed and polished, but still comfortable enough for long evenings at home. It should be a proper room for reading, conversation, and hosting close friends.",
+ "persona": {
+  "name": "Priya Desai",
+  "age": 58,
+  "occupation": "Civil litigator",
+  "lifestyle": "Priya works long hours, so home needs to feel composed the moment she walks in. She and her husband use the living room for reading, wine, and the kind of conversations that last past midnight. She likes classic furniture, but it has to feel substantial rather than stuffy.",
+  "personality_traits": [
+   "disciplined",
+   "refined",
+   "steady"
+  ],
+  "living_situation": "She shares a house with her husband and uses the living room for quiet evenings and receiving close friends.",
+  "desires": [
+   "She wants dark polished wood, tailored upholstery, and a room that feels formal in a calm, unhurried way.",
+   "She likes deep blue seating, a bold repeating wallcovering, and thick floor-length curtains that make evenings feel private.",
+   "She appreciates shelves filled with books and old curiosities, because they give the room a sense of depth and continuity."
+  ],
+  "dislikes": [
+   "She dislikes flimsy furniture or finishes that look disposable.",
+   "She does not enjoy bright, casual rooms that feel more like a waiting area than a home.",
+   "She avoids clutter that breaks the room’s sense of order."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Traditional",
+  "wall_color": "Warm White",
+  "feature_wall": "Patterned Wallpaper",
+  "flooring": "Wall-to-Wall Carpet",
+  "upholstery": "Navy Blue",
+  "seating_config": "Classic 3-Piece Set",
+  "layout_type": "Conversation Circle",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Heavy Velvet Drapes",
+  "decor_theme": "Collector Shelves"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "When I come home, I want the room to feel composed and substantial, never fussy. Very dark glossy wood furniture with turned legs and moulded edges gives the right weight, especially with soft creamy walls and a back wall covered in bold repeating wallpaper. I want soft, plain carpet in one colour covering the full floor, dark blue fabric seats, and the familiar trio of a sofa, a smaller two-seat sofa, and one armchair. The seats should face each other around a coffee table, while amber table and floor lamps glow at night, the windows stay dark, thick floor-length deep red curtains hang with a soft sheen, and the shelves are crowded with books, globes, clocks, and vintage objects.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_living_room_c4",
+   "v4_write_living_room_c4",
+   "v4_narratives_living_room_c4",
+   "v4_write_living_room_c5"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_living_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 1.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Patterned Wallpaper",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Patterned Wallpaper": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Format Tile": 0.0,
+      "Wall-to-Wall Carpet": 1.0,
+      "Large Patterned Rug": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Navy Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 1.0
+     }
+    },
+    "seating_config": {
+     "pred": "Classic 3-Piece Set",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large U-Sectional": 0.0,
+      "Sofa & Accent Chairs": 0.0,
+      "Classic 3-Piece Set": 1.0,
+      "Low Floor Cushions": 0.0,
+      "Paired Loveseats": 0.0,
+      "Bench & Ottoman Cluster": 0.0
+     }
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Conversation Circle": 1.0,
+      "TV-Facing": 0.0,
+      "Wall-Lined": 0.0,
+      "Lounge + Dining": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Large Pendant": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Heavy Velvet Drapes",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 1.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Collector Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Pieces": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0,
+      "Collector Shelves": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2809
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Priya favors dark polished wood, tailored upholstery, and a formal but calm atmosphere. g4’s traditional furniture, navy seating, patterned wallpaper, and heavy drapes give the room the dignity and depth she wants. The books and curiosities also match her appreciation for a room with continuity and order.",
+  "persona_index": 6,
+  "call": "v4_assign_living_room_c4"
+ }
+}

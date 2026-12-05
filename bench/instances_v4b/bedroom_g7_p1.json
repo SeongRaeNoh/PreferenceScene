@@ -1,0 +1,196 @@
+{
+ "instance_id": "bedroom_g7_p1",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g7",
+ "query": "Can you make the bedroom feel bright, fresh, and easy to wake up in? I’d like light curtains, gentle color, and a simple layout that keeps things open.",
+ "persona": {
+  "name": "Maeve O'Connor",
+  "age": 28,
+  "occupation": "Marine conservation officer",
+  "lifestyle": "Maeve spends much of her week outdoors on the coast, so at home she likes a room that still feels fresh, breathable, and easy to wake up in. She is upbeat, practical, and drawn to soft color and clear daylight in the morning.",
+  "personality_traits": [
+   "outdoorsy",
+   "cheerful",
+   "grounded"
+  ],
+  "living_situation": "She shares a small flat with her fiancé, and the bedroom is the one room they try to keep especially uncluttered.",
+  "desires": [
+   "She wants a bedroom that feels bright, airy, and relaxed, with a sense of morning freshness even on dull days.",
+   "She likes light curtains, gentle color, and a simple arrangement that keeps the room feeling open.",
+   "She prefers a room that feels easy to maintain and welcoming after long days outside."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Hardwood",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Sage Green",
+  "storage_solution": "Built-in Wardrobe Wall",
+  "furniture_layout": "Sideways by the Window",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Statement Art"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like waking up to a room that feels fresh and easy, so I want soft greyish blue walls and the back wall painted the same, without any special finish. Straight wooden floorboards would suit the breezy feel I like. I want a bed with a thick padded, fabric-covered headboard and frame, dressed in a soft grey-green duvet and pillows, plus a full-height run of closed wardrobe doors along one wall. The bed should sit sideways with its headboard by the side wall next to the window. In the morning I want strong daylight and no lamps lit, thin see-through white curtains at the window, and one large painting with one tall floor vase, nothing else.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c5",
+   "v4_write_bedroom_c7"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 1.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 1.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 1.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 1.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2504
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Maeve wants a bright, airy room that feels fresh and easy to wake up in, and this coastal-inspired profile does exactly that. The dusty blue palette, sheer curtains, daylight, and uncluttered arrangement give it the open morning freshness she prefers.",
+  "persona_index": 12,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

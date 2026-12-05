@@ -1,0 +1,208 @@
+{
+ "instance_id": "library_g2_p2",
+ "room_type": "library",
+ "split": "test",
+ "profile_id": "library_g2",
+ "query": "I want a library with a serious, hushed mood and very little excess, something that feels useful rather than decorative. A proper desk, generous book storage, and a rawer, darker material palette would suit it well.",
+ "persona": {
+  "name": "Nadia Volkov",
+  "age": 29,
+  "occupation": "Doctoral researcher in philosophy",
+  "lifestyle": "She spends most days reading, annotating, and revising drafts, often working long after other people have gone out for the evening. She lives on coffee, playlists with no lyrics, and a strict system of notebooks and tabs. Her taste is austere, but not cold; she likes rooms that feel purposeful and quietly substantial.",
+  "personality_traits": [
+   "analytical",
+   "introverted",
+   "exact"
+  ],
+  "living_situation": "She shares a loft apartment with two roommates and claims the quietest corner for herself.",
+  "desires": [
+   "She wants a room with a serious atmosphere, strong material contrast, and very little decoration.",
+   "She likes a proper desk, room for books, and a seating area that does not distract from work.",
+   "She is happiest when the room feels hushed, dark, and a little raw around the edges."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Charcoal",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Polished Concrete",
+  "upholstery": "Cognac Leather",
+  "shelving_configuration": "Central Book Stacks",
+  "seating_arrangement": "Reading Corner",
+  "workspace_integration": "Writing Desk",
+  "lighting_scheme": "Green Banker's Lamps",
+  "decor_theme": "Books Only"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I live best in a room that helps me think: black steel frames with dark rough wood, walls in an almost-black grey, and a bare brick back wall with visible mortar lines. I want the floor to be smooth concrete with a soft sheen, the seating to be smooth tan-brown leather, and the shelves to rise as two double-sided bookcases set back to back in the middle. One armchair with a footstool and side table should wait in a corner, and I need one large desk with an office chair. In the evening, brass lamps with green glass shades should glow on the tables while the windows stay dark, and I want no ornaments at all, only books.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4",
+   "v4_write_library_c8"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_library_c2",
+  "text_fixes": [
+   {
+    "field": "persona.desires[1]",
+    "call": "v4_v4bfix_library_c1"
+   },
+   {
+    "field": "query",
+    "call": "v4_v4bfix_library_c1"
+   }
+  ]
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Panelling": 0.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 0.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 1.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 1.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Central Book Stacks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 0.0,
+      "Freestanding Bookcases": 0.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 1.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Reading Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 0.0,
+      "Reading Corner": 1.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "Writing Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 1.0,
+      "Long Shared Table": 0.0,
+      "Study Carrels": 0.0,
+      "No Desk": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Green Banker's Lamps",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 1.0,
+      "Lit Bookshelves": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Books Only",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 1.0,
+      "Indoor Plants": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 0.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2578
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Nadia wants a hushed, serious room with strong material contrast, very little decoration, and a proper desk for long hours of work. The brooding industrial palette, central stacks, dark walls, and sparse books-only styling suit her analytical, exact temperament.",
+  "persona_index": 3,
+  "call": "v4_assign_library_c2"
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "instance_id": "gallery_g5_p1",
+ "room_type": "gallery",
+ "split": "test",
+ "profile_id": "gallery_g5",
+ "query": "Could you make the gallery feel airy and balanced, with a calm layout that doesn’t overwhelm the eye? I’d like it to feel easygoing, fresh, and comfortable to spend time in.",
+ "persona": {
+  "name": "Lina Bergström",
+  "age": 33,
+  "occupation": "Pediatric physiotherapist",
+  "lifestyle": "She splits her time between the clinic, a weekend photo hobby, and long walks with her spouse. She values order and freshness, and she likes her home to feel easy to clean and easy to breathe in.",
+  "personality_traits": [
+   "gentle",
+   "practical",
+   "organized"
+  ],
+  "living_situation": "She lives with her spouse and two cats in a sunlit apartment on a quiet street.",
+  "desires": [
+   "She prefers rooms that feel airy and balanced, with pale walls and calm natural materials.",
+   "She likes simple framed photographs, a clear layout, and a few healthy plants to soften the edges.",
+   "She wants the atmosphere to feel welcoming without becoming busy or cluttered."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel dark, heavy, or visually crowded.",
+   "She avoids ornate furniture and overly dramatic color schemes.",
+   "She is not fond of interiors that feel precious or difficult to live in."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Symmetrical Grid",
+  "art_type": "Black-and-White Photographs",
+  "wall_color": "Gallery White",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "display_fixtures": "White Plinths",
+  "seating_integration": "Simple Benches",
+  "furniture_arrangement": "Along the Walls",
+  "lighting_scheme": "Bright Daylight",
+  "decor_theme": "Floor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels fresh, orderly, and easy to breathe in. Works should hang in an even grid of rows and columns, all the same size, and they should be black-and-white photographs in thin black frames with white borders. I want clean bright white walls, a back wall clad in wooden panels with visible grain, and a herringbone floor in wood blocks. Objects belong on white box plinths of different heights, with one or two plain backless benches nearby. Everything should stay along the perimeter so the center remains empty and calm. Strong daylight should stream through the window with no lamps lit, and several large potted plants should soften the room without making it messy.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2",
+   "v4_write_gallery_c5",
+   "v4_write_gallery_c6"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "hanging_style": {
+     "pred": "Symmetrical Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 0.0,
+      "Symmetrical Grid": 1.0,
+      "Hung from Rail": 0.0
+     }
+    },
+    "art_type": {
+     "pred": "Black-and-White Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 0.0,
+      "Black-and-White Photographs": 1.0,
+      "Classical Paintings": 0.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Gallery White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 1.0,
+      "Terracotta": 0.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Large Format Tile": 0.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "White Plinths",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 1.0,
+      "Glass Vitrines": 0.0,
+      "Freestanding Partitions": 0.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Simple Benches",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 1.0,
+      "Lounge Sofas": 0.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Along the Walls",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 1.0,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Picture Lights in the Dark": 0.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Floor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 1.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2302
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Lina prefers airy, balanced rooms with pale walls, calm natural materials, and a few plants, which is essentially this Scandinavian light profile. The bright daylight, simple framed photographs, and uncluttered arrangement suit her practical, organized home life.",
+  "persona_index": 8,
+  "call": "v4_assign_gallery_c4"
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "instance_id": "kitchen_g7_p1",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g7",
+ "query": "I’d like a kitchen with pale natural oak cabinets, closed wall cabinets, and dark speckled granite counters. Please use small hexagonal mosaic tiles behind the counters, keep the room open with a freestanding island, and hang three pendant lamps low in the evening. Soft grey-blue walls, wide wood floors, and a few framed prints with ceramic vases would give it the relaxed mid-century feel I’m after.",
+ "persona": {
+  "name": "Jonas Bensimon",
+  "age": 33,
+  "occupation": "Restaurant consultant",
+  "lifestyle": "He spends his days in kitchens with chefs and his evenings experimenting at home, usually with music playing and a pan already warming. He likes compact efficiency, good tools, and materials that can take a beating without complaint. His friends know him as relaxed but exacting when it comes to food.",
+  "personality_traits": [
+   "focused",
+   "curious",
+   "easygoing"
+  ],
+  "living_situation": "He lives with his partner in a townhouse and uses the kitchen for both testing recipes and casual dinners with friends.",
+  "desires": [
+   "I want a kitchen that feels practical, durable, and pleasant to spend long hours in. A layout that supports real cooking matters to me, and I like a room that still leaves space for people to linger and talk. A little vintage character is welcome if it does not slow me down."
+  ],
+  "dislikes": [
+   "I dislike rooms that are too delicate to work in or too precious to touch. Bland spaces that feel made only to be looked at are not appealing, because I want something that earns its keep. I also do not enjoy clutter that gets in the way of prep or cleanup, or kitchens where the storage feels too open and busy."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "Light Oak",
+  "upper_cabinets": "Closed Wall Cabinets",
+  "countertop_material": "Classic Granite",
+  "backsplash_type": "Hexagon Mosaic",
+  "wall_color": "Dusty Blue",
+  "flooring_type": "Wide Plank Wood",
+  "spatial_layout": "Island Centered",
+  "lighting_scheme": "Pendant Row",
+  "dining_seating": "Bar Stools at Counter",
+  "decor_theme": "Art & Ceramics"
+ },
+ "revealed_attributes": [
+  "upper_cabinets",
+  "backsplash_type",
+  "lighting_scheme",
+  "decor_theme"
+ ],
+ "taste_narrative": "I want a kitchen that feels easy to work in and ready for guests, with pale natural oak cabinet fronts, closed cupboards above, and dark speckled granite counters. I like small six-sided mosaic tiles behind them, soft blue-grey walls, and broad wooden floorboards. The plan should be a center island with counters along the walls, and in the evening three low pendant lamps should cast a warm, social light. Tall stools belong at the island, and I’d keep framed art and a few ceramic vases around to give the room personality without clutter.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2",
+   "v4_write_kitchen_c6"
+  ],
+  "revisions": 1
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "upper_cabinets",
+    "value": "Closed Wall Cabinets",
+    "match": "closed wall cabinets"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 94,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "Light Oak",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White": 0.0,
+      "Light Oak": 1.0,
+      "Sage Green": 0.0,
+      "Navy Blue": 0.0,
+      "Matte Black": 0.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Closed Wall Cabinets": 1.0,
+      "Glass-Front Cabinets": 0.0,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 0.0
+     }
+    },
+    "countertop_material": {
+     "pred": "Classic Granite",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 0.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 0.0,
+      "Classic Granite": 1.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "Hexagon Mosaic",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 0.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 0.0,
+      "Hexagon Mosaic": 1.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 1.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 1.0,
+      "L-Shape Corner": 0.0,
+      "Straight Single-Wall": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 1.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 1.0,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 0.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 0.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2395
+  },
+  "stated_jev": {
+   "version": 1,
+   "results": {
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "backsplash_type": {
+     "pred": "Hexagon Mosaic",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1518
+  },
+  "narrative_qwen": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "Light Oak",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Classic Granite",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Hexagon Mosaic",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "787bbbeeae19ec43",
+   "answer": {
+    "cabinet_color": "Light Oak",
+    "upper_cabinets": "Closed Wall Cabinets",
+    "countertop_material": "Classic Granite",
+    "backsplash_type": "Hexagon Mosaic",
+    "wall_color": "Dusty Blue",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Pendant Row",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Art & Ceramics"
+   },
+   "prompt_tokens": 1504,
+   "completion_tokens": 119
+  },
+  "stated_qwen": {
+   "version": 1,
+   "results": {
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Hexagon Mosaic",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "3185bfd0c3f8d6d5",
+   "answer": {
+    "upper_cabinets": "Closed Wall Cabinets",
+    "backsplash_type": "Hexagon Mosaic",
+    "lighting_scheme": "Pendant Row",
+    "decor_theme": "Art & Ceramics"
+   },
+   "prompt_tokens": 1065,
+   "completion_tokens": 50
+  },
+  "narrative_glm": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "Light Oak",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Classic Granite",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Hexagon Mosaic",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "787bbbeeae19ec43",
+   "answer": {
+    "cabinet_color": "Light Oak",
+    "upper_cabinets": "Closed Wall Cabinets",
+    "countertop_material": "Classic Granite",
+    "backsplash_type": "Hexagon Mosaic",
+    "wall_color": "Dusty Blue",
+    "flooring_type": "Wide Plank Wood",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Pendant Row",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Art & Ceramics"
+   },
+   "prompt_tokens": 1439,
+   "completion_tokens": 118
+  },
+  "stated_glm": {
+   "version": 1,
+   "results": {
+    "upper_cabinets": {
+     "pred": "Closed Wall Cabinets",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Hexagon Mosaic",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Art & Ceramics",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "3185bfd0c3f8d6d5",
+   "answer": {
+    "upper_cabinets": "Closed Wall Cabinets",
+    "backsplash_type": "Hexagon Mosaic",
+    "lighting_scheme": "Pendant Row",
+    "decor_theme": "Art & Ceramics"
+   },
+   "prompt_tokens": 1017,
+   "completion_tokens": 49
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 94,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 4,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Jonas is a hands-on cook who likes durable materials, a social layout, and a bit of vintage character without losing efficiency. The mid-century wood tones, island seating, and relaxed entertaining feel fit his practical but sociable cooking style well.",
+  "persona_index": 7,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

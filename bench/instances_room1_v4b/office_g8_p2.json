@@ -1,0 +1,204 @@
+{
+ "instance_id": "office_g8_p2",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g8",
+ "query": "I’d like the office to have personality, with a bit of color and a curated feel rather than something generic. Please include practical storage and a comfortable spot for sketching or informal reviews.",
+ "persona": {
+  "name": "Anika Roy",
+  "age": 44,
+  "occupation": "Ceramic artist and part-time curator",
+  "lifestyle": "She divides her time between her studio and a museum role, and she is happiest when objects have texture, story, and visual rhythm. She lives with a roommate in a converted apartment and likes spaces that feel thoughtful but expressive.",
+  "personality_traits": [
+   "imaginative",
+   "self-assured",
+   "warm"
+  ],
+  "living_situation": "A shared city flat with a flexible room that also serves as her home office.",
+  "desires": [
+   "She wants a room with personality, a bit of color, and a polished but creative atmosphere.",
+   "She likes practical storage that does not dominate the room and a sofa for informal reviews or sketching sessions.",
+   "She prefers a space that feels curated rather than bare, with a subtle sense of surprise."
+  ],
+  "dislikes": [
+   "She dislikes rooms that are too cold, bland, or purely functional.",
+   "She avoids clunky furniture and awkward proportions that make the room feel heavy.",
+   "She does not want a space that looks generic or forgettable, because visual character matters to her."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Blush Pink",
+  "feature_wall": "Fabric Panels",
+  "flooring_type": "Carpet Tiles",
+  "lighting_scheme": "Hidden Cove Glow",
+  "furniture_style": "Contemporary",
+  "desk_type": "Standing Desk",
+  "storage_solution": "Low Credenza",
+  "seating_area": "Lounge Sofa",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Abstract Paintings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like rooms that feel thoughtful, expressive, and full of texture, so my office should have pale, soft pink walls and a back wall wrapped in a grid of raised fabric-covered panels. I want square grey carpet tiles underfoot, with evening light coming from hidden strips along the tops of the walls and the windows dark behind the curtains. The furniture should be glossy white with chrome legs and glass tabletops, all in crisp, simple forms. I need a tall standing-height desk with a high stool, plus a long low cabinet with closed doors along the wall, a two-seat sofa and low coffee table set away from the desk, thin see-through white curtains, and large bright abstract paintings to give the room rhythm.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c2",
+   "v4_narratives_office_c2",
+   "v4_write_office_c3",
+   "v4_write_office_c6"
+  ],
+  "revisions": 4,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 4,
+   "results": {
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Fabric Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Carpet Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 1.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "desk_type": {
+     "pred": "Standing Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Credenza",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 1.0
+     }
+    },
+    "seating_area": {
+     "pred": "Lounge Sofa",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 1.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 1.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2641
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Anika likes personality, color, and a curated creative atmosphere rather than a plain functional room. The gallery-like styling, abstract art, and polished furniture match her imaginative, design-aware sensibility.",
+  "persona_index": 15,
+  "call": "v4_assign_office_c1"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "instance_id": "dining_room_g8_p2",
+ "room_type": "dining_room",
+ "split": "test",
+ "profile_id": "dining_room_g8",
+ "query": "I’m looking for a dining room with a strong visual presence, something dramatic but still composed. It should feel intentional and a little theatrical, especially after dark.",
+ "persona": {
+  "name": "Quentin LeBlanc",
+  "age": 40,
+  "occupation": "Gallery owner and private adviser for emerging artists",
+  "lifestyle": "He spends much of his week around exhibitions and installations, then comes home wanting a space that is equally composed and dramatic in a more intimate way. He hosts small dinners, likes strong silhouettes, and pays attention to the visual impact of a room after dark.",
+  "personality_traits": [
+   "curated",
+   "ambitious",
+   "socially polished"
+  ],
+  "living_situation": "He lives alone in a loft apartment that he has slowly refitted with high-contrast finishes.",
+  "desires": [
+   "He wants a dining room that blends urban edge with a more glamorous, after-dark feel.",
+   "He likes strong materials, dramatic lighting, and a table that can handle both dining and serious conversation.",
+   "He would appreciate a room that feels intentional, striking, and a little theatrical without being loud."
+  ],
+  "dislikes": [
+   "He dislikes generic rooms that look assembled from leftovers.",
+   "He avoids soft, country-style warmth and anything that feels too rustic or sweet.",
+   "He does not want a dining room that feels messy, underdesigned, or visually timid."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Charcoal",
+  "feature_wall": "Raw Concrete",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Warm Lamp Glow",
+  "furniture_style": "Contemporary",
+  "table_shape": "Long Rectangular Table",
+  "seating_arrangement": "Bench and Chairs",
+  "storage_solution": "Low Sideboard",
+  "window_treatment": "Heavy Velvet Drapes",
+  "table_setting": "Full Place Settings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I’m drawn to rooms with strong silhouettes and a little after-hours drama. I want the walls very dark grey, almost black, and the back wall bare cast concrete with its formwork marks showing. A smooth polished concrete floor fits that mood. In the evening, two amber floor lamps by the walls should do the lighting, leaving the windows dark. The furniture should be glossy white with chrome legs and glass tabletops in flat, plain shapes. I want a long, narrow rectangular table for eight, with a backless bench on one side and chairs on the other sides. A long low cabinet against the wall, thick floor-length deep red curtains, and a fully set table would make the room feel refined but still alive.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1",
+   "v4_write_dining_room_c4"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_dining_room_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 0.0,
+      "Wall Sconces": 0.0,
+      "Warm Lamp Glow": 1.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "table_shape": {
+     "pred": "Long Rectangular Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 1.0,
+      "Oval Table": 0.0,
+      "Round Table": 0.0,
+      "Square Table": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Bench and Chairs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 0.0,
+      "Bench and Chairs": 1.0,
+      "Corner Banquette": 0.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 1.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 0.0,
+      "Wine Rack Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Heavy Velvet Drapes",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 1.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "table_setting": {
+     "pred": "Full Place Settings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 0.0,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 1.0,
+      "Flower Centrepiece": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2612
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Quentin wants an intentional, striking room with urban edge and after-dark drama, and this profile delivers that confidently. The dark palette, polished surfaces, and intimate lighting make the space feel curated and theatrically social without becoming loud.",
+  "persona_index": 17,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "scene_type": "bathroom",
+ "version": "v3",
+ "attributes": {
+  "wall_tile": [
+   "White Subway Tile",
+   "Large Beige Porcelain",
+   "White Marble",
+   "Patterned Cement Tile",
+   "Smooth Concrete"
+  ],
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "flooring_type": [
+   "Large Pale Tiles",
+   "Black-and-White Checkerboard",
+   "Small Hexagon Mosaic",
+   "Wood-look Planks",
+   "Polished Concrete",
+   "Terrazzo"
+  ],
+  "vanity_layout": [
+   "Floating Double Vanity",
+   "Washstand on Legs",
+   "Wall-Hung Console",
+   "Built-In Vanity Cabinet",
+   "Pedestal Sink"
+  ],
+  "shower_configuration": [
+   "Frameless Glass Walk-in",
+   "Black-Framed Glass Enclosure",
+   "Bathtub with Curtain",
+   "Open Shower with Bench"
+  ],
+  "storage_solution": [
+   "Tall Closed Cabinet",
+   "Open Towel Shelves",
+   "Wall Niches",
+   "Over-Toilet Cabinet",
+   "No Extra Storage"
+  ],
+  "mirror_type": [
+   "Oversized Full Wall",
+   "Antique Ornate Frame",
+   "Tri-Fold Medicine Cabinet",
+   "Asymmetrical Cluster"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Cool Bright Overhead",
+   "Mirror Sconces",
+   "Bare Bulb Pendants",
+   "Hidden Strip Glow"
+  ],
+  "window_treatment": [
+   "Frosted Glass",
+   "Stained Glass",
+   "Bamboo Roman Shade",
+   "Venetian Blinds",
+   "Wooden Shutters"
+  ],
+  "decor_theme": [
+   "Bare Surfaces",
+   "Potted Plants",
+   "Framed Prints",
+   "Woven Baskets",
+   "Ceramic Vessels"
+  ]
+ },
+ "descriptions": {
+  "wall_tile": {
+   "White Subway Tile": "Glossy white rectangular tiles laid in a brick pattern.",
+   "Large Beige Porcelain": "Large plain beige slabs with very thin joints.",
+   "White Marble": "Polished white marble with grey veins.",
+   "Patterned Cement Tile": "Square tiles with a bold, repeating printed pattern.",
+   "Smooth Concrete": "Smooth cast concrete with no joints."
+  },
+  "wall_color": {
+   "Warm White": "The upper walls are painted a soft, warm white.",
+   "Dusty Blue": "The upper walls are painted a soft greyish blue.",
+   "Terracotta": "The upper walls are painted a warm orange-brown clay colour.",
+   "Deep Green": "The upper walls are painted a dark forest green.",
+   "Charcoal": "The upper walls are painted a very dark grey, almost black.",
+   "Blush Pink": "The upper walls are painted a pale, soft pink."
+  },
+  "flooring_type": {
+   "Large Pale Tiles": "Large plain cream-coloured floor tiles with thin grout lines.",
+   "Black-and-White Checkerboard": "Black and white square tiles laid like a chessboard.",
+   "Small Hexagon Mosaic": "Tiny white hexagon tiles with dark grout lines.",
+   "Wood-look Planks": "Long wood-grain planks.",
+   "Polished Concrete": "A smooth, slightly shiny grey concrete floor.",
+   "Terrazzo": "A polished floor with small coloured stone chips."
+  },
+  "vanity_layout": {
+   "Floating Double Vanity": "A wall-hung cabinet with two basins and open floor beneath it.",
+   "Washstand on Legs": "One basin on a table-like stand with four legs.",
+   "Wall-Hung Console": "A thin wall-hung slab counter with one basin on top.",
+   "Built-In Vanity Cabinet": "A long, low cabinet with doors runs along the wall, with the basin set into its top.",
+   "Pedestal Sink": "A single basin standing on its own narrow column."
+  },
+  "shower_configuration": {
+   "Frameless Glass Walk-in": "A walk-in shower behind one clear glass panel, open at one end.",
+   "Black-Framed Glass Enclosure": "A closed glass shower cabin outlined by thin black metal frames.",
+   "Bathtub with Curtain": "A bathtub along the wall with a fabric shower curtain hung across it.",
+   "Open Shower with Bench": "An open shower area with no glass or curtain and a built-in bench."
+  },
+  "storage_solution": {
+   "Tall Closed Cabinet": "A tall cabinet with closed flat doors stands against the wall.",
+   "Open Towel Shelves": "Open shelves stacked with folded towels and bottles.",
+   "Wall Niches": "Open niches cut into the wall hold bottles and soaps.",
+   "Over-Toilet Cabinet": "A closed wall cabinet hangs above the toilet.",
+   "No Extra Storage": "No storage furniture stands or hangs anywhere besides the washbasin unit."
+  },
+  "mirror_type": {
+   "Oversized Full Wall": "One large frameless mirror covers the wall above the basin.",
+   "Antique Ornate Frame": "A mirror in a carved, gilded frame.",
+   "Tri-Fold Medicine Cabinet": "Three side-by-side mirrored doors on a shallow box above the basin.",
+   "Asymmetrical Cluster": "Three mirrors of different sizes hung together off-centre."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight comes in through the window; no lamps are lit.",
+   "Cool Bright Overhead": "Evening: bright, cool bluish-white light from spotlights on ceiling tracks fills the room; the window is dark.",
+   "Mirror Sconces": "Evening: two lit wall lamps on either side of the mirror; the window is dark.",
+   "Bare Bulb Pendants": "Evening: three bare amber bulbs hang on long cords beside the mirror; the window is dark.",
+   "Hidden Strip Glow": "Evening: soft amber light glows from hidden strips along the top of the walls; the window is dark."
+  },
+  "window_treatment": {
+   "Frosted Glass": "The window glass is milky white, with no covering.",
+   "Stained Glass": "A leaded panel of small coloured glass pieces fills the window.",
+   "Bamboo Roman Shade": "A woven bamboo shade is folded up at the top of the window.",
+   "Venetian Blinds": "Horizontal metal slat blinds cover the window.",
+   "Wooden Shutters": "White louvred shutter panels cover the window."
+  },
+  "decor_theme": {
+   "Bare Surfaces": "No plants, pictures or ornaments; the counter and floor are empty.",
+   "Potted Plants": "Several potted plants on the floor, the window sill and the counter.",
+   "Framed Prints": "Four to six framed pictures hang on the walls.",
+   "Woven Baskets": "Large woven baskets on the floor and a woven bath mat.",
+   "Ceramic Vessels": "Several large plain ceramic vases stand on the floor and the counter."
+  }
+ },
+ "definitions": {
+  "wall_tile": "The tiles or cladding on the lower part of the walls (up to about 1.2 m) and on the shower walls; not the paint above them.",
+  "wall_color": "The paint colour of the upper walls above the tiles.",
+  "flooring_type": "The floor surface of the bathroom; not a bath mat.",
+  "vanity_layout": "The washbasin unit: its type, its size and the number of basins; not the tiles, mirror or storage around it.",
+  "shower_configuration": "The shower or bath and its enclosure; not the wall tiles.",
+  "storage_solution": "Storage furniture other than the washbasin unit: cabinets, shelves and wall niches.",
+  "mirror_type": "The mirror above the washbasin.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "window_treatment": "What covers the window.",
+  "decor_theme": "The decorative objects: plants, pictures and ornaments on the walls, counter and floor, and the bath mat."
+ },
+ "groups": {
+  "wall_tile": "envelope",
+  "wall_color": "envelope",
+  "flooring_type": "envelope",
+  "vanity_layout": "furniture",
+  "shower_configuration": "furniture",
+  "storage_solution": "furniture",
+  "mirror_type": "accessories",
+  "lighting_scheme": "lighting",
+  "window_treatment": "soft_furnishings",
+  "decor_theme": "accessories"
+ },
+ "operators": {
+  "wall_tile": {
+   "White Subway Tile": "Tiles[subway] skin on walls 2 and 3 up to 1.2 m and on the shower walls",
+   "Large Beige Porcelain": "Porcelain or Tiles skin, beige, half height",
+   "White Marble": "Marble skin, half height",
+   "Patterned Cement Tile": "procedural 'encaustic' pattern in fixed colours, half height",
+   "Smooth Concrete": "Concrete skin, half height"
+  },
+  "wall_color": {
+   "Warm White": "wall paint #f0ebe1 above the tiles",
+   "Dusty Blue": "wall paint #8ea6bf",
+   "Terracotta": "wall paint #b8653f",
+   "Deep Green": "wall paint #2f5240",
+   "Charcoal": "wall paint #3a3d42",
+   "Blush Pink": "wall paint #ebc6c2"
+  },
+  "flooring_type": {
+   "Large Pale Tiles": "Tiles/Porcelain floor, cream",
+   "Black-and-White Checkerboard": "procedural floor_skin pat 'checker' (0.3 m squares)",
+   "Small Hexagon Mosaic": "Tiles[hexagon] or procedural 'hexmosaic' (kitchen backsplash pattern)",
+   "Wood-look Planks": "WoodFloor",
+   "Polished Concrete": "Concrete + gloss skin",
+   "Terrazzo": "Terrazzo"
+  },
+  "vanity_layout": {
+   "Floating Double Vanity": "v2 floating (w 1.5 m, 2 basins)",
+   "Washstand on Legs": "v2 washstand",
+   "Wall-Hung Console": "v2 console",
+   "Built-In Vanity Cabinet": "v2 builtin without the tall unit",
+   "Pedestal Sink": "v2 pedestal"
+  },
+  "shower_configuration": {
+   "Frameless Glass Walk-in": "v2 walkin",
+   "Black-Framed Glass Enclosure": "v2 framed",
+   "Bathtub with Curtain": "v2 tub",
+   "Open Shower with Bench": "v2 open_bench"
+  },
+  "storage_solution": {
+   "Tall Closed Cabinet": "v2 tall_cabinet, widened 0.36 -> 0.5 m, on wall 2",
+   "Open Towel Shelves": "v2 open_shelves",
+   "Wall Niches": "v2 niches (B.niche_wall behind the toilet)",
+   "Over-Toilet Cabinet": "v2 over_toilet, enlarged 0.6 x 0.62 -> 0.8 x 0.8 m",
+   "No Extra Storage": "v2 none"
+  },
+  "mirror_type": {
+   "Oversized Full Wall": "v2 full",
+   "Antique Ornate Frame": "v2 ornate",
+   "Tri-Fold Medicine Cabinet": "v2 trifold",
+   "Asymmetrical Cluster": "v2 cluster"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W, lamps off, no fixtures",
+   "Cool Bright Overhead": "night: two black ceiling tracks with 3 spot cans each (glowing cool-white bands), ceiling 5600 K, wb_r -3.5 (T5e3)",
+   "Mirror Sconces": "night: window ~0, mirror_sconces 3000 K",
+   "Bare Bulb Pendants": "night: B.edison_cluster at wall 3 beside the mirror, drop 0.9 m, 2400 K",
+   "Hidden Strip Glow": "night: B.cove on walls 2 and 3, 2700 K"
+  },
+  "window_treatment": {
+   "Frosted Glass": "frosted (translucent white) material on the window pane",
+   "Stained Glass": "procedural leaded panel in the window opening: cobalt / amber border, ruby corners, pale amber / pale blue field, ruby medallion, dark lead lines; translucent panes with a soft glow (T5e3; replaces Café Curtain)",
+   "Bamboo Roman Shade": "build.roman_shade (v2 bathroom default)",
+   "Venetian Blinds": "build.blinds, aluminium",
+   "Wooden Shutters": "build.shutters, white paint"
+  },
+  "decor_theme": {
+   "Bare Surfaces": "no decor, no bath mat, no baskets",
+   "Potted Plants": "4-5 plants on wall 2 / back corners and the vanity top, away from the camera",
+   "Framed Prints": "4-6 frames on wall 2 above the toilet and on wall 3 beside the mirror",
+   "Woven Baskets": "3 large baskets on the floor of walls 2 and 3 + woven bath mat",
+   "Ceramic Vessels": "2 floor vases (0.5-0.8 m) + 3 on the counter"
+  }
+ }
+}

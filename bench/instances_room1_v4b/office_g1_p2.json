@@ -1,0 +1,201 @@
+{
+ "instance_id": "office_g1_p2",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g1",
+ "query": "I need a calm office corner that feels bright, organized, and easy to keep in order. Please keep the surfaces clear and the storage practical, with a clean setup for focused work.",
+ "persona": {
+  "name": "Amir Rahman",
+  "age": 41,
+  "occupation": "Patent attorney working remotely three days a week",
+  "lifestyle": "He splits his time between client calls, close reading, and family dinners with his spouse and young son. At home he follows a strict routine, answers emails early, and likes everything in its proper place.",
+  "personality_traits": [
+   "methodical",
+   "patient",
+   "reserved"
+  ],
+  "living_situation": "He shares a family apartment and has carved out a quiet office corner for focused legal work.",
+  "desires": [
+   "He wants a room that feels calm and disciplined, with clear surfaces and practical storage for files and reference material.",
+   "He prefers soft, light wall color and natural wood so the room feels bright without becoming flashy.",
+   "He values a simple seating setup that keeps the room efficient and leaves enough open space to think."
+  ],
+  "dislikes": [
+   "He dislikes spaces that are noisy in style, with too many colors, textures, or decorative distractions.",
+   "He finds clutter stressful, especially when paperwork, cables, and accessories are left visible.",
+   "He avoids rooms that feel too casual or lounge-like, because he needs the space to support concentration."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Wide Plank Hardwood",
+  "lighting_scheme": "Bright Daylight",
+  "furniture_style": "Scandinavian",
+  "desk_type": "Standing Desk",
+  "storage_solution": "Cube Shelving",
+  "seating_area": "No Extra Seating",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I need the same bright, disciplined calm in my workspace. The walls should be a soft ivory, and the back wall should just blend in like the others, with no special finish. I want wide straight wood floorboards and strong daylight filling the room, with every lamp left off. My furniture should be pale blond wood with slim, rounded tapered legs and simple shapes, and the desk needs to be at standing height with a high stool. A low grid of open cubbies can hold my boxes and binders, but the far side of the room should stay empty. Thin white curtains at the windows and no pictures, plants, boards, or ornaments anywhere would keep it exactly right.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wide Plank Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 1.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Scandinavian",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 1.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Standing Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Cube Shelving",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 1.0,
+      "Low Credenza": 0.0
+     }
+    },
+    "seating_area": {
+     "pred": "No Extra Seating",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 0.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2636
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Amir values a disciplined, calm workspace with clear surfaces, practical storage, and a bright natural feel. The pared-back Scandinavian furniture and warm white palette support his focus without introducing the visual noise he dislikes.",
+  "persona_index": 1,
+  "call": "v4_assign_office_c1"
+ }
+}

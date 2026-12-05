@@ -1,0 +1,559 @@
+{
+ "instance_id": "kitchen_g5_p1",
+ "room_type": "kitchen",
+ "split": "test",
+ "profile_id": "kitchen_g5",
+ "query": "I’m looking for a sleek kitchen with flat matte black cabinets, no upper storage at all, and marble counters with visible veining. I’d like the countertop material carried straight up the wall, with very dark grey walls, a polished concrete floor, and an island in the middle. Keep the lighting as bright strips over the counters in the evening, and please leave the surfaces bare except for a couple of tall bar stools.",
+ "persona": {
+  "name": "Vivian Chen",
+  "age": 45,
+  "occupation": "Chief operating officer at a technology company",
+  "lifestyle": "She runs meetings all day and comes home wanting a calm, controlled environment. She cooks several nights a week, prefers precise organization, and appreciates rooms where every line seems considered. Friends describe her as sharp, elegant, and hard to surprise.",
+  "personality_traits": [
+   "decisive",
+   "disciplined",
+   "elegant"
+  ],
+  "living_situation": "She lives in a high-rise apartment with her spouse and uses the kitchen for both quiet dinners and weekend entertaining.",
+  "desires": [
+   "I want a polished kitchen with strong geometry and very little visual noise. High-contrast finishes and a sense of luxury appeal to me, especially if the room feels custom and carefully edited. I prefer a dramatic atmosphere that still stays controlled."
+  ],
+  "dislikes": [
+   "I dislike clutter on the counters and anything that interrupts clean sightlines. Rustic or overly casual rooms feel improvised to me. I am not interested in kitchens that look busy, sentimental, or too soft."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "Matte Black",
+  "upper_cabinets": "No Upper Storage",
+  "countertop_material": "Natural Marble",
+  "backsplash_type": "Full Slab Extension",
+  "wall_color": "Charcoal",
+  "flooring_type": "Polished Concrete",
+  "spatial_layout": "Island Centered",
+  "lighting_scheme": "Under-Cabinet Glow",
+  "dining_seating": "Bar Stools at Counter",
+  "decor_theme": "Bare Counters"
+ },
+ "revealed_attributes": [
+  "cabinet_color",
+  "upper_cabinets",
+  "countertop_material",
+  "wall_color",
+  "flooring_type",
+  "lighting_scheme"
+ ],
+ "taste_narrative": "I want a kitchen with the discipline of a tailored suit: ink-black cabinet fronts, no upper storage at all, and a large freestanding island in the middle. The counters should be veined marble, carried straight up the wall behind them, while the walls outside that stay very dark graphite. I like a smooth grey concrete floor and a strong, architectural feel. At night, slim light strips above the counters should illuminate the work area while the rest of the room stays dim. A few tall stools are enough, and I want the counters cleared completely, with no art or ornaments.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "cabinet_color",
+    "value": "Matte Black",
+    "match": "matte black"
+   },
+   {
+    "attribute": "upper_cabinets",
+    "value": "No Upper Storage",
+    "match": "no upper storage"
+   },
+   {
+    "attribute": "countertop_material",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   },
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "label_hits_narrative": [
+   {
+    "attribute": "upper_cabinets",
+    "value": "No Upper Storage",
+    "match": "no upper storage"
+   }
+  ],
+  "narrative_words": 100,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White": 0.0,
+      "Light Oak": 0.0,
+      "Sage Green": 0.0,
+      "Navy Blue": 0.0,
+      "Matte Black": 1.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Closed Wall Cabinets": 0.0,
+      "Glass-Front Cabinets": 0.0,
+      "Open Shelves": 0.0,
+      "No Upper Storage": 1.0
+     }
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 0.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 1.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 1.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 0.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 0.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": 0.96,
+     "correct": true,
+     "confidence": 0.94,
+     "probs": {
+      "Island Centered": 0.96,
+      "L-Shape Corner": 0.0,
+      "Straight Single-Wall": 0.04
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 0.0,
+      "Under-Cabinet Glow": 1.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 1.0,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 0.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 1.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2397
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": 0.96,
+     "correct": true,
+     "confidence": 0.95
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1919
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "16a69980766e4e02",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "backsplash_type": "Full Slab Extension",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Under-Cabinet Glow",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Bare Counters"
+   },
+   "prompt_tokens": 1509,
+   "completion_tokens": 119
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "66578b3ff0253706",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Under-Cabinet Glow"
+   },
+   "prompt_tokens": 1281,
+   "completion_tokens": 70
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "backsplash_type": {
+     "pred": "Full Slab Extension",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Counters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "16a69980766e4e02",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "backsplash_type": "Full Slab Extension",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "spatial_layout": "Island Centered",
+    "lighting_scheme": "Under-Cabinet Glow",
+    "dining_seating": "Bar Stools at Counter",
+    "decor_theme": "Bare Counters"
+   },
+   "prompt_tokens": 1444,
+   "completion_tokens": 118
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upper_cabinets": {
+     "pred": "No Upper Storage",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "countertop_material": {
+     "pred": "Natural Marble",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Under-Cabinet Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "66578b3ff0253706",
+   "answer": {
+    "cabinet_color": "Matte Black",
+    "upper_cabinets": "No Upper Storage",
+    "countertop_material": "Natural Marble",
+    "wall_color": "Charcoal",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Under-Cabinet Glow"
+   },
+   "prompt_tokens": 1216,
+   "completion_tokens": 69
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 5,
+   "narrative_words": 100,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 6,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Vivian wants strong geometry, minimal visual noise, and a high-end kitchen that feels controlled and custom. The matte black cabinetry, marble, bare counters, and dramatic lighting align closely with her polished, disciplined taste.",
+  "persona_index": 8,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

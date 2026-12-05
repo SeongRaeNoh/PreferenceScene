@@ -1,0 +1,200 @@
+{
+ "instance_id": "office_g5_p2",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g5",
+ "query": "I’d like a scholarly office that feels quiet, classic, and well put together. Give me a solid desk, enough storage for reference materials, and a corner where I can sit with a book for a while.",
+ "persona": {
+  "name": "Tomasz Nowak",
+  "age": 57,
+  "occupation": "Archival researcher and literary translator",
+  "lifestyle": "He works from home most days, translating in the morning and sorting research materials in the afternoon. He cares for an elderly mother nearby, so his schedule is steady and practical rather than glamorous.",
+  "personality_traits": [
+   "meticulous",
+   "patient",
+   "quietly humorous"
+  ],
+  "living_situation": "A modest apartment with a dedicated study and a small guest room for overflow files.",
+  "desires": [
+   "He wants a room that feels scholarly and settled, with a solid desk and ample room for reference materials.",
+   "He prefers a classic, somewhat old-world atmosphere that supports long stretches of reading and note-making.",
+   "He likes a comfortable chair in the corner so he can step away from the desk without leaving the room."
+  ],
+  "dislikes": [
+   "He dislikes overstuffed trendiness, especially when it makes the room feel superficial.",
+   "He avoids glossy, high-drama styling that pulls attention away from the work.",
+   "He does not like a room that feels improvised or temporary, since he relies on routine."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Herringbone Parquet",
+  "lighting_scheme": "Warm Lamp Glow",
+  "furniture_style": "Traditional",
+  "desk_type": "Executive Desk",
+  "storage_solution": "Floor-to-Ceiling Bookshelves",
+  "seating_area": "Reading Armchair",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Framed Photographs"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "My ideal office is calm, serious, and made for steady work. I want soft ivory walls, with the back wall matching the others so nothing feels showy. Herringbone wood flooring and amber evening light from floor and table lamps would give the room a thoughtful glow after dark. I prefer very dark glossy wood furniture with turned legs and carved mouldings, and I want a heavy desk with a closed front facing the door. Bookshelves packed with books and binders should cover most of one wall, while a corner armchair with a footstool and small side table gives me a place to read. White louvred shutters and black-and-white photos in thin black frames with white borders would suit me perfectly.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 1.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Executive Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 1.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Floor-to-Ceiling Bookshelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 1.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 0.0
+     }
+    },
+    "seating_area": {
+     "pred": "Reading Armchair",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 0.0,
+      "Reading Armchair": 1.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2645
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Tomasz wants a settled, classic study for long reading and translation sessions, and this profile feels purpose-built for that. The old-world wood furniture, ample shelving, and corner chair support his meticulous routine without feeling improvised.",
+  "persona_index": 9,
+  "call": "v4_assign_office_c1"
+ }
+}

@@ -1,0 +1,1 @@
+The person has preferences about the room that the brief may not reveal. In each earlier round, the person saw a room built from one plan, wrote a critique of the room and gave a satisfaction score from 1 (not satisfied at all) to 10 (fully satisfied). For each part, a round lists the value shown and what the realizer drew for it. The rounds so far:

@@ -1,0 +1,197 @@
+{
+ "instance_id": "bedroom_g6_p1",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g6",
+ "query": "I want the bedroom to feel serene and uncluttered, almost like a quiet reset at the end of the day. Keep the lines clean, the finishes pale, and the storage as unobtrusive as possible.",
+ "persona": {
+  "name": "Keiko Tanaka",
+  "age": 40,
+  "occupation": "Product designer for a wellness company",
+  "lifestyle": "Keiko practices meditation before work and keeps a strict separation between her busy professional life and her home life. She enjoys quiet, careful design and is happiest when the bedroom feels like a pause button.",
+  "personality_traits": [
+   "mindful",
+   "disciplined",
+   "gentle"
+  ],
+  "living_situation": "She lives alone in a compact apartment and has designed it around sleep, reading, and a very small number of possessions.",
+  "desires": [
+   "She wants a serene bedroom with clean geometry and a deeply uncluttered mood.",
+   "She likes a simple bed, pale finishes, and storage that disappears into the room rather than competing with it.",
+   "She prefers a space that feels balanced and meditative, with light that stays soft and unobtrusive."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Polished Concrete",
+  "bed_frame_material": "Solid Wood",
+  "bedding": "Crisp White",
+  "storage_solution": "Under-Bed Drawers",
+  "furniture_layout": "Raised Platform",
+  "lighting_scheme": "Hidden Cove Glow",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I need my bedroom to feel like a pause button, so I want soft ivory walls and a back wall painted the same, with no special finish. The floor should be a smooth, slightly shiny grey concrete surface, and the bed should have a visible wooden frame and a wooden headboard, dressed in a plain white duvet and pillows. Large drawers built into the bed base should be the only storage. I want the bed and bedside tables lifted on a low wooden platform that steps up from the floor. Soft light should come from hidden strips high along the walls, the window covered by louvred shutter panels with angled slats, and there should be no art, plants, or ornaments anywhere.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c5",
+   "v4_write_bedroom_c7",
+   "v4_write_bedroom_c8"
+  ],
+  "revisions": 3,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 3,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 1.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Solid Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 1.0,
+      "Upholstered Fabric": 0.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Crisp White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 1.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Under-Bed Drawers",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 1.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Raised Platform",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2501
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Keiko’s meditation-minded, disciplined lifestyle aligns very closely with this Zen Minimal room. The clean geometry, hidden storage, pale finishes, and intentionally sparse layout support the sense of a pause button she wants at home.",
+  "persona_index": 10,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

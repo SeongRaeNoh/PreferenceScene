@@ -1,0 +1,3211 @@
+{
+"model": "jev-1.13.0",
+"values": {
+"bathroom": {
+"design_style": {
+"Modern Minimalist": {
+"styles": {
+"modern_minimalist": 1.0
+},
+"materials": {
+"ceramic": 0.4,
+"metal": 0.31,
+"other": 0.12,
+"plastic": 0.08,
+"stone": 0.06,
+"glass": 0.02,
+"wood": 0.01
+}
+},
+"Industrial Loft": {
+"styles": {
+"industrial": 1.0
+},
+"materials": {
+"metal": 1.0
+}
+},
+"Scandinavian": {
+"styles": {
+"scandinavian": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+},
+"Traditional Classic": {
+"styles": {
+"traditional_classic": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+},
+"Coastal Retreat": {
+"styles": {
+"coastal": 1.0
+},
+"materials": {
+"wood": 0.92,
+"wicker": 0.08
+}
+},
+"Japandi": {
+"styles": {
+"japandi": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+}
+},
+"primary_color_palette": {
+"Monochrome White & Gray": {
+"colours": {
+"white": 0.6,
+"grey": 0.4
+}
+},
+"Warm Earth Tones": {
+"colours": {
+"brown_wood": 0.81,
+"cream_beige": 0.08,
+"orange": 0.07,
+"multicolour": 0.03
+}
+},
+"Cool Ocean Blues": {
+"colours": {
+"blue": 1.0
+}
+},
+"Moody Dark Hues": {
+"colours": {
+"black": 0.47,
+"grey": 0.41,
+"green": 0.05,
+"blue": 0.05,
+"multicolour": 0.02
+}
+},
+"Soft Pastel Accents": {
+"colours": {
+"multicolour": 0.58,
+"pink": 0.41,
+"white": 0.01
+}
+},
+"Jewel Tones & Gold": {
+"colours": {
+"multicolour": 0.49,
+"green": 0.25,
+"metallic": 0.22,
+"blue": 0.04
+}
+}
+},
+"wall_and_floor_material": {
+"Large Format Porcelain": {
+"walls": {
+"acg:Porcelain001": 0.92,
+"acg:Porcelain002": 0.04,
+"acg:Tiles107": 0.01,
+"acg:Tiles036": 0.01,
+"acg:Tiles105": 0.01,
+"acg:Tiles010": 0.01
+},
+"floor": {
+"acg:Porcelain001": 0.56,
+"acg:Porcelain003": 0.12,
+"acg:Tiles076": 0.1,
+"acg:Tiles002": 0.08,
+"acg:Porcelain002": 0.04,
+"acg:Tiles081": 0.03,
+"acg:Tiles074": 0.02,
+"acg:Tiles107": 0.01,
+"acg:Tiles036": 0.01,
+"acg:Tiles001": 0.01,
+"acg:Tiles133A": 0.01
+}
+},
+"Natural Stone & Marble": {
+"walls": {
+"acg:Marble012": 0.53,
+"acg:Marble001": 0.15,
+"acg:Marble015": 0.1,
+"acg:Marble014": 0.09,
+"acg:Marble020": 0.04,
+"acg:Travertine009": 0.04,
+"acg:Marble008": 0.02,
+"acg:Marble021": 0.01,
+"acg:Marble007": 0.01,
+"acg:Marble019": 0.01
+},
+"floor": {
+"acg:Marble012": 0.96,
+"acg:Travertine009": 0.02,
+"acg:Marble001": 0.01,
+"acg:Travertine004": 0.01
+}
+},
+"Subway Tile & Herringbone": {
+"walls": {
+"acg:Tiles010": 0.41,
+"acg:Tiles036": 0.31,
+"acg:Tiles107": 0.14,
+"acg:Tiles008": 0.1,
+"acg:Tiles105": 0.03,
+"acg:Tiles032": 0.01
+}
+},
+"Textured Concrete": {
+"walls": {
+"acg:Concrete031": 0.36,
+"acg:Concrete024": 0.23,
+"acg:Concrete032": 0.15,
+"acg:Concrete030": 0.08,
+"acg:Concrete023": 0.08,
+"acg:Concrete008": 0.06,
+"acg:Concrete042A": 0.02,
+"acg:Concrete034": 0.01,
+"acg:Concrete016": 0.01
+},
+"floor": {
+"acg:Concrete030": 0.63,
+"acg:Concrete032": 0.09,
+"acg:Concrete008": 0.08,
+"acg:Concrete024": 0.07,
+"acg:Concrete042A": 0.06,
+"acg:Concrete031": 0.02,
+"acg:Concrete023": 0.02,
+"acg:Concrete016": 0.02,
+"acg:Concrete034": 0.01
+}
+},
+"Wood-look Planks": {
+"floor": {
+"acg:WoodFloor051": 0.68,
+"acg:WoodFloor040": 0.14,
+"acg:WoodFloor039": 0.03,
+"acg:WoodFloor043": 0.02,
+"acg:WoodFloor041": 0.02,
+"acg:WoodFloor046": 0.02,
+"acg:WoodFloor007": 0.01,
+"acg:WoodFloor044": 0.01,
+"acg:WoodFloor008": 0.01,
+"acg:WoodFloor064": 0.01,
+"acg:WoodFloor010": 0.01,
+"acg:WoodFloor011": 0.01,
+"acg:WoodFloor032": 0.01,
+"acg:WoodFloor048": 0.01
+},
+"accent": {
+"acg:Planks021": 0.89,
+"acg:Planks023A": 0.04,
+"acg:Wood049": 0.03,
+"acg:Wood051": 0.02,
+"acg:Planks020": 0.01,
+"acg:Planks001": 0.01
+}
+}
+},
+"lighting_scheme": {
+"Recessed Ambient": {
+"hdri": {
+"modern_bathroom": 0.42,
+"studio_small_08": 0.15,
+"bathroom": 0.12,
+"sculpture_exhibition": 0.1,
+"poly_haven_studio": 0.1,
+"en_suite": 0.05,
+"photo_studio_01": 0.04,
+"st_fagans_interior": 0.01,
+"studio_small_09": 0.01
+}
+},
+"Statement Pendant & Sconces": {
+"hdri": {
+"en_suite": 0.76,
+"bathroom": 0.17,
+"modern_bathroom": 0.04,
+"ballroom": 0.02,
+"sculpture_exhibition": 0.01
+}
+},
+"Natural Daylight Focus": {
+"hdri": {
+"modern_bathroom": 0.97,
+"bathroom": 0.02,
+"paul_lobe_haus": 0.01
+}
+},
+"Soft Indirect Glow": {
+"hdri": {
+"studio_small_08": 0.25,
+"bathroom": 0.23,
+"comfy_cafe": 0.17,
+"st_fagans_interior": 0.12,
+"modern_bathroom": 0.1,
+"en_suite": 0.04,
+"lythwood_room": 0.02,
+"lythwood_lounge": 0.02,
+"fireplace": 0.01,
+"anniversary_lounge": 0.01,
+"sculpture_exhibition": 0.01,
+"ballroom": 0.01,
+"studio_small_09": 0.01
+}
+},
+"Vintage Edison Bulbs": {
+"hdri": {
+"en_suite": 0.5,
+"fireplace": 0.18,
+"bathroom": 0.15,
+"wooden_lounge": 0.05,
+"lythwood_lounge": 0.04,
+"comfy_cafe": 0.04,
+"anniversary_lounge": 0.02,
+"ballroom": 0.02
+}
+},
+"Mirror-Flanking Task Lights": {
+"hdri": {
+"en_suite": 0.79,
+"bathroom": 0.15,
+"modern_bathroom": 0.04,
+"studio_small_09": 0.01,
+"studio_small_08": 0.01
+}
+}
+},
+"decoration_and_accessories": {
+"Woven Textiles & Rugs": {
+"rug": {
+"acg:Carpet014": 0.53,
+"acg:Fabric016.rrect": 0.42,
+"acg:Carpet016": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet008": 0.01,
+"acg:Fabric025.rect.border-Fabric063": 0.01
+}
+}
+}
+},
+"bedroom": {
+"design_style": {
+"Minimalist": {
+"styles": {
+"modern_minimalist": 1.0
+},
+"materials": {
+"wood": 0.95,
+"metal": 0.04,
+"other": 0.01
+}
+},
+"Scandinavian": {
+"styles": {
+"scandinavian": 1.0
+},
+"materials": {
+"wood": 1.0
+},
+"rug": {
+"acg:Carpet016.round": 0.33,
+"acg:Carpet016": 0.18,
+"acg:Carpet016.rrect.border-Fabric040": 0.16,
+"acg:Carpet014": 0.14,
+"acg:Carpet001": 0.05,
+"acg:Carpet001.oval": 0.04,
+"acg:Carpet002": 0.02,
+"acg:Carpet008": 0.02,
+"acg:Carpet003": 0.01,
+"acg:Carpet011": 0.01,
+"acg:Carpet013.round": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Fabric025.rect.border-Fabric063": 0.01,
+"acg:Carpet011.round.border-Fabric039": 0.01
+}
+},
+"Industrial": {
+"styles": {
+"industrial": 1.0
+},
+"materials": {
+"metal": 0.97,
+"wood": 0.03
+}
+},
+"Bohemian": {
+"styles": {
+"bohemian": 1.0
+},
+"materials": {
+"wicker": 0.46,
+"wood": 0.34,
+"fabric": 0.2
+},
+"rug": {
+"acg:Carpet005": 0.29,
+"acg:Carpet008": 0.17,
+"acg:Fabric016.rrect": 0.11,
+"acg:Carpet008.rect.border-Leather037": 0.1,
+"acg:Carpet011.round.border-Fabric039": 0.06,
+"acg:Fabric025.rect.border-Fabric063": 0.05,
+"acg:Carpet010": 0.04,
+"acg:Carpet016": 0.04,
+"acg:Carpet014": 0.03,
+"acg:Carpet016.round": 0.03,
+"acg:Carpet002.rect.border-Fabric022": 0.02,
+"acg:Carpet016.rrect.border-Fabric040": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet006": 0.01,
+"acg:Carpet011": 0.01,
+"acg:Carpet015": 0.01
+}
+},
+"Mid-Century Modern": {
+"styles": {
+"mid_century_modern": 1.0
+},
+"materials": {
+"wood": 1.0
+},
+"rug": {
+"acg:Carpet008": 0.14,
+"acg:Fabric016.rrect": 0.12,
+"acg:Carpet011": 0.09,
+"acg:Carpet016": 0.09,
+"acg:Carpet001": 0.06,
+"acg:Carpet005": 0.05,
+"acg:Carpet016.round": 0.05,
+"acg:Carpet008.rect.border-Leather037": 0.05,
+"acg:Carpet016.rrect.border-Fabric040": 0.05,
+"acg:Fabric025.rect.border-Fabric063": 0.05,
+"acg:Carpet011.round.border-Fabric039": 0.05,
+"acg:Carpet001.oval": 0.04,
+"acg:Carpet014": 0.03,
+"acg:Carpet010": 0.02,
+"acg:Carpet015": 0.02,
+"acg:Carpet002": 0.01,
+"acg:Carpet003": 0.01,
+"acg:Carpet004": 0.01,
+"acg:Carpet006": 0.01,
+"acg:Carpet012": 0.01,
+"acg:Carpet013": 0.01,
+"acg:Carpet013.round": 0.01,
+"acg:Carpet012.oval": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01
+}
+}
+},
+"color_palette": {
+"Cool Neutrals": {
+"colours": {
+"grey": 1.0
+}
+},
+"Warm Earth Tones": {
+"colours": {
+"brown_wood": 0.76,
+"orange": 0.18,
+"multicolour": 0.04,
+"red": 0.02
+}
+},
+"Pastel Soft": {
+"colours": {
+"multicolour": 0.74,
+"pink": 0.24,
+"blue": 0.01,
+"purple": 0.01
+}
+},
+"Monochrome": {
+"colours": {
+"grey": 0.79,
+"black": 0.18,
+"white": 0.02,
+"multicolour": 0.01
+}
+},
+"Jewel Tones": {
+"colours": {
+"multicolour": 0.98,
+"green": 0.02
+}
+}
+},
+"bed_frame_material": {
+"Solid Wood": {
+"asset:bed": {
+"f2566811d3e44e85bbd8a1de92b5e053": 0.25,
+"1f09327ef4164d1eb32b05b4c3b875a0": 0.2,
+"427c72ed0f034229bb1795faade5eb5d": 0.14,
+"e763a9ea2d95456085c8fd6627937dfd": 0.11,
+"fa56f7fc98124169ba2d9c7a5314114e": 0.09,
+"cd0e10e55ebf486eaf9c0a7bcb2cf0ab": 0.06,
+"87f1f73ec00f48dbb3d19577e530a85a": 0.05,
+"27425c1e783c4210aec2be5ee61a73ad": 0.04,
+"8020f15f0de44fb7a281f3d319e45c2b": 0.02,
+"29c4571cc1e2435c9cf0d57c14866552": 0.01,
+"8184fa12725c403e917b03f0b7061fd0": 0.01,
+"5c036a82eebb44b99f7855cc0b04ced0": 0.01
+}
+},
+"Upholstered Fabric": {
+"asset:bed": {
+"c99de34b3c9742ba8c42e4d2328a4760": 0.92,
+"d0a1895cc83a4c6ca31a7db3ac29b14b": 0.03,
+"8184fa12725c403e917b03f0b7061fd0": 0.01,
+"9b24c74a7243487aa68d301645480c55": 0.01,
+"e21e4188d2334babb7540fc75cfef22f": 0.01,
+"169f3cb1d4374ff5b11275e49f2e378f": 0.01
+}
+},
+"Metal Frame": {
+"asset:bed": {
+"d0a1895cc83a4c6ca31a7db3ac29b14b": 0.6,
+"f8c13a19e84343e7b644c19f7b9488d3": 0.12,
+"7e8aa36d46be4afc8d22e54b4ea844a9": 0.1,
+"5d3a99865ac84d8a8bf06b263aa5bb55": 0.06,
+"45aadaaac37f447cb18bb242e1a5743b": 0.04,
+"9b24c74a7243487aa68d301645480c55": 0.04,
+"e04f3d2808c046d888d1de0e46b0a604": 0.03,
+"29c4571cc1e2435c9cf0d57c14866552": 0.01
+}
+}
+},
+"flooring_type": {
+"Hardwood": {
+"surface": {
+"acg:WoodFloor051": 0.38,
+"acg:WoodFloor046": 0.21,
+"acg:WoodFloor048": 0.12,
+"acg:WoodFloor040": 0.06,
+"acg:WoodFloor010": 0.06,
+"acg:WoodFloor007": 0.04,
+"acg:WoodFloor039": 0.02,
+"acg:WoodFloor008": 0.02,
+"acg:WoodFloor043": 0.01,
+"acg:WoodFloor041": 0.01,
+"acg:WoodFloor044": 0.01,
+"acg:WoodFloor052": 0.01,
+"acg:WoodFloor057": 0.01,
+"acg:WoodFloor005": 0.01,
+"acg:WoodFloor064": 0.01,
+"acg:WoodFloor011": 0.01,
+"acg:WoodFloor032": 0.01
+}
+},
+"Plush Carpet": {
+"surface": {
+"acg:Carpet016": 0.86,
+"acg:Carpet001": 0.04,
+"acg:Carpet004": 0.03,
+"acg:Carpet003": 0.02,
+"acg:Carpet012": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet011": 0.01,
+"acg:Carpet013": 0.01,
+"acg:Carpet015": 0.01
+}
+},
+"Polished Concrete": {
+"surface": {
+"acg:Concrete042A": 0.44,
+"acg:Concrete030": 0.4,
+"acg:Concrete016": 0.13,
+"acg:Concrete034": 0.02,
+"acg:Concrete008": 0.01
+}
+},
+"Herringbone Parquet": {
+"surface": {
+"acg:WoodFloor034": 0.78,
+"acg:WoodFloor036": 0.06,
+"acg:WoodFloor015": 0.05,
+"acg:WoodFloor014": 0.04,
+"acg:WoodFloor037": 0.04,
+"acg:WoodFloor035": 0.02,
+"acg:WoodFloor016": 0.01
+}
+}
+},
+"lighting_approach": {
+"Warm Ambient": {
+"hdri": {
+"lythwood_room": 0.8,
+"lythwood_lounge": 0.08,
+"hotel_room": 0.04,
+"comfy_cafe": 0.04,
+"fireplace": 0.01,
+"lebombo": 0.01,
+"pine_attic": 0.01,
+"anniversary_lounge": 0.01
+}
+},
+"Task-Focused": {
+"hdri": {
+"photo_studio_01": 0.19,
+"reading_room": 0.18,
+"lythwood_room": 0.13,
+"poly_haven_studio": 0.11,
+"studio_small_09": 0.09,
+"hotel_room": 0.07,
+"sculpture_exhibition": 0.07,
+"studio_small_03": 0.06,
+"studio_small_08": 0.05,
+"pine_attic": 0.01,
+"modern_bathroom": 0.01,
+"blinds": 0.01,
+"wooden_lounge": 0.01,
+"paul_lobe_haus": 0.01
+}
+},
+"Statement Fixture": {
+"hdri": {
+"ballroom": 0.79,
+"hotel_room": 0.09,
+"lythwood_room": 0.08,
+"pine_attic": 0.01,
+"wooden_lounge": 0.01,
+"comfy_cafe": 0.01,
+"sculpture_exhibition": 0.01
+}
+},
+"Recessed & Hidden": {
+"hdri": {
+"studio_small_08": 0.38,
+"poly_haven_studio": 0.28,
+"st_fagans_interior": 0.17,
+"lythwood_room": 0.08,
+"sculpture_exhibition": 0.06,
+"modern_bathroom": 0.01,
+"studio_small_09": 0.01,
+"photo_studio_01": 0.01
+}
+}
+},
+"wall_treatment": {
+"Wood Paneling": {
+"walls": {
+"acg:Planks021": 0.41,
+"acg:Planks012": 0.17,
+"acg:Planks020": 0.15,
+"acg:Planks023A": 0.13,
+"acg:Planks001": 0.07,
+"acg:Wood092": 0.02,
+"acg:Wood049": 0.01,
+"acg:Wood058": 0.01,
+"acg:Wood048": 0.01,
+"acg:Wood050": 0.01,
+"acg:Wood021": 0.01
+}
+},
+"Exposed Brick": {
+"walls": {
+"acg:Bricks051": 0.95,
+"acg:Bricks059": 0.03,
+"acg:Bricks085": 0.02
+}
+}
+},
+"decor_density": {
+"Eclectic Maximalist": {
+"rug": {
+"acg:Carpet005": 0.37,
+"acg:Fabric025.rect.border-Fabric063": 0.11,
+"acg:Carpet008.rect.border-Leather037": 0.1,
+"acg:Carpet008": 0.08,
+"acg:Carpet006": 0.07,
+"acg:Carpet002.rect.border-Fabric022": 0.05,
+"acg:Carpet011.round.border-Fabric039": 0.05,
+"acg:Carpet010": 0.04,
+"acg:Fabric016.rrect": 0.03,
+"acg:Carpet016": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet002": 0.01,
+"acg:Carpet004": 0.01,
+"acg:Carpet011": 0.01,
+"acg:Carpet013": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet015": 0.01,
+"acg:Carpet016.rrect.border-Fabric040": 0.01
+}
+}
+}
+},
+"children_room": {
+"theme_style": {
+"Scandinavian Minimalist": {
+"styles": {
+"scandinavian": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+},
+"Playful Cartoon": {
+"styles": {
+"kids_playful": 1.0
+},
+"materials": {
+"plastic": 0.78,
+"wood": 0.22
+}
+},
+"Nature Explorer": {
+"styles": {
+"kids_playful": 0.6,
+"rustic_farmhouse": 0.2,
+"scandinavian": 0.15,
+"japandi": 0.03,
+"mid_century_modern": 0.01,
+"none": 0.01
+},
+"materials": {
+"wood": 1.0
+}
+},
+"Modern Geometric": {
+"styles": {
+"art_deco_glam": 0.53,
+"contemporary": 0.28,
+"modern_minimalist": 0.15,
+"kids_playful": 0.02,
+"mid_century_modern": 0.01,
+"retro_pop": 0.01
+},
+"materials": {
+"wood": 0.55,
+"metal": 0.31,
+"plastic": 0.12,
+"other": 0.02
+}
+},
+"Vintage Storybook": {
+"styles": {
+"victorian_antique": 0.68,
+"traditional_classic": 0.27,
+"french_country": 0.02,
+"rustic_farmhouse": 0.01,
+"kids_playful": 0.01
+},
+"materials": {
+"wood": 1.0
+}
+}
+},
+"dominant_color_palette": {
+"Pastel Soft Tones": {
+"colours": {
+"multicolour": 0.75,
+"pink": 0.25
+}
+},
+"Bold Primary": {
+"colours": {
+"multicolour": 0.98,
+"red": 0.02
+}
+},
+"Monochrome Neutrals": {
+"colours": {
+"grey": 0.61,
+"white": 0.36,
+"black": 0.02,
+"multicolour": 0.01
+}
+},
+"Earthy Forest": {
+"colours": {
+"green": 0.66,
+"brown_wood": 0.28,
+"multicolour": 0.06
+}
+}
+},
+"primary_material": {
+"Light Wood & Cotton": {
+"materials": {
+"wood": 1.0
+}
+},
+"Plastic & Metal Accents": {
+"materials": {
+"plastic": 1.0
+}
+},
+"Natural Rattan & Linen": {
+"materials": {
+"wicker": 1.0
+}
+}
+},
+"lighting_style": {
+"Soft Ambient Glow": {
+"hdri": {
+"comfy_cafe": 0.4,
+"lythwood_room": 0.31,
+"lythwood_lounge": 0.12,
+"fireplace": 0.07,
+"lebombo": 0.03,
+"hotel_room": 0.02,
+"pine_attic": 0.02,
+"kiara_interior": 0.01,
+"st_fagans_interior": 0.01,
+"studio_small_08": 0.01
+}
+},
+"Task-Oriented & Adjustable": {
+"hdri": {
+"reading_room": 0.2,
+"poly_haven_studio": 0.19,
+"studio_small_03": 0.16,
+"lythwood_room": 0.1,
+"hotel_room": 0.07,
+"sculpture_exhibition": 0.06,
+"wooden_lounge": 0.05,
+"studio_small_09": 0.04,
+"photo_studio_01": 0.04,
+"lythwood_lounge": 0.02,
+"cayley_interior": 0.01,
+"lebombo": 0.01,
+"pine_attic": 0.01,
+"anniversary_lounge": 0.01,
+"blinds": 0.01,
+"en_suite": 0.01,
+"studio_small_08": 0.01
+}
+},
+"Statement Ceiling Fixture": {
+"hdri": {
+"ballroom": 0.79,
+"anniversary_lounge": 0.06,
+"sculpture_exhibition": 0.05,
+"lythwood_room": 0.02,
+"lythwood_lounge": 0.02,
+"comfy_cafe": 0.02,
+"wooden_lounge": 0.01,
+"poly_haven_studio": 0.01,
+"studio_small_03": 0.01
+}
+},
+"Natural Light Maximized": {
+"hdri": {
+"lebombo": 0.73,
+"reading_room": 0.08,
+"modern_bathroom": 0.07,
+"paul_lobe_haus": 0.05,
+"blinds": 0.03,
+"lythwood_room": 0.02,
+"cayley_interior": 0.01,
+"poly_haven_studio": 0.01
+}
+}
+},
+"decor_focus": {
+"Soft Toys & Textiles": {
+"rug": {
+"acg:Carpet016": 0.41,
+"acg:Carpet016.rrect.border-Fabric040": 0.26,
+"acg:Carpet016.round": 0.23,
+"acg:Fabric025.rect.border-Fabric063": 0.03,
+"acg:Carpet002": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet008": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Fabric016.rrect": 0.01
+}
+}
+},
+"flooring_type": {
+"Hardwood with Area Rugs": {
+"surface": {
+"acg:WoodFloor039": 0.44,
+"acg:WoodFloor051": 0.27,
+"acg:WoodFloor007": 0.14,
+"acg:WoodFloor015": 0.07,
+"acg:WoodFloor036": 0.04,
+"acg:WoodFloor040": 0.01,
+"acg:WoodFloor044": 0.01,
+"acg:WoodFloor008": 0.01,
+"acg:WoodFloor024": 0.01
+},
+"rug": {
+"acg:Carpet016": 0.28,
+"acg:Carpet001": 0.11,
+"acg:Carpet016.round": 0.08,
+"acg:Carpet016.rrect.border-Fabric040": 0.08,
+"acg:Carpet008": 0.06,
+"acg:Fabric025.rect.border-Fabric063": 0.06,
+"acg:Carpet002": 0.05,
+"acg:Carpet002.rect.border-Fabric022": 0.04,
+"acg:Carpet003": 0.03,
+"acg:Carpet011": 0.03,
+"acg:Carpet014": 0.03,
+"acg:Carpet001.oval": 0.02,
+"acg:Carpet011.round.border-Fabric039": 0.02,
+"acg:Fabric016.rrect": 0.02,
+"acg:Carpet004": 0.01,
+"acg:Carpet005": 0.01,
+"acg:Carpet006": 0.01,
+"acg:Carpet010": 0.01,
+"acg:Carpet012": 0.01,
+"acg:Carpet013": 0.01,
+"acg:Carpet015": 0.01,
+"acg:Carpet013.round": 0.01,
+"acg:Carpet008.rect.border-Leather037": 0.01
+}
+},
+"Wall-to-Wall Carpet": {
+"surface": {
+"acg:Carpet016": 0.9,
+"acg:Carpet001": 0.05,
+"acg:Carpet012": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet003": 0.01,
+"acg:Carpet002": 0.01,
+"acg:Carpet004": 0.01
+}
+},
+"Cork Flooring": {
+"surface": {
+"acg:Cork002": 0.97,
+"acg:Cork001": 0.03
+}
+},
+"Interlocking Foam Mats": {
+"surface": {
+"acg:WoodFloor039": 0.36,
+"acg:WoodFloor051": 0.27,
+"acg:WoodFloor007": 0.22,
+"acg:WoodFloor015": 0.09,
+"acg:WoodFloor036": 0.04,
+"acg:WoodFloor044": 0.01,
+"acg:WoodFloor024": 0.01
+}
+}
+},
+"activity_zone": {
+"Art & Craft Corner": {
+"asset:easel": {
+"ad0c2e54b1214c58851025af95af5ff3": 0.34,
+"1ba1c6aabda2468b89e743386cfe5b51": 0.33,
+"956b97c11aa94840a1e24ee1558fec73": 0.14,
+"60f6b110542d494eb1552add0b69e407": 0.07,
+"b68c2c8c85dd41dda8fa020e954322e1": 0.06,
+"941cca1afd3847669af2d93cede2f88f": 0.03,
+"117c33114f2a451c8d2e3d7d6f62f90a": 0.01,
+"79e70a8ec7c54904a411eadfccefe775": 0.01
+}
+},
+"Reading Nook": {
+"asset:seat": {
+"1a4c0c4f4d554848a0e33eff680ee192": 0.16,
+"31bc23868f164a79b0b74202525cfd2e": 0.08,
+"69155e7a0c694da681a1f0750157e1f0": 0.06,
+"73b36f4663c745b58026ad448d50ad12": 0.06,
+"8745c30e8fd44c86ad4c99e861515cdb": 0.04,
+"a2dcd8a653004c5b95232e07b4ef4dcd": 0.04,
+"1a518b12425b40099580ccd7855f4930": 0.03,
+"724735c881b842b382e115a82b68c118": 0.03,
+"8b359369eae044f1941a557938752bb5": 0.03,
+"97e53f749df14e8c9de7a22bf99be753": 0.03,
+"ab1bfb776bff461986f8762efb6b1647": 0.03,
+"2d9e1e776c194a1c8f86e27bb8cb3d14": 0.02,
+"309eb82417814e76b13c34cb1a9b56ad": 0.02,
+"364c6721c1c04f39ae6b2ac2bd442425": 0.02,
+"3b3e4b2eb38640c7be3dc6b1d0c36f7f": 0.02,
+"3d7399621b024ecdb05f6c138ea03e4a": 0.02,
+"41fec24e7b3048328d8701329d79b9af": 0.02,
+"47d872f0bfd34c40acb10d7a6f12fa98": 0.02,
+"4e17b5bd85214705b8dedaaa7f90df57": 0.02,
+"5342469484ad4a6485710f175e8dec1a": 0.02,
+"00c747ee48644e93b105befebcd49dc8": 0.01,
+"035aa8e8c99d455f91e96d9c78a6a404": 0.01,
+"0bbc42666b67467c88196aa42c8e44aa": 0.01,
+"0ccc480ab1de41e1882c60e0427529b8": 0.01,
+"0e02aeb78f5b409d82b7e4a45596f65e": 0.01,
+"0f1ad033e68546348532a1f15069db90": 0.01,
+"160674161da04333b37d0ea1f4d3570e": 0.01,
+"1ca4babac5f94961ada138e0ba37e73a": 0.01,
+"26fc90a2236f450bac2c7f133797c78d": 0.01,
+"29d86acb102a4cffad2781b91b101c2a": 0.01,
+"5e165e4c221c425c8715ca2fd0925f28": 0.01,
+"6a9ed9947c0e499d938563de4920fbf0": 0.01,
+"73db80e8450449fc8309bba3f9170f25": 0.01,
+"76340847bb964a57b17a91c992320ad2": 0.01,
+"763fc49b3e104ae387728e4eb23cc8be": 0.01,
+"76d14ed8675046d686019a770b21d8b3": 0.01,
+"8ab8caf90a0b4d47ac2dc7911febfa66": 0.01,
+"8c22c727569c49edb75da077b001fd33": 0.01,
+"924b2d8612694ac6b6db39a0f5d5f7cc": 0.01,
+"98f78aabdd504ef2900e7d9df42bc649": 0.01,
+"9eb25fb7052f45578427006b9a606fa6": 0.01,
+"adb8352db944465d95af71bbf6f0d659": 0.01
+}
+},
+"Music Corner": {
+"asset:piano": {
+"269445419e554f288f4394f468e4cf92": 0.5,
+"0aba41f5d8e74b3aaee9cf955ef1bd6e": 0.37,
+"61d5ad6897954f2484b9ca8dc5998096": 0.06,
+"17edabd5c78e442eae45fa7f7bf26c0f": 0.01,
+"9714bdb006484d9eb3a26df864b1004d": 0.01,
+"e602314868864b5db292f1a2eca976bc": 0.01,
+"fc9cc06615084298b4c0c0a02244f356": 0.01,
+"209a2137d7fb4d93b4169fb2388d84ee": 0.01,
+"447866508de547ceaa17cccd39063bf4": 0.01,
+"ae0529d9da834820b8a9c30ec0b6228f": 0.01
+}
+},
+"Study Desk Station": {
+"asset:desk": {
+"383b269d6bb648a0949823dd5ee9f863": 0.26,
+"c8725e943b82434f8af52b13d2209634": 0.22,
+"fcbef6f2fb83404faf4a88d125c868ab": 0.09,
+"8add919a3c774e589c1d76d6984b84ef": 0.08,
+"8c4166b35de9460297b75c48a5b5d9d5": 0.07,
+"6640609be69344409d808e23b485f2f4": 0.06,
+"2402ee2330014244943f2c14b8627eaf": 0.05,
+"b6ea45bb0fa1462f8d49c59a14a87924": 0.04,
+"879f4b1756504c5487a6e11820a6638f": 0.03,
+"00524c1f821a488ba925cf3c42f1af2b": 0.01,
+"05353724b7884bfb81211c7033a57fd4": 0.01,
+"19bd16cef70743d49922b85a1bbb52cd": 0.01,
+"3700a28060c6427f84859b43f788d19e": 0.01,
+"4658166999634b4793ed1dac74a4d300": 0.01,
+"5542a8c4bf444e21a8290a43970edcf4": 0.01,
+"77a1e518249c45ba97336ac046b36f80": 0.01,
+"fd5d0e11aecf44798c6af9cb77023403": 0.01,
+"40904fa7bc6844d39081575593ee0f53": 0.01
+}
+}
+}
+},
+"gallery": {
+"art_display_style": {
+"minimalist_white_cube": {
+"styles": {
+"modern_minimalist": 0.98,
+"none": 0.02
+},
+"materials": {
+"other": 0.82,
+"metal": 0.11,
+"wood": 0.04,
+"glass": 0.02
+}
+},
+"eclectic_salon_hang": {
+"styles": {
+"bohemian": 0.83,
+"victorian_antique": 0.07,
+"none": 0.05,
+"traditional_classic": 0.03,
+"french_country": 0.02
+},
+"materials": {
+"wood": 0.7,
+"other": 0.27,
+"metal": 0.01,
+"glass": 0.01,
+"fabric": 0.01
+}
+},
+"industrial_raw": {
+"styles": {
+"industrial": 1.0
+},
+"materials": {
+"metal": 1.0
+}
+},
+"classic_gilded": {
+"styles": {
+"traditional_classic": 0.92,
+"victorian_antique": 0.08
+},
+"materials": {
+"wood": 0.99,
+"metal": 0.01
+}
+}
+},
+"primary_color_palette": {
+"monochrome_neutral": {
+"colours": {
+"grey": 0.75,
+"white": 0.23,
+"black": 0.02
+}
+},
+"earth_tones": {
+"colours": {
+"brown_wood": 0.78,
+"cream_beige": 0.16,
+"multicolour": 0.04,
+"orange": 0.01,
+"green": 0.01
+}
+},
+"bold_contrasting": {
+"colours": {
+"multicolour": 0.45,
+"red": 0.39,
+"black": 0.16
+}
+},
+"pastel_soft": {
+"colours": {
+"pink": 0.77,
+"multicolour": 0.22,
+"blue": 0.01
+}
+}
+},
+"wall_material": {
+"exposed_brick": {
+"walls": {
+"acg:Bricks051": 0.44,
+"acg:Bricks059": 0.36,
+"acg:Bricks085": 0.14,
+"acg:Bricks066": 0.03,
+"acg:Bricks060": 0.02,
+"acg:Bricks075A": 0.01
+}
+},
+"textured_wood_panel": {
+"walls": {
+"acg:Wood049": 0.43,
+"acg:Planks021": 0.15,
+"acg:Planks020": 0.11,
+"acg:Planks012": 0.09,
+"acg:Wood060": 0.05,
+"acg:Wood062": 0.05,
+"acg:Planks023A": 0.04,
+"acg:Planks001": 0.04,
+"acg:Wood051": 0.03,
+"acg:Wood092": 0.01
+}
+}
+},
+"flooring_type": {
+"polished_concrete": {
+"surface": {
+"acg:Concrete042A": 0.48,
+"acg:Concrete030": 0.39,
+"acg:Concrete016": 0.11,
+"acg:Concrete034": 0.01,
+"acg:Concrete008": 0.01
+}
+},
+"hardwood_parquet": {
+"surface": {
+"acg:WoodFloor034": 0.74,
+"acg:WoodFloor014": 0.07,
+"acg:WoodFloor036": 0.05,
+"acg:WoodFloor015": 0.05,
+"acg:WoodFloor037": 0.04,
+"acg:WoodFloor035": 0.03,
+"acg:WoodFloor016": 0.02
+}
+},
+"large_format_tile": {
+"surface": {
+"acg:Tiles076": 0.2,
+"acg:Tiles052": 0.19,
+"acg:Porcelain001": 0.13,
+"acg:Tiles081": 0.12,
+"acg:Tiles001": 0.1,
+"acg:Tiles107": 0.08,
+"acg:Tiles074": 0.03,
+"acg:Tiles002": 0.03,
+"acg:Tiles105": 0.02,
+"acg:Porcelain003": 0.02,
+"acg:Tiles040": 0.01,
+"acg:Tiles078": 0.01,
+"acg:Tiles075": 0.01,
+"acg:Tiles012": 0.01,
+"acg:Tiles098": 0.01,
+"acg:Tiles079": 0.01,
+"acg:Tiles049": 0.01,
+"acg:Porcelain002": 0.01
+}
+},
+"polished_terrazzo": {
+"surface": {
+"acg:Terrazzo013": 0.41,
+"acg:Terrazzo001": 0.37,
+"acg:Terrazzo018": 0.12,
+"acg:Terrazzo003": 0.04,
+"acg:Terrazzo005": 0.03,
+"acg:Terrazzo004": 0.03
+}
+}
+},
+"lighting_temperature": {
+"cool_focused": {
+"hdri": {
+"photo_studio_01": 0.67,
+"st_fagans_interior": 0.15,
+"sculpture_exhibition": 0.1,
+"royal_esplanade": 0.06,
+"modern_bathroom": 0.01,
+"studio_small_03": 0.01
+}
+},
+"warm_ambient": {
+"hdri": {
+"sculpture_exhibition": 0.45,
+"comfy_cafe": 0.2,
+"lythwood_lounge": 0.1,
+"anniversary_lounge": 0.09,
+"st_fagans_interior": 0.08,
+"wooden_lounge": 0.03,
+"ballroom": 0.03,
+"lythwood_room": 0.01,
+"kiara_interior": 0.01
+}
+},
+"natural_daylight_sim": {
+"hdri": {
+"paul_lobe_haus": 0.51,
+"poly_haven_studio": 0.22,
+"studio_small_08": 0.13,
+"sculpture_exhibition": 0.07,
+"modern_bathroom": 0.03,
+"photo_studio_01": 0.02,
+"reading_room": 0.01,
+"st_fagans_interior": 0.01
+}
+}
+},
+"seating_integration": {
+"minimal_bench_seating": {
+"asset:bench": {
+"d9bb6d6e392343268aa92ccea86ffba7": 0.94,
+"62ad1c63d3fa4fec8da8be556cba99de": 0.02,
+"176790bda94b45fd9c9565de2b4645ff": 0.01,
+"dd16f04153734260a586b4d897cad5d4": 0.01,
+"759525f8a0fa459796eea5c6572f58aa": 0.01
+}
+},
+"lounge_conversation_pods": {
+"asset:sofa": {
+"44758310db964a16879a37842fd3c166": 0.34,
+"a9fa1761cb8d42d29a4aedefe42a5c65": 0.31,
+"570a3885e2074c23aea40cabf06b70ea": 0.2,
+"98faf765d2324f1f9407f747bf06dbdc": 0.03,
+"8e5cccd4a59140a382ab66bfd7ee7d5c": 0.02,
+"9818278299d84905ab51a1a8ff5aac2d": 0.02,
+"ff2cd3eff128404883fc40e3792f3b43": 0.02,
+"c7b7999b5c3d425bae23e74b669e97d6": 0.01,
+"c8737ea85ee142d4bdc1962ec1d7e32f": 0.01,
+"c879be5d34a2408a8f648265517097d8": 0.01,
+"c9e4e22afab2423db1984c1a8bc86837": 0.01,
+"ca63db1db205476fa6f54e1603b7d15d": 0.01,
+"ccc3f77d27f94ae5acc77992b90b146b": 0.01
+},
+"asset:chair": {
+"2b5ff807d4c44161806a531aceffa70f": 0.18,
+"a415241c909d4440a18404add6e6815a": 0.11,
+"439909d876744fdc988def47cbc148f1": 0.09,
+"47d872f0bfd34c40acb10d7a6f12fa98": 0.07,
+"6473bcf2234b4fbc87c0a9b0986c29cf": 0.07,
+"1a4c0c4f4d554848a0e33eff680ee192": 0.04,
+"b106e8e4c2974167993a454cd5d94ead": 0.04,
+"0e9aca604bf740268e0705beb0d16b0a": 0.03,
+"29e57618038d436fa4cbe5221884fb64": 0.03,
+"41d1c4942ebd4397a267cf5b38eb628c": 0.03,
+"504ea9060d2f45eaa74d4a2a0a8fc35a": 0.03,
+"50ea8dfc50484037a533aa498d2f4ad6": 0.03,
+"98cc10a646674845ab5ffccd37f1ccad": 0.03,
+"0e8e009f398249b9bc13e8ff7078530a": 0.02,
+"1ca4babac5f94961ada138e0ba37e73a": 0.02,
+"27fbf4bd4ac34738b897eff61432646e": 0.02,
+"364c6721c1c04f39ae6b2ac2bd442425": 0.02,
+"3b3e4b2eb38640c7be3dc6b1d0c36f7f": 0.02,
+"3fc3c4911f0d4b539b0530d0bea340af": 0.02,
+"a0bc7d6f5a0341f09751fba0649d83aa": 0.02,
+"a4af94af989e474a98b6ff1e79ccfe1d": 0.02,
+"00c747ee48644e93b105befebcd49dc8": 0.01,
+"59a3a516a13f46d3be7ec7da587b4b6d": 0.01,
+"76340847bb964a57b17a91c992320ad2": 0.01,
+"8a22e1fd8600472597bfe478e7d0c9ba": 0.01,
+"969649ddd0f849ca8c71c5726e4103e0": 0.01
+}
+}
+}
+},
+"kitchen": {
+"design_style": {
+"Modern Minimalist": {
+"styles": {
+"modern_minimalist": 1.0
+},
+"materials": {
+"metal": 0.34,
+"other": 0.24,
+"wood": 0.19,
+"plastic": 0.11,
+"stone": 0.09,
+"glass": 0.02,
+"ceramic": 0.01
+}
+},
+"Rustic Farmhouse": {
+"styles": {
+"rustic_farmhouse": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+},
+"Industrial Loft": {
+"styles": {
+"industrial": 1.0
+},
+"materials": {
+"metal": 0.93,
+"wood": 0.07
+}
+},
+"Scandinavian": {
+"styles": {
+"scandinavian": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+},
+"Traditional Classic": {
+"styles": {
+"traditional_classic": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+},
+"Mid-Century Modern": {
+"styles": {
+"mid_century_modern": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+}
+},
+"color_palette": {
+"Neutral Monochrome": {
+"colours": {
+"grey": 0.47,
+"cream_beige": 0.28,
+"white": 0.23,
+"multicolour": 0.01
+}
+},
+"Warm Earth Tones": {
+"colours": {
+"brown_wood": 0.92,
+"orange": 0.06,
+"red": 0.01,
+"multicolour": 0.01
+}
+},
+"Cool Blues & Grays": {
+"colours": {
+"blue": 0.91,
+"grey": 0.08,
+"multicolour": 0.01
+}
+},
+"Soft Pastels": {
+"colours": {
+"multicolour": 0.84,
+"pink": 0.09,
+"blue": 0.03,
+"green": 0.02,
+"white": 0.01,
+"cream_beige": 0.01
+}
+},
+"Bold High Contrast": {
+"colours": {
+"black": 0.46,
+"red": 0.26,
+"multicolour": 0.16,
+"white": 0.05,
+"yellow": 0.03,
+"orange": 0.01,
+"green": 0.01,
+"blue": 0.01,
+"purple": 0.01
+}
+},
+"Jewel Tones": {
+"colours": {
+"multicolour": 0.83,
+"green": 0.14,
+"blue": 0.02,
+"purple": 0.01
+}
+}
+},
+"countertop_material": {
+"Engineered Quartz": {
+"surface": {
+"acg:Granite002A": 0.53,
+"acg:Granite002B": 0.14,
+"acg:Granite005A": 0.09,
+"acg:Marble012": 0.08,
+"acg:Marble001": 0.06,
+"acg:Terrazzo001": 0.03,
+"acg:Terrazzo005": 0.02,
+"acg:Terrazzo013": 0.02,
+"acg:Marble021": 0.01,
+"acg:Terrazzo004": 0.01
+}
+},
+"Butcher Block Wood": {
+"surface": {
+"acg:Wood049": 0.52,
+"acg:WoodFloor040": 0.13,
+"acg:Wood051": 0.05,
+"acg:Wood048": 0.05,
+"acg:WoodFloor051": 0.03,
+"acg:Wood092": 0.03,
+"acg:Wood066": 0.02,
+"acg:Wood026": 0.02,
+"acg:Wood050": 0.02,
+"acg:WoodFloor043": 0.01,
+"acg:WoodFloor007": 0.01,
+"acg:WoodFloor041": 0.01,
+"acg:WoodFloor039": 0.01,
+"acg:WoodFloor052": 0.01,
+"acg:WoodFloor064": 0.01,
+"acg:Wood058": 0.01,
+"acg:Wood027": 0.01,
+"acg:Wood060": 0.01,
+"acg:Wood062": 0.01,
+"acg:Wood052": 0.01,
+"acg:Wood021": 0.01,
+"acg:Wood030": 0.01
+}
+},
+"Polished Concrete": {
+"surface": {
+"acg:Concrete030": 0.54,
+"acg:Concrete042A": 0.37,
+"acg:Concrete016": 0.07,
+"acg:Concrete034": 0.01,
+"acg:Concrete008": 0.01
+}
+},
+"Natural Marble": {
+"surface": {
+"acg:Marble012": 0.9,
+"acg:Marble001": 0.08,
+"acg:Marble021": 0.02
+}
+},
+"Classic Granite": {
+"surface": {
+"acg:Granite005A": 0.46,
+"acg:Granite001A": 0.33,
+"acg:Granite002A": 0.17,
+"acg:Granite002B": 0.04
+}
+}
+},
+"lighting_scheme": {
+"Integrated Recessed": {
+"hdri": {
+"poly_haven_studio": 0.29,
+"studio_small_08": 0.22,
+"sculpture_exhibition": 0.2,
+"st_fagans_interior": 0.16,
+"kiara_interior": 0.04,
+"photo_studio_01": 0.03,
+"blinds": 0.02,
+"lythwood_room": 0.01,
+"modern_bathroom": 0.01,
+"paul_lobe_haus": 0.01
+}
+},
+"Statement Pendants": {
+"hdri": {
+"sculpture_exhibition": 0.27,
+"kiara_interior": 0.26,
+"blinds": 0.14,
+"bush_restaurant": 0.08,
+"ballroom": 0.05,
+"comfy_cafe": 0.04,
+"wooden_lounge": 0.02,
+"royal_esplanade": 0.02,
+"cayley_interior": 0.01,
+"hotel_room": 0.01,
+"lythwood_room": 0.01,
+"anniversary_lounge": 0.01,
+"lythwood_lounge": 0.01,
+"paul_lobe_haus": 0.01,
+"st_fagans_interior": 0.01,
+"poly_haven_studio": 0.01,
+"leadenhall_market": 0.01,
+"metro_noord": 0.01,
+"studio_small_03": 0.01
+}
+},
+"Warm Wall Sconces": {
+"hdri": {
+"kiara_interior": 0.5,
+"lebombo": 0.14,
+"blinds": 0.11,
+"comfy_cafe": 0.1,
+"lythwood_lounge": 0.05,
+"wooden_lounge": 0.03,
+"fireplace": 0.02,
+"hotel_room": 0.01,
+"lythwood_room": 0.01,
+"anniversary_lounge": 0.01,
+"en_suite": 0.01,
+"bush_restaurant": 0.01
+}
+},
+"Large Window Focus": {
+"hdri": {
+"blinds": 0.38,
+"brown_photostudio_02": 0.2,
+"paul_lobe_haus": 0.15,
+"modern_bathroom": 0.11,
+"reading_room": 0.06,
+"cayley_interior": 0.03,
+"bush_restaurant": 0.03,
+"lebombo": 0.02,
+"lythwood_room": 0.01,
+"kiara_interior": 0.01
+}
+},
+"Chandelier Centerpiece": {
+"hdri": {
+"ballroom": 0.96,
+"kiara_interior": 0.01,
+"blinds": 0.01,
+"comfy_cafe": 0.01,
+"bush_restaurant": 0.01
+}
+}
+},
+"backsplash_type": {
+"Exposed Brick": {
+"surface": {
+"acg:Bricks051": 0.96,
+"acg:Bricks059": 0.02,
+"acg:Bricks085": 0.02
+}
+},
+"Textured Stone": {
+"surface": {
+"acg:Travertine005": 0.84,
+"acg:Bricks066": 0.1,
+"acg:Bricks085": 0.04,
+"acg:Travertine009": 0.01,
+"acg:Travertine004": 0.01
+}
+},
+"Classic Subway": {
+"surface": {
+"acg:Tiles010": 0.62,
+"acg:Tiles008": 0.29,
+"acg:Tiles107": 0.05,
+"acg:Tiles036": 0.02,
+"acg:Tiles105": 0.01,
+"acg:Tiles032": 0.01
+}
+},
+"Large Format Porcelain": {
+"surface": {
+"acg:Porcelain001": 0.91,
+"acg:Porcelain003": 0.04,
+"acg:Porcelain002": 0.03,
+"acg:Tiles010": 0.02
+}
+}
+},
+"dining_seating": {
+"Bar Stools at Counter": {
+"asset:stool": {
+"08fc21a32f5b4625acee504b8a7cacd7": 0.17,
+"d4caeaa200c9439182f26eec29259df3": 0.14,
+"86ef05c725f542e1ae36d598530a9733": 0.09,
+"362cb68133ef466b8de93fd101e1c42f": 0.09,
+"c6b783ab624d42f992331a0ac002b2b5": 0.09,
+"8538c12af7774e969f5eecfbeda17279": 0.06,
+"13cdf33ecbed484c8864d28fe57f97f1": 0.05,
+"04a33ad7e5e44b00807c6ae8640b9a38": 0.04,
+"7fcd9edbafbd4761863514bfd529520f": 0.04,
+"24fd3a359553490b9e7ae2ac5667f241": 0.03,
+"6e78e11c53914820a56ba61d6aecc20f": 0.03,
+"83781a711aa9491f96bdeee95c819715": 0.03,
+"b2f15fe11f48483b99fac3c2b8519a84": 0.02,
+"bb9eb66d656545aba383bb0a0852e936": 0.02,
+"c96572898363495f85993e7e0411d7be": 0.02,
+"cebb9478ad5d4b80a40df7f3b7e6dbf9": 0.02,
+"319fcb56afe845caae5464b129c99633": 0.01,
+"49a55123ef914293b95687a96d5edbff": 0.01,
+"589755ed5981492399d18b05d4bc1bb6": 0.01,
+"80ad35b3df4245e487f4fcc86fc2fe1b": 0.01,
+"8f06b0063a684911a7d54e42198ae7bb": 0.01,
+"991a4c60e7d54d74bfedc2d489bd71f0": 0.01
+}
+},
+"Small Dining Table": {
+"asset:table": {
+"846b934d64e14aa192e8bf187c3136b4": 0.47,
+"039abaaa7c484d49b03d9f21a3a764f2": 0.21,
+"5462be8fcd69436da7530a201f9aea6e": 0.05,
+"171954caadeb4af2a4b94083c16a83a4": 0.03,
+"1c0113d762724e42aabb622855323c80": 0.03,
+"25a14525f06f47a2b073e73f2cfda3a7": 0.02,
+"3b94aab5245a4ff3bde7edec432c8167": 0.02,
+"4f6287b62f32407aba1009b31f48e260": 0.02,
+"5bd2475d67094d24837d4cc41e9ba0e3": 0.02,
+"64c811e4cefb47dd98ab68d38ff3303f": 0.02,
+"65e3ac93e00a4660adf476c8c2f38fb3": 0.02,
+"863579f72cb04e0fa299b5b27c230c9e": 0.02,
+"02b5bc48c61b4653976005df4c964e9c": 0.02,
+"0a52fe2705144e57a148c9c6230d34fb": 0.02,
+"1044e2bc56a64d2597a84502fb48c89e": 0.01,
+"db28e4331f874ca5aa09b83fd5b31c15": 0.01
+},
+"asset:chair": {
+"50cda43901914d58b35af25d2963f71c": 0.23,
+"156c194fb5bf470ebdd0920305eb284d": 0.1,
+"73a2e0ed751e4ec3be1b8c0b7c0f7dad": 0.08,
+"1d987fb3999e46ed9dd7e6b997e735cf": 0.07,
+"33193202afa74793ba8dd19c07650b10": 0.07,
+"2d4c3c5f8833486a85af57bad70f5639": 0.06,
+"45405e6ec46b46629e7f4a71da5ccd1b": 0.06,
+"330b2e48acb242cf92e2274460caf4f0": 0.04,
+"03099fce082349538fa7c2ced0199aa5": 0.03,
+"2b6bcffb92fc4e119cd015c1e1bd7fac": 0.03,
+"2fe8a836a8b84342abdf137ea9ae0042": 0.03,
+"430152ac4f5c4aca9096752d3df5a906": 0.03,
+"1e459bc2e9eb4b81ba83b56ec737d62c": 0.02,
+"230db29aa4cc42ef882c64ada8a100ac": 0.02,
+"25295ca766f3435397964115a8656e8f": 0.02,
+"3503f197fe8f4e2cb64d10bf44134930": 0.02,
+"3eee96ac4216440db9687154866c0408": 0.02,
+"41cf7c22fd434e87b82e50e79a4e942f": 0.02,
+"5ab10130c5df4dee943a1763f5e76fd1": 0.02,
+"539605b221994c0aaa55b40beb4082f6": 0.01,
+"55153fc8b04143ad8f19fdb48b8061af": 0.01
+}
+}
+}
+},
+"library": {
+"design_style": {
+"modern_minimalist": {
+"styles": {
+"modern_minimalist": 1.0
+},
+"materials": {
+"wood": 0.77,
+"metal": 0.17,
+"other": 0.03,
+"plastic": 0.02,
+"glass": 0.01
+}
+},
+"classic_traditional": {
+"styles": {
+"traditional_classic": 0.99,
+"victorian_antique": 0.01
+},
+"materials": {
+"wood": 0.99,
+"leather": 0.01
+},
+"rug": {
+"acg:Carpet008.rect.border-Leather037": 0.27,
+"acg:Fabric016.rrect": 0.2,
+"acg:Fabric025.rect.border-Fabric063": 0.1,
+"acg:Carpet015": 0.09,
+"acg:Carpet008": 0.08,
+"acg:Carpet005": 0.05,
+"acg:Carpet006": 0.04,
+"acg:Carpet012": 0.03,
+"acg:Carpet016": 0.03,
+"acg:Carpet011": 0.02,
+"acg:Carpet013": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet004": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet012.oval": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Carpet016.rrect.border-Fabric040": 0.01,
+"acg:Carpet011.round.border-Fabric039": 0.01
+}
+},
+"industrial_loft": {
+"styles": {
+"industrial": 1.0
+},
+"materials": {
+"metal": 0.96,
+"wood": 0.04
+}
+},
+"scandinavian_cozy": {
+"styles": {
+"scandinavian": 1.0
+},
+"materials": {
+"wood": 1.0
+},
+"rug": {
+"acg:Carpet016": 0.46,
+"acg:Carpet016.round": 0.18,
+"acg:Carpet016.rrect.border-Fabric040": 0.14,
+"acg:Carpet014": 0.09,
+"acg:Carpet008": 0.04,
+"acg:Carpet001": 0.02,
+"acg:Fabric025.rect.border-Fabric063": 0.02,
+"acg:Carpet002": 0.01,
+"acg:Carpet003": 0.01,
+"acg:Carpet011": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Carpet011.round.border-Fabric039": 0.01
+}
+},
+"art_deco_glamour": {
+"styles": {
+"art_deco_glam": 1.0
+},
+"materials": {
+"fabric": 1.0
+}
+},
+"rustic_cottage": {
+"styles": {
+"rustic_farmhouse": 1.0
+},
+"materials": {
+"wood": 1.0
+},
+"rug": {
+"acg:Carpet016": 0.23,
+"acg:Fabric016.rrect": 0.23,
+"acg:Fabric025.rect.border-Fabric063": 0.2,
+"acg:Carpet016.rrect.border-Fabric040": 0.07,
+"acg:Carpet008": 0.06,
+"acg:Carpet011": 0.04,
+"acg:Carpet015": 0.04,
+"acg:Carpet014": 0.03,
+"acg:Carpet011.round.border-Fabric039": 0.03,
+"acg:Carpet016.round": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet005": 0.01,
+"acg:Carpet010": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Carpet008.rect.border-Leather037": 0.01
+}
+}
+},
+"primary_color_palette": {
+"warm_neutrals": {
+"colours": {
+"cream_beige": 1.0
+}
+},
+"cool_blues_and_grays": {
+"colours": {
+"blue": 0.85,
+"grey": 0.15
+}
+},
+"rich_jewel_tones": {
+"colours": {
+"multicolour": 0.77,
+"green": 0.2,
+"blue": 0.02,
+"purple": 0.01
+}
+},
+"monochromatic_black_and_white": {
+"colours": {
+"black": 0.56,
+"grey": 0.41,
+"white": 0.03
+}
+},
+"earth_tones_and_wood": {
+"colours": {
+"brown_wood": 0.98,
+"green": 0.01,
+"multicolour": 0.01
+}
+},
+"pastel_and_soft_hues": {
+"colours": {
+"pink": 0.62,
+"multicolour": 0.36,
+"cream_beige": 0.01,
+"blue": 0.01
+}
+}
+},
+"wall_material_finish": {
+"exposed_brick": {
+"walls": {
+"acg:Bricks051": 0.48,
+"acg:Bricks059": 0.33,
+"acg:Bricks085": 0.13,
+"acg:Bricks066": 0.03,
+"acg:Bricks060": 0.02,
+"acg:Bricks075A": 0.01
+}
+},
+"wood_paneling": {
+"walls": {
+"acg:Planks021": 0.23,
+"acg:Wood049": 0.21,
+"acg:Planks023A": 0.15,
+"acg:Wood092": 0.12,
+"acg:Wood048": 0.04,
+"acg:Planks020": 0.04,
+"acg:Planks012": 0.04,
+"acg:Wood058": 0.03,
+"acg:Wood021": 0.03,
+"acg:Wood066": 0.02,
+"acg:Wood026": 0.02,
+"acg:Planks001": 0.02,
+"acg:Wood051": 0.01,
+"acg:Wood027": 0.01,
+"acg:Wood050": 0.01,
+"acg:PaintedWood008C": 0.01,
+"acg:PaintedWood007C": 0.01
+}
+}
+},
+"shelving_configuration": {
+"ladder_accessible_high_tiers": {
+"asset:ladder": {
+"0092cdf4945a40f58cc97fea84f4ce8f": 0.86,
+"04b31275f8724791967ade43ad16d16b": 0.1,
+"11ef58b1d5b341c5adb841d9af04e00f": 0.03,
+"e51194b89f8e47329a4af9e87c1cc2c3": 0.01
+}
+}
+},
+"lighting_scheme": {
+"abundant_natural_light": {
+"hdri": {
+"reading_room": 0.93,
+"paul_lobe_haus": 0.04,
+"modern_bathroom": 0.01,
+"poly_haven_studio": 0.01
+}
+},
+"warm_ambient": {
+"hdri": {
+"lythwood_lounge": 0.39,
+"comfy_cafe": 0.24,
+"wooden_lounge": 0.12,
+"reading_room": 0.08,
+"fireplace": 0.05,
+"lythwood_room": 0.04,
+"anniversary_lounge": 0.03,
+"lebombo": 0.01,
+"hotel_room": 0.01,
+"pine_attic": 0.01,
+"kiara_interior": 0.01,
+"ballroom": 0.01
+}
+},
+"focused_task_lighting": {
+"hdri": {
+"reading_room": 0.44,
+"wooden_lounge": 0.22,
+"sculpture_exhibition": 0.13,
+"studio_small_03": 0.06,
+"hotel_room": 0.04,
+"pine_attic": 0.02,
+"poly_haven_studio": 0.02,
+"fireplace": 0.01,
+"anniversary_lounge": 0.01,
+"lythwood_lounge": 0.01,
+"comfy_cafe": 0.01,
+"royal_esplanade": 0.01,
+"studio_small_09": 0.01,
+"photo_studio_01": 0.01
+}
+},
+"dramatic_accent_lighting": {
+"hdri": {
+"fireplace": 0.3,
+"sculpture_exhibition": 0.26,
+"wooden_lounge": 0.22,
+"studio_small_03": 0.12,
+"royal_esplanade": 0.03,
+"hotel_room": 0.02,
+"cayley_interior": 0.01,
+"reading_room": 0.01,
+"anniversary_lounge": 0.01,
+"aft_lounge": 0.01,
+"drachenfels_cellar": 0.01
+}
+},
+"indirect_hidden_lighting": {
+"hdri": {
+"studio_small_08": 0.45,
+"st_fagans_interior": 0.39,
+"reading_room": 0.06,
+"sculpture_exhibition": 0.06,
+"lythwood_room": 0.01,
+"comfy_cafe": 0.01,
+"poly_haven_studio": 0.01
+}
+}
+},
+"flooring_type": {
+"polished_hardwood": {
+"surface": {
+"acg:WoodFloor051": 0.53,
+"acg:WoodFloor032": 0.23,
+"acg:WoodFloor046": 0.09,
+"acg:WoodFloor025": 0.07,
+"acg:WoodFloor048": 0.03,
+"acg:WoodFloor010": 0.02,
+"acg:WoodFloor040": 0.01,
+"acg:WoodFloor007": 0.01,
+"acg:WoodFloor008": 0.01
+}
+},
+"plush_area_rugs": {
+"surface": {
+"acg:WoodFloor051": 0.4,
+"acg:WoodFloor040": 0.16,
+"acg:WoodFloor007": 0.11,
+"acg:WoodFloor010": 0.04,
+"acg:WoodFloor046": 0.04,
+"acg:WoodFloor039": 0.03,
+"acg:WoodFloor048": 0.03,
+"acg:WoodFloor043": 0.02,
+"acg:WoodFloor008": 0.02,
+"acg:WoodFloor041": 0.01,
+"acg:WoodFloor044": 0.01,
+"acg:WoodFloor052": 0.01,
+"acg:WoodFloor034": 0.01,
+"acg:WoodFloor036": 0.01,
+"acg:WoodFloor057": 0.01,
+"acg:WoodFloor005": 0.01,
+"acg:WoodFloor014": 0.01,
+"acg:WoodFloor064": 0.01,
+"acg:WoodFloor011": 0.01,
+"acg:WoodFloor025": 0.01,
+"acg:WoodFloor037": 0.01,
+"acg:WoodFloor016": 0.01,
+"acg:WoodFloor032": 0.01,
+"acg:WoodFloor015": 0.01
+},
+"rug": {
+"acg:Carpet016": 0.5,
+"acg:Carpet016.rrect.border-Fabric040": 0.23,
+"acg:Carpet016.round": 0.09,
+"acg:Fabric025.rect.border-Fabric063": 0.03,
+"acg:Fabric016.rrect": 0.03,
+"acg:Carpet001": 0.02,
+"acg:Carpet008": 0.02,
+"acg:Carpet002": 0.01,
+"acg:Carpet003": 0.01,
+"acg:Carpet004": 0.01,
+"acg:Carpet005": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet015": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Carpet008.rect.border-Leather037": 0.01
+}
+},
+"polished_concrete": {
+"surface": {
+"acg:Concrete030": 0.53,
+"acg:Concrete042A": 0.35,
+"acg:Concrete016": 0.1,
+"acg:Concrete034": 0.01,
+"acg:Concrete008": 0.01
+}
+},
+"natural_stone_tile": {
+"surface": {
+"acg:Travertine009": 0.24,
+"acg:Tiles079": 0.16,
+"acg:Travertine004": 0.15,
+"acg:Travertine003": 0.1,
+"acg:Tiles001": 0.06,
+"acg:Travertine005": 0.05,
+"acg:Tiles078": 0.04,
+"acg:Tiles076": 0.04,
+"acg:Marble001": 0.03,
+"acg:Tiles074": 0.02,
+"acg:Tiles081": 0.02,
+"acg:Marble015": 0.02,
+"acg:Tiles002": 0.01,
+"acg:Tiles075": 0.01,
+"acg:Tiles027": 0.01,
+"acg:Marble012": 0.01,
+"acg:Marble007": 0.01,
+"acg:Marble008": 0.01
+}
+},
+"woven_cork": {
+"surface": {
+"acg:Cork002": 0.98,
+"acg:Cork001": 0.02
+}
+}
+}
+},
+"living_room": {
+"style": {
+"Scandinavian": {
+"styles": {
+"scandinavian": 1.0
+},
+"materials": {
+"wood": 1.0
+},
+"rug": {
+"acg:Carpet014": 0.5,
+"acg:Carpet016": 0.2,
+"acg:Carpet001": 0.08,
+"acg:Carpet002": 0.05,
+"acg:Carpet016.round": 0.05,
+"acg:Carpet016.rrect.border-Fabric040": 0.05,
+"acg:Carpet008": 0.03,
+"acg:Carpet003": 0.01,
+"acg:Carpet001.oval": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Fabric025.rect.border-Fabric063": 0.01
+}
+},
+"Industrial": {
+"styles": {
+"industrial": 1.0
+},
+"materials": {
+"metal": 0.99,
+"wood": 0.01
+}
+},
+"Mid-Century Modern": {
+"styles": {
+"mid_century_modern": 1.0
+},
+"materials": {
+"wood": 1.0
+},
+"rug": {
+"acg:Fabric016.rrect": 0.12,
+"acg:Carpet008": 0.11,
+"acg:Carpet011": 0.08,
+"acg:Carpet016": 0.08,
+"acg:Carpet001": 0.07,
+"acg:Carpet005": 0.06,
+"acg:Carpet016.rrect.border-Fabric040": 0.06,
+"acg:Fabric025.rect.border-Fabric063": 0.06,
+"acg:Carpet016.round": 0.05,
+"acg:Carpet001.oval": 0.05,
+"acg:Carpet008.rect.border-Leather037": 0.05,
+"acg:Carpet011.round.border-Fabric039": 0.05,
+"acg:Carpet014": 0.03,
+"acg:Carpet004": 0.02,
+"acg:Carpet015": 0.02,
+"acg:Carpet002": 0.01,
+"acg:Carpet003": 0.01,
+"acg:Carpet006": 0.01,
+"acg:Carpet010": 0.01,
+"acg:Carpet012": 0.01,
+"acg:Carpet013": 0.01,
+"acg:Carpet013.round": 0.01,
+"acg:Carpet012.oval": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01
+}
+},
+"Bohemian": {
+"styles": {
+"bohemian": 1.0
+},
+"materials": {
+"fabric": 0.63,
+"wicker": 0.23,
+"wood": 0.14
+},
+"rug": {
+"acg:Carpet005": 0.3,
+"acg:Carpet008": 0.18,
+"acg:Fabric016.rrect": 0.11,
+"acg:Carpet008.rect.border-Leather037": 0.1,
+"acg:Fabric025.rect.border-Fabric063": 0.06,
+"acg:Carpet011.round.border-Fabric039": 0.05,
+"acg:Carpet016": 0.04,
+"acg:Carpet010": 0.03,
+"acg:Carpet016.round": 0.03,
+"acg:Carpet016.rrect.border-Fabric040": 0.03,
+"acg:Carpet014": 0.02,
+"acg:Carpet002.rect.border-Fabric022": 0.02,
+"acg:Carpet006": 0.01,
+"acg:Carpet011": 0.01,
+"acg:Carpet015": 0.01
+}
+},
+"Traditional": {
+"styles": {
+"traditional_classic": 1.0
+},
+"materials": {
+"wood": 0.85,
+"fabric": 0.15
+},
+"rug": {
+"acg:Carpet008": 0.17,
+"acg:Carpet008.rect.border-Leather037": 0.17,
+"acg:Fabric025.rect.border-Fabric063": 0.16,
+"acg:Carpet005": 0.1,
+"acg:Carpet002.rect.border-Fabric022": 0.08,
+"acg:Carpet016": 0.06,
+"acg:Fabric016.rrect": 0.04,
+"acg:Carpet011": 0.03,
+"acg:Carpet016.rrect.border-Fabric040": 0.03,
+"acg:Carpet006": 0.02,
+"acg:Carpet013": 0.02,
+"acg:Carpet015": 0.02,
+"acg:Carpet011.round.border-Fabric039": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet002": 0.01,
+"acg:Carpet004": 0.01,
+"acg:Carpet010": 0.01,
+"acg:Carpet012": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet012.oval": 0.01,
+"acg:Carpet001.oval": 0.01
+}
+},
+"Japandi": {
+"styles": {
+"japandi": 1.0
+},
+"materials": {
+"wood": 1.0
+}
+}
+},
+"color_palette": {
+"Neutrals": {
+"colours": {
+"cream_beige": 1.0
+}
+},
+"Cool Blues & Greys": {
+"colours": {
+"blue": 0.84,
+"grey": 0.11,
+"multicolour": 0.05
+}
+},
+"Warm Earth Tones": {
+"colours": {
+"brown_wood": 0.83,
+"orange": 0.12,
+"multicolour": 0.03,
+"red": 0.02
+}
+},
+"Jewel Tones": {
+"colours": {
+"multicolour": 0.98,
+"green": 0.02
+}
+},
+"Monochrome": {
+"colours": {
+"grey": 0.55,
+"black": 0.4,
+"white": 0.03,
+"multicolour": 0.01
+}
+},
+"Muted Pastels": {
+"colours": {
+"multicolour": 0.67,
+"pink": 0.29,
+"cream_beige": 0.01,
+"grey": 0.01,
+"green": 0.01,
+"blue": 0.01
+}
+}
+},
+"dominant_materials": {
+"Light Wood & Linen": {
+"materials": {
+"wood": 0.99,
+"fabric": 0.01
+}
+},
+"Metal & Glass": {
+"materials": {
+"metal": 0.99,
+"glass": 0.01
+}
+},
+"Dark Walnut & Leather": {
+"materials": {
+"wood": 0.95,
+"leather": 0.05
+}
+},
+"Rattan & Woven Textiles": {
+"materials": {
+"wicker": 1.0
+}
+},
+"Velvet & Brass": {
+"materials": {
+"fabric": 1.0
+}
+},
+"Stone & Plaster": {
+"materials": {
+"stone": 1.0
+}
+}
+},
+"lighting_scheme": {
+"Natural Light Maximizing": {
+"hdri": {
+"reading_room": 0.37,
+"paul_lobe_haus": 0.3,
+"lebombo": 0.19,
+"modern_bathroom": 0.04,
+"cayley_interior": 0.02,
+"bush_restaurant": 0.02,
+"lythwood_room": 0.01,
+"blinds": 0.01,
+"lythwood_lounge": 0.01,
+"drachenfels_cellar": 0.01,
+"poly_haven_studio": 0.01,
+"brown_photostudio_02": 0.01
+}
+},
+"Statement Pendants": {
+"hdri": {
+"ballroom": 0.53,
+"sculpture_exhibition": 0.16,
+"lythwood_lounge": 0.11,
+"anniversary_lounge": 0.08,
+"wooden_lounge": 0.04,
+"fireplace": 0.01,
+"hotel_room": 0.01,
+"lythwood_room": 0.01,
+"comfy_cafe": 0.01,
+"aft_lounge": 0.01,
+"st_fagans_interior": 0.01,
+"royal_esplanade": 0.01,
+"studio_small_03": 0.01
+}
+},
+"Warm Layered Lamps": {
+"hdri": {
+"lythwood_lounge": 0.54,
+"wooden_lounge": 0.21,
+"fireplace": 0.09,
+"lythwood_room": 0.05,
+"anniversary_lounge": 0.04,
+"comfy_cafe": 0.04,
+"lebombo": 0.01,
+"hotel_room": 0.01
+}
+},
+"Soft Ambient Hidden": {
+"hdri": {
+"st_fagans_interior": 0.26,
+"studio_small_08": 0.25,
+"lythwood_lounge": 0.18,
+"lythwood_room": 0.14,
+"comfy_cafe": 0.09,
+"lebombo": 0.03,
+"fireplace": 0.01,
+"kiara_interior": 0.01,
+"anniversary_lounge": 0.01,
+"sculpture_exhibition": 0.01,
+"poly_haven_studio": 0.01
+}
+},
+"Cool Architectural Overhead": {
+"hdri": {
+"photo_studio_01": 0.83,
+"royal_esplanade": 0.04,
+"sculpture_exhibition": 0.03,
+"st_fagans_interior": 0.03,
+"poly_haven_studio": 0.02,
+"studio_small_08": 0.02,
+"modern_bathroom": 0.01,
+"paul_lobe_haus": 0.01,
+"studio_small_03": 0.01
+}
+}
+},
+"decor_density": {
+"Textured Maximalist": {
+"rug": {
+"acg:Fabric016.rrect": 0.27,
+"acg:Carpet008.rect.border-Leather037": 0.14,
+"acg:Fabric025.rect.border-Fabric063": 0.13,
+"acg:Carpet005": 0.12,
+"acg:Carpet014": 0.07,
+"acg:Carpet006": 0.05,
+"acg:Carpet008": 0.05,
+"acg:Carpet016": 0.03,
+"acg:Carpet002.rect.border-Fabric022": 0.03,
+"acg:Carpet016.rrect.border-Fabric040": 0.03,
+"acg:Carpet010": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet002": 0.01,
+"acg:Carpet004": 0.01,
+"acg:Carpet011": 0.01,
+"acg:Carpet015": 0.01,
+"acg:Carpet011.round.border-Fabric039": 0.01
+}
+}
+},
+"flooring": {
+"Wide Plank Hardwood": {
+"surface": {
+"acg:WoodFloor051": 0.34,
+"acg:Planks021": 0.18,
+"acg:Planks037A": 0.1,
+"acg:WoodFloor039": 0.07,
+"acg:Planks023A": 0.07,
+"acg:Planks020": 0.03,
+"acg:WoodFloor040": 0.02,
+"acg:WoodFloor007": 0.02,
+"acg:WoodFloor044": 0.02,
+"acg:WoodFloor064": 0.02,
+"acg:Planks001": 0.02,
+"acg:WoodFloor052": 0.01,
+"acg:WoodFloor008": 0.01,
+"acg:WoodFloor005": 0.01,
+"acg:WoodFloor014": 0.01,
+"acg:WoodFloor010": 0.01,
+"acg:WoodFloor046": 0.01,
+"acg:WoodFloor032": 0.01,
+"acg:WoodFloor048": 0.01,
+"acg:WoodFloor015": 0.01,
+"acg:Planks012": 0.01
+}
+},
+"Exposed Polished Concrete": {
+"surface": {
+"acg:Concrete030": 0.5,
+"acg:Concrete042A": 0.4,
+"acg:Concrete016": 0.08,
+"acg:Concrete034": 0.01,
+"acg:Concrete008": 0.01
+}
+},
+"Patterned Vintage Rug": {
+"surface": {
+"acg:WoodFloor064": 0.39,
+"acg:WoodFloor008": 0.09,
+"acg:WoodFloor046": 0.09,
+"acg:WoodFloor043": 0.07,
+"acg:WoodFloor041": 0.07,
+"acg:WoodFloor005": 0.07,
+"acg:WoodFloor035": 0.04,
+"acg:WoodFloor025": 0.04,
+"acg:WoodFloor048": 0.04,
+"acg:WoodFloor014": 0.03,
+"acg:WoodFloor011": 0.03,
+"acg:WoodFloor051": 0.01,
+"acg:WoodFloor040": 0.01,
+"acg:WoodFloor016": 0.01,
+"acg:WoodFloor032": 0.01
+},
+"rug": {
+"acg:Carpet008.rect.border-Leather037": 0.4,
+"acg:Fabric025.rect.border-Fabric063": 0.23,
+"acg:Carpet002.rect.border-Fabric022": 0.18,
+"acg:Carpet005": 0.07,
+"acg:Carpet016.rrect.border-Fabric040": 0.05,
+"acg:Carpet008": 0.02,
+"acg:Carpet011.round.border-Fabric039": 0.02,
+"acg:Carpet002": 0.01,
+"acg:Carpet006": 0.01,
+"acg:Carpet016": 0.01
+}
+},
+"Natural Seagrass": {
+"surface": {
+"acg:Carpet016": 0.44,
+"acg:Carpet008": 0.39,
+"acg:Wicker010A": 0.08,
+"acg:Wicker013": 0.03,
+"acg:Carpet011": 0.02,
+"acg:Wicker005": 0.02,
+"acg:Carpet014": 0.01,
+"acg:Wicker004": 0.01
+}
+},
+"Large Format Tile": {
+"surface": {
+"acg:Tiles076": 0.28,
+"acg:Tiles081": 0.21,
+"acg:Tiles001": 0.14,
+"acg:Porcelain001": 0.13,
+"acg:Tiles107": 0.06,
+"acg:Tiles074": 0.04,
+"acg:Tiles052": 0.02,
+"acg:Tiles002": 0.02,
+"acg:Tiles079": 0.02,
+"acg:Porcelain003": 0.02,
+"acg:Tiles040": 0.01,
+"acg:Tiles078": 0.01,
+"acg:Tiles075": 0.01,
+"acg:Tiles105": 0.01,
+"acg:Tiles012": 0.01,
+"acg:Porcelain002": 0.01
+}
+},
+"Herringbone Parquet": {
+"surface": {
+"acg:WoodFloor034": 0.79,
+"acg:WoodFloor036": 0.06,
+"acg:WoodFloor014": 0.04,
+"acg:WoodFloor037": 0.04,
+"acg:WoodFloor015": 0.04,
+"acg:WoodFloor035": 0.02,
+"acg:WoodFloor016": 0.01
+}
+}
+},
+"seating_config": {
+"Large U-Sectional": {
+"asset:sofa": {
+"4253229479e34e2da1ced801d3d38cc1": 0.45,
+"16f9bfad7e1b48f0977289dfe0283290": 0.15,
+"6760a79e570942ceadaa324fe5c3c6e2": 0.13,
+"8a875db326b243d99df6af57446ea951": 0.09,
+"98724552950242f4bfc89cd831b81edb": 0.06,
+"ccc3f77d27f94ae5acc77992b90b146b": 0.05,
+"ff2cd3eff128404883fc40e3792f3b43": 0.04,
+"059824d177a04f13b97eba22b16684e7": 0.02
+}
+},
+"Sofa & Accent Chairs": {
+"asset:sofa": {
+"6fbd7daf042e4831ac5f87eec6059508": 0.24,
+"130602dfea3f4b61a914bdd5c48c1ced": 0.2,
+"a9bb4d1292514f66ae5a1c17439aa056": 0.12,
+"a82cf2f38ca549ed87982f422b9fb092": 0.06,
+"480fd880230e4ec4a61ab8b8b5b16c76": 0.05,
+"076215ec13b24760af5f04473f29a5f5": 0.03,
+"1a7a4fea76174a5282c6c50cb0aa4a02": 0.03,
+"310b2e6797324b3ba306ef434bc67eb9": 0.03,
+"591c9dc4b17f467b8d17e3554de52b1e": 0.03,
+"44758310db964a16879a37842fd3c166": 0.03,
+"0edc4dd6bdc044608a09ff39b8c86031": 0.02,
+"77e7a9b2fc56495d9e0a10abe7cb95b1": 0.02,
+"90be7242f24749c3a8e0b0a69c616fc1": 0.02,
+"98faf765d2324f1f9407f747bf06dbdc": 0.02,
+"c8737ea85ee142d4bdc1962ec1d7e32f": 0.02,
+"001fb6f270c044fc8546699453281d73": 0.01,
+"44c451ae01c04b14bb8eeb43176c1da4": 0.01,
+"54d6bf52e17b4961b269922ca5c90fe3": 0.01,
+"f2e1de09dedf4593b1055c45930ac6f9": 0.01,
+"573dabcd5f8d40f8ac37654d29368502": 0.01,
+"5cf979635dfb433083c2cba40d9efba0": 0.01,
+"8a875db326b243d99df6af57446ea951": 0.01,
+"ec20423d8b624021be75a2f8cc82fe44": 0.01
+},
+"asset:chair": {
+"8a22e1fd8600472597bfe478e7d0c9ba": 0.14,
+"47d872f0bfd34c40acb10d7a6f12fa98": 0.08,
+"adaff86358534bb89ca616957b79c640": 0.06,
+"2b60dc659e804aec9e9687a4153d867d": 0.05,
+"4abd82823cff4da88524b64814d61580": 0.05,
+"5342469484ad4a6485710f175e8dec1a": 0.04,
+"a0bc7d6f5a0341f09751fba0649d83aa": 0.04,
+"0a29600cfca7414889e2821c88512bba": 0.03,
+"29e57618038d436fa4cbe5221884fb64": 0.03,
+"3ea18e66ec074de5ae18a30ca27ef495": 0.03,
+"763fc49b3e104ae387728e4eb23cc8be": 0.03,
+"950e2d302261439da3399b765690bd38": 0.03,
+"98cc10a646674845ab5ffccd37f1ccad": 0.03,
+"01b79647e6e442989fda47ff20cabdc9": 0.02,
+"035aa8e8c99d455f91e96d9c78a6a404": 0.02,
+"0592015079de4550bd944704adb37f67": 0.02,
+"0ccc480ab1de41e1882c60e0427529b8": 0.02,
+"133c1231b9de4cc19d470bd6182c3a6e": 0.02,
+"1625701880c54b7d9f50e77455cef39b": 0.02,
+"1ca4babac5f94961ada138e0ba37e73a": 0.02,
+"2d9e1e776c194a1c8f86e27bb8cb3d14": 0.02,
+"3b3e4b2eb38640c7be3dc6b1d0c36f7f": 0.02,
+"3cfa59d4ac7e4b0c93860c69817c2025": 0.02,
+"504ea9060d2f45eaa74d4a2a0a8fc35a": 0.02,
+"adb8352db944465d95af71bbf6f0d659": 0.02,
+"00a39d27c30b4f81ae1f475d46b63c02": 0.01,
+"00c747ee48644e93b105befebcd49dc8": 0.01,
+"086be698bca14d7791d9032884909954": 0.01,
+"60afe0998936456e803f6a469c7f1482": 0.01,
+"76340847bb964a57b17a91c992320ad2": 0.01,
+"82e8e11563ef492caaae3c8b24938325": 0.01,
+"86bf62b8bf8943c1a89f341b721117ac": 0.01,
+"87f8829858254b08beb633e4e687713a": 0.01,
+"8c22c727569c49edb75da077b001fd33": 0.01,
+"a415241c909d4440a18404add6e6815a": 0.01,
+"a4af94af989e474a98b6ff1e79ccfe1d": 0.01,
+"ab1bfb776bff461986f8762efb6b1647": 0.01
+}
+},
+"Classic 3-Piece Set": {
+"asset:sofa": {
+"a9bb4d1292514f66ae5a1c17439aa056": 0.93,
+"310b2e6797324b3ba306ef434bc67eb9": 0.02,
+"480fd880230e4ec4a61ab8b8b5b16c76": 0.02,
+"6fbd7daf042e4831ac5f87eec6059508": 0.02
+},
+"asset:chair": {
+"adaff86358534bb89ca616957b79c640": 0.43,
+"a4af94af989e474a98b6ff1e79ccfe1d": 0.16,
+"8a22e1fd8600472597bfe478e7d0c9ba": 0.11,
+"29e57618038d436fa4cbe5221884fb64": 0.05,
+"5342469484ad4a6485710f175e8dec1a": 0.04,
+"1ca4babac5f94961ada138e0ba37e73a": 0.03,
+"7c8b8b8c7e4c494fa908eac4ae725092": 0.03,
+"035aa8e8c99d455f91e96d9c78a6a404": 0.02,
+"0a29600cfca7414889e2821c88512bba": 0.02,
+"124297e7e4574c48b9c1b814b6ddf516": 0.02,
+"1ec5b57a8354446886a2178b6e4b41e5": 0.02,
+"2b60dc659e804aec9e9687a4153d867d": 0.02,
+"98cc10a646674845ab5ffccd37f1ccad": 0.02,
+"59a3a516a13f46d3be7ec7da587b4b6d": 0.01,
+"62cd4ffce96d48378c73ab9e9cc0881d": 0.01,
+"76340847bb964a57b17a91c992320ad2": 0.01
+}
+},
+"Low Floor Cushions": {
+"asset:pouf": {
+"1dfa6e3029084ba997892a176a2013ed": 0.87,
+"40de72c0d4464183914b1e5236b96222": 0.1,
+"4d3e4dafb3194bf39fd2d580660f7881": 0.03
+}
+},
+"Paired Loveseats": {
+"asset:sofa": {
+"d3e9bcba98f5440985832dd912a7f542": 0.39,
+"0ce025532c90456598cc91385d799368": 0.11,
+"1d717faae4024e0da81794f25bce68a6": 0.08,
+"5f2a5ab683164147a49ad0170557d39c": 0.08,
+"a74062c5f9d645ea95c9b36d05db0dfe": 0.06,
+"4d2944c235944df7884fe3c6aebab883": 0.05,
+"b83b6a78573249b6bbb5f5b41438ff1e": 0.04,
+"e2bf3efb91f545de9e9b5d0926ecaa5e": 0.03,
+"8d7d68e3eda143ea8b07b0a1ef18a6a1": 0.03,
+"0eb317b09e5c44beb0e4681b06c15ae6": 0.02,
+"2e7dbb3e50084d00be4a960dd021db5e": 0.02,
+"591c9dc4b17f467b8d17e3554de52b1e": 0.02,
+"715f1b7ccb7a40668b14ef1c9edfa7d2": 0.02,
+"8d71c723102f4eecbec4fa7b140e1b26": 0.02,
+"d6d0379d314847648d56ca3dd527968f": 0.01,
+"c7b3c0fb70f14978937a8d0c8094b23e": 0.01,
+"fbdfd2c4fb01436f873b77a820ddd92a": 0.01
+}
+},
+"Bench & Ottoman Cluster": {
+"asset:bench": {
+"d9bb6d6e392343268aa92ccea86ffba7": 0.68,
+"dd16f04153734260a586b4d897cad5d4": 0.1,
+"176790bda94b45fd9c9565de2b4645ff": 0.05,
+"759525f8a0fa459796eea5c6572f58aa": 0.04,
+"11f19c1a73ee40b4b1f941ae4718cf2c": 0.02,
+"23a5e67dfe5243268279991e23f33d9c": 0.02,
+"c18a9feafffd446e94449256b520dfb1": 0.02,
+"01258fd7af9e4b7ea396d3af554cac53": 0.01,
+"74bdb09e870e4d1e952007c644e67883": 0.01,
+"7f6b4edc475b4fd6ba95c25f8d6e0007": 0.01,
+"e1c5e66f5b50407f8d453813a6b81220": 0.01,
+"23af9f06ce8f4c1193c11eb281146aba": 0.01,
+"bf4608ae6a744db19c8b8ee3ee6a1ca7": 0.01
+},
+"asset:pouf": {
+"30d62df8d532434182fe2e4f8c88de8d": 0.2,
+"0297ffd148ff48c1b02d32457be0387d": 0.13,
+"19af024d9e614168b326ca3af25d84ed": 0.09,
+"785bf87f4edc4e67bee0a446f89f4347": 0.07,
+"4e1b06cf085d4ee08ae3e43041f3d310": 0.07,
+"4ba62cb949664c0bbfae693599c6ee73": 0.06,
+"4c444a2c91804da4acd73e2209b3838a": 0.04,
+"b7dd3a6bfd51454fb6e0d36cc2a91a59": 0.03,
+"7860ed3422184c188b0ffd7a6ede892c": 0.03,
+"4d3e4dafb3194bf39fd2d580660f7881": 0.02,
+"aa25b62416374f9f85716d5c12d6780b": 0.02,
+"aa5bc0a7f6794e6e9ca603e220b3b8b7": 0.02,
+"cfad2e0388d248ccad1480ce784801f4": 0.02,
+"01d7f14496814b069039030aaf05310f": 0.02,
+"5824bdd7838247a7a319b3fa75a9feca": 0.02,
+"ff9506fa187f45f19be9e3d79f0be2e8": 0.02,
+"022f2092ded7436ca793f1948d7db12f": 0.01,
+"0401a13ba90d4f5c8c07954abcd6922c": 0.01,
+"26e2671772594732877ae567677dba12": 0.01,
+"40de72c0d4464183914b1e5236b96222": 0.01,
+"6ee1045ba1814e9f95bb4af7ff00396f": 0.01,
+"73489498c9c748bab41043f9f2ce36d3": 0.01,
+"8d23019e11a64894a8cdbb30e36bf1d6": 0.01,
+"b929c3b004e640188f16da2551780cd7": 0.01,
+"d6c16ede20974098899ad5b370e259d5": 0.01,
+"f8b409bd76224b0dbffdd54e86465a7e": 0.01,
+"fc3d0ef0820342938cabc5d816efbf08": 0.01,
+"0a25fb69fc634713acffec225ac8fa70": 0.01,
+"429b625c0c9a4d92a3e5862dd033877c": 0.01,
+"7b67b44cdaa6456aad0433ee2b4591f3": 0.01
+}
+}
+},
+"window_treatment": {
+"Sheer Curtains": {
+"fabric": {
+"proc:curtain.pair.Fabric019": 0.73,
+"proc:curtain.pair.Fabric048": 0.26,
+"proc:curtain.pair.Fabric036": 0.01
+}
+},
+"Layered Linen Panels": {
+"fabric": {
+"proc:curtain.pair.Fabric025": 0.52,
+"proc:curtain.pair.Fabric040": 0.38,
+"proc:curtain.pair.Fabric036": 0.04,
+"proc:curtain.pair.Fabric019": 0.02,
+"proc:curtain.pair.Fabric048": 0.02,
+"proc:curtain.pair.Fabric045": 0.01,
+"proc:curtain.pair.Fabric062": 0.01
+}
+},
+"Heavy Velvet Drapes": {
+"fabric": {
+"proc:curtain.pair.Fabric022": 0.67,
+"proc:curtain.pair.Fabric023": 0.22,
+"proc:curtain.pair.Fabric025": 0.04,
+"proc:curtain.pair.Fabric063": 0.03,
+"proc:curtain.pair.Fabric039": 0.02,
+"proc:curtain.pair.Fabric040": 0.02
+}
+}
+}
+},
+"waiting_room": {
+"design_style": {
+"modern": {
+"styles": {
+"modern_minimalist": 1.0
+},
+"materials": {
+"metal": 0.58,
+"plastic": 0.19,
+"wood": 0.08,
+"leather": 0.08,
+"fabric": 0.04,
+"other": 0.02,
+"glass": 0.01
+}
+},
+"traditional": {
+"styles": {
+"traditional_classic": 1.0
+},
+"materials": {
+"fabric": 0.63,
+"wood": 0.37
+},
+"rug": {
+"acg:Carpet008": 0.19,
+"acg:Carpet008.rect.border-Leather037": 0.18,
+"acg:Fabric025.rect.border-Fabric063": 0.15,
+"acg:Carpet005": 0.08,
+"acg:Carpet016": 0.07,
+"acg:Carpet002.rect.border-Fabric022": 0.05,
+"acg:Fabric016.rrect": 0.05,
+"acg:Carpet011": 0.04,
+"acg:Carpet011.round.border-Fabric039": 0.04,
+"acg:Carpet015": 0.03,
+"acg:Carpet006": 0.02,
+"acg:Carpet016.rrect.border-Fabric040": 0.02,
+"acg:Carpet001": 0.01,
+"acg:Carpet004": 0.01,
+"acg:Carpet010": 0.01,
+"acg:Carpet012": 0.01,
+"acg:Carpet013": 0.01,
+"acg:Carpet014": 0.01,
+"acg:Carpet012.oval": 0.01,
+"acg:Carpet001.oval": 0.01
+}
+},
+"industrial": {
+"styles": {
+"industrial": 1.0
+},
+"materials": {
+"metal": 0.99,
+"wood": 0.01
+}
+},
+"scandinavian": {
+"styles": {
+"scandinavian": 1.0
+},
+"materials": {
+"wood": 0.97,
+"fabric": 0.03
+}
+},
+"biophilic": {
+"styles": {
+"japandi": 0.53,
+"scandinavian": 0.21,
+"bohemian": 0.12,
+"mid_century_modern": 0.06,
+"none": 0.06,
+"contemporary": 0.01,
+"rustic_farmhouse": 0.01
+},
+"materials": {
+"wood": 0.98,
+"wicker": 0.01,
+"plant": 0.01
+}
+},
+"art_deco": {
+"styles": {
+"art_deco_glam": 1.0
+},
+"materials": {
+"fabric": 0.99,
+"wood": 0.01
+}
+}
+},
+"primary_color_palette": {
+"neutral_tones": {
+"colours": {
+"cream_beige": 0.99,
+"grey": 0.01
+}
+},
+"cool_blues_grays": {
+"colours": {
+"blue": 0.75,
+"grey": 0.25
+}
+},
+"warm_earths": {
+"colours": {
+"brown_wood": 0.86,
+"orange": 0.11,
+"red": 0.02,
+"cream_beige": 0.01
+}
+},
+"monochrome_black_white": {
+"colours": {
+"black": 0.47,
+"grey": 0.46,
+"white": 0.07
+}
+},
+"vibrant_accents": {
+"colours": {
+"multicolour": 1.0
+}
+},
+"pastel_muted": {
+"colours": {
+"pink": 0.51,
+"multicolour": 0.43,
+"cream_beige": 0.02,
+"green": 0.02,
+"grey": 0.01,
+"blue": 0.01
+}
+}
+},
+"seating_layout": {
+"bench_style_row": {
+"asset:bench": {
+"d9bb6d6e392343268aa92ccea86ffba7": 0.41,
+"759525f8a0fa459796eea5c6572f58aa": 0.21,
+"c18a9feafffd446e94449256b520dfb1": 0.13,
+"dd16f04153734260a586b4d897cad5d4": 0.08,
+"176790bda94b45fd9c9565de2b4645ff": 0.06,
+"bf4608ae6a744db19c8b8ee3ee6a1ca7": 0.03,
+"01258fd7af9e4b7ea396d3af554cac53": 0.01,
+"11f19c1a73ee40b4b1f941ae4718cf2c": 0.01,
+"23a5e67dfe5243268279991e23f33d9c": 0.01,
+"62ad1c63d3fa4fec8da8be556cba99de": 0.01,
+"74bdb09e870e4d1e952007c644e67883": 0.01,
+"7f6b4edc475b4fd6ba95c25f8d6e0007": 0.01,
+"d03d0eddd62b49e39b6916825fe2cc4a": 0.01,
+"9e03a70fed9741049ffd67a260017e9e": 0.01
+}
+},
+"l_shaped_conversation": {
+"asset:sofa": {
+"44758310db964a16879a37842fd3c166": 0.67,
+"138f793adde045a5a5247edf48f61eb1": 0.12,
+"98724552950242f4bfc89cd831b81edb": 0.06,
+"f0ff385edd4f4a9ebac56d755c2f6634": 0.03,
+"570a3885e2074c23aea40cabf06b70ea": 0.02,
+"9818278299d84905ab51a1a8ff5aac2d": 0.02,
+"a82cf2f38ca549ed87982f422b9fb092": 0.02,
+"ccc3f77d27f94ae5acc77992b90b146b": 0.02,
+"a9fa1761cb8d42d29a4aedefe42a5c65": 0.02,
+"ca63db1db205476fa6f54e1603b7d15d": 0.01
+}
+}
+},
+"material_focus": {
+"polished_wood_glass": {
+"materials": {
+"wood": 1.0
+}
+},
+"exposed_concrete_metal": {
+"materials": {
+"metal": 1.0
+}
+},
+"soft_textiles_carpet": {
+"materials": {
+"fabric": 1.0
+},
+"rug": {
+"acg:Carpet016": 0.55,
+"acg:Carpet016.rrect.border-Fabric040": 0.17,
+"acg:Carpet001": 0.08,
+"acg:Carpet016.round": 0.05,
+"acg:Fabric025.rect.border-Fabric063": 0.04,
+"acg:Carpet014": 0.02,
+"acg:Carpet002": 0.01,
+"acg:Carpet003": 0.01,
+"acg:Carpet005": 0.01,
+"acg:Carpet008": 0.01,
+"acg:Carpet015": 0.01,
+"acg:Carpet001.oval": 0.01,
+"acg:Carpet002.rect.border-Fabric022": 0.01,
+"acg:Fabric016.rrect": 0.01
+}
+},
+"natural_stone_timber": {
+"materials": {
+"wood": 0.96,
+"stone": 0.04
+}
+},
+"high_gloss_laminate": {
+"materials": {
+"plastic": 0.91,
+"wood": 0.05,
+"other": 0.04
+}
+},
+"woven_rattan_fabric": {
+"materials": {
+"wicker": 0.94,
+"fabric": 0.06
+}
+}
+},
+"lighting_type": {
+"warm_ambient_recessed": {
+"hdri": {
+"st_fagans_interior": 0.4,
+"comfy_cafe": 0.16,
+"sculpture_exhibition": 0.14,
+"poly_haven_studio": 0.1,
+"lythwood_lounge": 0.08,
+"anniversary_lounge": 0.05,
+"lythwood_room": 0.01,
+"pine_attic": 0.01,
+"kiara_interior": 0.01,
+"en_suite": 0.01,
+"wooden_lounge": 0.01,
+"studio_small_08": 0.01
+}
+},
+"natural_daylight": {
+"hdri": {
+"reading_room": 0.5,
+"paul_lobe_haus": 0.26,
+"modern_bathroom": 0.12,
+"bush_restaurant": 0.06,
+"brown_photostudio_02": 0.03,
+"poly_haven_studio": 0.02,
+"lebombo": 0.01
+}
+},
+"statement_pendant_fixtures": {
+"hdri": {
+"ballroom": 0.52,
+"sculpture_exhibition": 0.21,
+"st_fagans_interior": 0.06,
+"anniversary_lounge": 0.05,
+"lythwood_lounge": 0.05,
+"comfy_cafe": 0.03,
+"wooden_lounge": 0.02,
+"royal_esplanade": 0.02,
+"aft_lounge": 0.01,
+"bush_restaurant": 0.01,
+"leadenhall_market": 0.01
+}
+},
+"wall_sconce_lighting": {
+"hdri": {
+"wooden_lounge": 0.27,
+"comfy_cafe": 0.27,
+"lythwood_lounge": 0.23,
+"lebombo": 0.07,
+"fireplace": 0.04,
+"anniversary_lounge": 0.03,
+"hotel_room": 0.01,
+"lythwood_room": 0.01,
+"pine_attic": 0.01,
+"kiara_interior": 0.01,
+"en_suite": 0.01,
+"sculpture_exhibition": 0.01,
+"st_fagans_interior": 0.01,
+"metro_noord": 0.01,
+"ballroom": 0.01
+}
+},
+"vintage_edison_bulbs": {
+"hdri": {
+"comfy_cafe": 0.31,
+"wooden_lounge": 0.23,
+"fireplace": 0.21,
+"lythwood_lounge": 0.17,
+"anniversary_lounge": 0.05,
+"ballroom": 0.03
+}
+}
+},
+"flooring_type": {
+"luxury_vinyl_plank": {
+"surface": {
+"acg:WoodFloor039": 0.55,
+"acg:WoodFloor051": 0.25,
+"acg:WoodFloor007": 0.1,
+"acg:WoodFloor010": 0.05,
+"acg:WoodFloor044": 0.02,
+"acg:WoodFloor040": 0.01,
+"acg:WoodFloor036": 0.01,
+"acg:WoodFloor015": 0.01
+}
+},
+"commercial_carpet_tile": {
+"surface": {
+"acg:Carpet001": 0.42,
+"acg:Carpet004": 0.36,
+"acg:Carpet003": 0.19,
+"acg:Carpet014": 0.01,
+"acg:Carpet006": 0.01,
+"acg:Carpet008": 0.01
+}
+},
+"polished_concrete": {
+"surface": {
+"acg:Concrete030": 0.46,
+"acg:Concrete042A": 0.44,
+"acg:Concrete016": 0.08,
+"acg:Concrete034": 0.01,
+"acg:Concrete008": 0.01
+}
+},
+"terrazzo": {
+"surface": {
+"acg:Terrazzo013": 0.42,
+"acg:Terrazzo001": 0.34,
+"acg:Terrazzo018": 0.14,
+"acg:Terrazzo003": 0.04,
+"acg:Terrazzo005": 0.03,
+"acg:Terrazzo004": 0.03
+}
+},
+"ceramic_large_format": {
+"surface": {
+"acg:Tiles107": 0.26,
+"acg:Tiles076": 0.17,
+"acg:Tiles001": 0.14,
+"acg:Porcelain001": 0.11,
+"acg:Tiles081": 0.07,
+"acg:Tiles105": 0.05,
+"acg:Tiles002": 0.04,
+"acg:Tiles074": 0.02,
+"acg:Tiles052": 0.02,
+"acg:Porcelain003": 0.02,
+"acg:Tiles040": 0.01,
+"acg:Tiles036": 0.01,
+"acg:Tiles075": 0.01,
+"acg:Tiles043": 0.01,
+"acg:Tiles012": 0.01,
+"acg:Tiles079": 0.01,
+"acg:Tiles049": 0.01,
+"acg:Tiles133A": 0.01,
+"acg:Porcelain002": 0.01
+}
+},
+"herringbone_hardwood": {
+"surface": {
+"acg:WoodFloor034": 0.7,
+"acg:WoodFloor036": 0.07,
+"acg:WoodFloor037": 0.07,
+"acg:WoodFloor015": 0.07,
+"acg:WoodFloor014": 0.04,
+"acg:WoodFloor035": 0.03,
+"acg:WoodFloor016": 0.02
+}
+}
+}
+}
+},
+"global": {
+"wood_light": {
+"acg:Wood050": 0.81,
+"acg:Wood048": 0.11,
+"acg:Wood021": 0.06,
+"acg:Wood049": 0.02
+},
+"wood_mid": {
+"acg:Wood049": 1.0
+},
+"wood_dark": {
+"acg:Wood051": 0.85,
+"acg:Wood028": 0.06,
+"acg:Wood026": 0.04,
+"acg:Wood027": 0.03,
+"acg:Wood067": 0.02
+},
+"uph_linen": {
+"acg:Fabric019": 0.34,
+"acg:Leather012": 0.31,
+"acg:Fabric025": 0.17,
+"acg:Fabric008": 0.11,
+"acg:Fabric040": 0.04,
+"acg:Fabric036": 0.01,
+"acg:Fabric048": 0.01,
+"acg:Fabric035": 0.01
+},
+"uph_cotton": {
+"acg:Fabric019": 0.24,
+"acg:Fabric060": 0.21,
+"acg:Fabric036": 0.19,
+"acg:Fabric008": 0.13,
+"acg:Fabric048": 0.07,
+"acg:Fabric077": 0.04,
+"acg:Fabric041": 0.03,
+"acg:Fabric030": 0.02,
+"acg:Fabric066": 0.01,
+"acg:Fabric062": 0.01,
+"acg:Fabric032": 0.01,
+"acg:Fabric040": 0.01,
+"acg:Fabric035": 0.01,
+"acg:Leather012": 0.01
+},
+"uph_velvet": {
+"acg:Fabric034": 0.24,
+"acg:Fabric041": 0.14,
+"acg:Fabric039": 0.11,
+"acg:Fabric030": 0.06,
+"acg:Fabric036": 0.06,
+"acg:Fabric004": 0.06,
+"acg:Fabric040": 0.05,
+"acg:Fabric016": 0.04,
+"acg:Fabric023": 0.03,
+"acg:Fabric035": 0.03,
+"acg:Leather011": 0.03,
+"acg:Fabric019": 0.02,
+"acg:Fabric032": 0.02,
+"acg:Fabric008": 0.02,
+"acg:Fabric061": 0.01,
+"acg:Fabric022": 0.01,
+"acg:Fabric048": 0.01,
+"acg:Fabric018": 0.01,
+"acg:Fabric031": 0.01,
+"acg:Fabric025": 0.01,
+"acg:Leather037": 0.01,
+"acg:Leather026": 0.01,
+"acg:Leather012": 0.01
+},
+"uph_leather": {
+"acg:Leather034C": 0.46,
+"acg:Leather030": 0.17,
+"acg:Leather028": 0.11,
+"acg:Leather037": 0.09,
+"acg:Leather026": 0.08,
+"acg:Leather027": 0.04,
+"acg:Fabric030": 0.01,
+"acg:Fabric062": 0.01,
+"acg:Fabric031": 0.01,
+"acg:Fabric040": 0.01,
+"acg:Leather008": 0.01
+},
+"uph_plastic": {
+"acg:Fabric041": 0.31,
+"acg:Fabric036": 0.25,
+"acg:Fabric060": 0.19,
+"acg:Fabric040": 0.11,
+"acg:Fabric039": 0.09,
+"acg:Fabric035": 0.03,
+"acg:Fabric030": 0.01,
+"acg:Leather011": 0.01
+},
+"uph_felt": {
+"acg:Fabric034": 0.97,
+"acg:Fabric031": 0.02,
+"acg:Fabric019": 0.01
+},
+"steel": {
+"acg:Metal009": 0.79,
+"acg:Metal011": 0.14,
+"acg:Metal032": 0.07
+},
+"fx_chandelier": {
+"2a46291356fd432292223852da25c071": 1.0
+},
+"fx_pendant_big": {
+"2a46291356fd432292223852da25c071": 0.8,
+"18f1e10f15bc4930856286a40714bc71": 0.07,
+"a3a91a5c8c3b497292dcda5e6efa7e36": 0.07,
+"da68b79124324bc29b263f06416b0fef": 0.04,
+"0553f94d5f6b4556b97aa88e59b39070": 0.01
+},
+"fx_pendant": {
+"18f1e10f15bc4930856286a40714bc71": 0.47,
+"014e13eb478442e3b99708907d676819": 0.17,
+"bae2e5cae1a24655a9223c1a82d7921f": 0.13,
+"0cdcff7b7d92456abe7ae119b7d777c0": 0.07,
+"e0d266b235214965b51002e299c41b03": 0.06,
+"da68b79124324bc29b263f06416b0fef": 0.02,
+"0262da2c05c040b7aa5fdb51d0d63172": 0.01,
+"0553f94d5f6b4556b97aa88e59b39070": 0.01,
+"07c9dd415d044381a366198241cb0471": 0.01,
+"1177e55fd250431c8a19dd403366c0ae": 0.01,
+"1f6ff06cee43413ea711a8ee8d8dc33d": 0.01,
+"64b35e63e4524e4eb1efe1830e80906b": 0.01,
+"1add9aa5e561441ab1a7930f7515809a": 0.01,
+"37425196d63b46d5966c4b817c6f8d8b": 0.01
+},
+"fx_playful": {
+"07c9dd415d044381a366198241cb0471": 0.22,
+"da68b79124324bc29b263f06416b0fef": 0.15,
+"37425196d63b46d5966c4b817c6f8d8b": 0.11,
+"529a20a1cda045c89a1882fc529c8353": 0.1,
+"014e13eb478442e3b99708907d676819": 0.1,
+"0553f94d5f6b4556b97aa88e59b39070": 0.07,
+"2a46291356fd432292223852da25c071": 0.06,
+"003e5e87df9c4d66bbcdb178a4155b04": 0.05,
+"00bec801bdeb4e158abf00abc48f715f": 0.03,
+"1177e55fd250431c8a19dd403366c0ae": 0.02,
+"1add9aa5e561441ab1a7930f7515809a": 0.02,
+"0262da2c05c040b7aa5fdb51d0d63172": 0.01,
+"0d9a4be455a3454786ed92c63d5d4085": 0.01,
+"18f1e10f15bc4930856286a40714bc71": 0.01,
+"1d1259b709ef43af86a977b24a8a4739": 0.01,
+"1f6ff06cee43413ea711a8ee8d8dc33d": 0.01,
+"e03a1a714528414f93e8b55acc944427": 0.01,
+"e0d266b235214965b51002e299c41b03": 0.01
+},
+"fx_sconce": {
+"e197e929275e4f4e9574b9ced4c921a7": 0.42,
+"088a66f7191e438f8c01a87444fba640": 0.22,
+"083866f469a247a5947068a4392ec3de": 0.21,
+"91913b6a62904a508d800e53878dea56": 0.04,
+"b328d496534044bf8208ff7b27db3134": 0.03,
+"c18051b4de53491d82c1bca362b0f1c6": 0.03,
+"07a13b667a4d490a9493c90f2efd5f5a": 0.02,
+"399c1cea1421448ea26f7a7897c3460d": 0.02,
+"af956b1b26504d6a91f6b6d2444e2236": 0.01
+},
+"fx_floor_lamp": {
+"083c9408b89949d8b201e8a1bb6ce41c": 0.28,
+"11d6152636904598a04b23ff36fb7aa3": 0.26,
+"05a29f6467034451997570860aa296c4": 0.17,
+"d29b237e5b9c41c6be293378dacabef5": 0.06,
+"a531156cab3e4d86a0385ffc0c0adab6": 0.04,
+"d53b49d528a64d7d958a0cea0db534a2": 0.04,
+"aea464310259449a8763003672c33a94": 0.04,
+"02a83091defd404ab742308f9ee93e14": 0.02,
+"2e4e6894193d43e698166ca9c0f66052": 0.02,
+"55f424ba36014bc0822e45bb1b5a8d44": 0.02,
+"5a88798f1d3744cea9c873be4e23a182": 0.02,
+"81b8cbb001a447f8bd85352bb0184155": 0.01,
+"f9cc78eb103b4d84a3ab6a0ca9db0c7f": 0.01,
+"0513301eb812482e813a1d5323dd7048": 0.01
+},
+"fx_table_lamp": {
+"ac2c7954beba43f4b1bd2b64d11ad16b": 0.46,
+"3f0e63a48d2b4063b9a67dd041426357": 0.16,
+"83d3e55ab93d4ba5b25af5ccdbafe2e5": 0.05,
+"867f1a57d8864a68be9456d41135c7ce": 0.04,
+"97fdb1264e6f4e9a9ea6fb1f97274c23": 0.04,
+"a0a9d9abd05044b982bd93884b189ed3": 0.04,
+"ef272b3001574c62846750f11ac8ac59": 0.04,
+"0c9676c8c0d949118a3c5ae18eca7cfb": 0.03,
+"0ec4ea7401f74d1194f75c9dcc5f42d0": 0.03,
+"1316b78aedca42b9819727e5063cc313": 0.03,
+"13f400024b614c489caa9c1119c7d967": 0.01,
+"3d52efffc825495aa14d7d4abc21cf9c": 0.01,
+"4172213a4e1e4f68be3b1fd1bb64da20": 0.01,
+"59caa390eda24394bd58156da32e4ef4": 0.01,
+"62aec212989c40fb8a516eb3d2fcdb1a": 0.01,
+"9935269a4988477a924622eedc8e7991": 0.01,
+"f4a50b61cf154b01a184c117a27ec348": 0.01
+},
+"fx_desk_lamp": {
+"305f482f30114fbc8649b4971e5b19ed": 0.43,
+"0a46feae77af42c3b37c149b11d35c6a": 0.27,
+"e0058d59ac714df898d10ff56198a117": 0.16,
+"54ebcd6c140e400199cb5c2f9755a260": 0.04,
+"cdc0258c5dcc4443adad37d5227b7803": 0.04,
+"015e95540590411ba1a60fb2506d981c": 0.03,
+"294ec43202534b2fb3d88ae69a1e32cb": 0.02,
+"9333683940fb41d9bee2b8103d48eced": 0.01
+}
+},
+"log": {
+"requests": 233,
+"meter": {
+"requests": 233,
+"hits": 0,
+"misses": 233,
+"questions": 301,
+"input_tokens": 385219,
+"billed_tokens": 385219,
+"latency_s": 53.5716,
+"by_tag": {
+"ps2.realizer.table": {
+"requests": 233,
+"hits": 0,
+"misses": 233,
+"questions": 301,
+"input_tokens": 385219,
+"billed_tokens": 385219,
+"latency_s": 53.5716
+}
+}
+},
+"seconds": 54.1
+}
+}

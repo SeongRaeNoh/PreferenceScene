@@ -1,0 +1,202 @@
+{
+ "instance_id": "library_g4_p2",
+ "room_type": "library",
+ "split": "test",
+ "profile_id": "library_g4",
+ "query": "I want a library that can feel intimate at night but still polished enough for company. Something with striking pattern, reflective surfaces, and seating grouped for conversation would work beautifully.",
+ "persona": {
+  "name": "Mateo Rinaldi",
+  "age": 46,
+  "occupation": "Concert producer",
+  "lifestyle": "He works irregular hours, hosts friends after performances, and keeps a stack of design magazines beside his bed. His apartment is polished but comfortable, with a strong sense of order behind the scenes. He likes rooms that can shift from a quiet reading spot to a place for conversation without losing elegance.",
+  "personality_traits": [
+   "elegant",
+   "adaptable",
+   "outgoing"
+  ],
+  "living_situation": "He shares a renovated apartment with his husband and uses the second bedroom as a quiet retreat.",
+  "desires": [
+   "He wants a room that feels intimate, polished, and slightly dramatic after dark.",
+   "He likes striking wall patterns, reflective flooring, and seating grouped for conversation instead of isolated pieces.",
+   "He prefers a room that makes books and art feel part of one composed scene."
+  ],
+  "dislikes": [
+   "He dislikes rough, unfinished surfaces that make a room feel accidental.",
+   "He avoids rooms that are too sparse to feel inviting in the evening.",
+   "He is not drawn to cluttered walls, awkward layouts, or anything that breaks the sense of balance."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Art Deco",
+  "wall_color": "Blush Pink",
+  "feature_wall": "Patterned Wallpaper",
+  "flooring_type": "Marble Checkerboard",
+  "upholstery": "Emerald Velvet",
+  "shelving_configuration": "Freestanding Bookcases",
+  "seating_arrangement": "Reading Circle",
+  "workspace_integration": "No Desk",
+  "lighting_scheme": "Hidden Cove Glow",
+  "decor_theme": "Abstract Paintings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a room that can move from reading to conversation without losing elegance: black lacquered furniture with curved lines and shiny brass trim, pale soft pink walls, and a back wall covered in bold repeating patterned wallpaper. The floor should be black and white marble squares, and the seats should be deep green velvet with a soft sheen. I like several separate bookcases of different heights standing apart along the walls, with armchairs grouped around a low table in the middle. I do not want a desk or work table. In the evening, I want soft light from hidden strips along the tops of the walls, dark windows, and large abstract canvases on the walls.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4",
+   "v4_write_library_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_library_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Art Deco",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 1.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Patterned Wallpaper",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 1.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 0.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Marble Checkerboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 0.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 0.0,
+      "Marble Checkerboard": 1.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Emerald Velvet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 1.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Freestanding Bookcases",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 0.0,
+      "Freestanding Bookcases": 1.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Reading Circle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 1.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 0.0,
+      "Reading Corner": 0.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "No Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 0.0,
+      "Long Shared Table": 0.0,
+      "Study Carrels": 0.0,
+      "No Desk": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Lit Bookshelves": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 0.0,
+      "Indoor Plants": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 1.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2575
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Mateo likes polished rooms that feel intimate and slightly dramatic in the evening, with strong visual composition and seating arranged for conversation. The Art Deco symmetry, reflective flooring, darkened windows, and grouped armchairs suit his elegant, social temperament.",
+  "persona_index": 7,
+  "call": "v4_assign_library_c2"
+ }
+}

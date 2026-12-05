@@ -1,0 +1,543 @@
+{
+ "instance_id": "children_room_g8_p2",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g8",
+ "query": "I’d love the side wall covered in big coloured polka dots and the walls painted bright sunny yellow. Please make the floor soft carpet, keep the bed low to the floor, add the big toy chest, and use the bright red, yellow, and blue furniture, with bold patterned curtains at the window too. A few framed prints on the walls would be great as well, so the room feels cheerful and ready for play.",
+ "persona": {
+  "name": "Jorge Mendes",
+  "age": 46,
+  "occupation": "Toy designer",
+  "lifestyle": "He spends his workdays thinking about shapes, colors, and what makes children curious. At home he is the kind of parent who turns cardboard boxes into forts, so he enjoys spaces that feel playful and spirited.",
+  "personality_traits": [
+   "inventive",
+   "cheerful",
+   "hands-on"
+  ],
+  "living_situation": "He lives with his spouse and two children in a terrace house with a narrow upstairs room to convert.",
+  "desires": [
+   "I want the room to feel energetic and artful, with bright colour and a playful wall pattern. A mattress on a very low frame, a large toy chest at the foot of the bed, and a practical spot for drawing and building would make it feel lively but still usable. Bright red, yellow, and blue furniture, along with a few framed pieces on the walls, would keep it spirited without becoming fragile."
+  ],
+  "dislikes": [
+   "I dislike timid rooms that feel unfinished or overcontrolled. I also don’t like anything so fragile that children have to tiptoe around it. A room without spark or movement would be boring to me."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Polka Dots",
+  "wall_color": "Sunny Yellow",
+  "flooring_type": "Wall-to-Wall Carpet",
+  "bed_type": "Low Floor Bed",
+  "furniture_finish": "Bright Primary Colours",
+  "storage_solution": "Toy Chest",
+  "activity_zone": "Art & Craft Corner",
+  "lighting_scheme": "Playful Pendant",
+  "window_treatment": "Patterned Curtains",
+  "decor_theme": "Framed Prints"
+ },
+ "revealed_attributes": [
+  "flooring_type",
+  "bed_type",
+  "furniture_finish",
+  "storage_solution",
+  "window_treatment"
+ ],
+ "taste_narrative": "I like a playful room that feels bold, spirited, and ready for make-believe. I want the long side wall covered in large coloured spots, the other walls in a vivid yellow that feels sunny and bright, and soft carpet across the whole floor. A mattress on a very low frame just above the floor would keep it relaxed, while furniture painted in red, yellow, and blue would add plenty of energy. I’d put a large chest with a lift-up lid at the foot of the bed, an easel and a small table for art supplies, a large colourful pendant lamp hanging low, bold printed curtains, and several pictures in frames on the walls.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6",
+   "v4_write_children_room_c7",
+   "v4_write_children_room_c8"
+  ],
+  "revisions": 3
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "storage_solution",
+    "value": "Toy Chest",
+    "match": "toy chest"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "feature_wall",
+    "value": "Polka Dots",
+    "match": "polka dots"
+   },
+   {
+    "attribute": "wall_color",
+    "value": "Sunny Yellow",
+    "match": "sunny yellow"
+   },
+   {
+    "attribute": "storage_solution",
+    "value": "Toy Chest",
+    "match": "toy chest"
+   },
+   {
+    "attribute": "window_treatment",
+    "value": "Patterned Curtains",
+    "match": "patterned curtains"
+   },
+   {
+    "attribute": "decor_theme",
+    "value": "Framed Prints",
+    "match": "framed prints"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 114,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 3,
+   "results": {
+    "feature_wall": {
+     "pred": "Polka Dots",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 1.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sunny Yellow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 1.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 1.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 1.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 1.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 1.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 1.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Prints",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 1.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2351
+  },
+  "stated_jev": {
+   "version": 3,
+   "results": {
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1658
+  },
+  "narrative_qwen": {
+   "version": 3,
+   "results": {
+    "feature_wall": {
+     "pred": "Polka Dots",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Sunny Yellow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Framed Prints",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "985af1c574f7f1f0",
+   "answer": {
+    "feature_wall": "Polka Dots",
+    "wall_color": "Sunny Yellow",
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Low Floor Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Art & Craft Corner",
+    "lighting_scheme": "Playful Pendant",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Framed Prints"
+   },
+   "prompt_tokens": 1502,
+   "completion_tokens": 114
+  },
+  "stated_qwen": {
+   "version": 3,
+   "results": {
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "78cf5fe61d25767f",
+   "answer": {
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Low Floor Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Toy Chest",
+    "window_treatment": "Patterned Curtains"
+   },
+   "prompt_tokens": 1137,
+   "completion_tokens": 60
+  },
+  "narrative_glm": {
+   "version": 3,
+   "results": {
+    "feature_wall": {
+     "pred": "Polka Dots",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Sunny Yellow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Framed Prints",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "985af1c574f7f1f0",
+   "answer": {
+    "feature_wall": "Polka Dots",
+    "wall_color": "Sunny Yellow",
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Low Floor Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Art & Craft Corner",
+    "lighting_scheme": "Playful Pendant",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Framed Prints"
+   },
+   "prompt_tokens": 1440,
+   "completion_tokens": 113
+  },
+  "stated_glm": {
+   "version": 3,
+   "results": {
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Low Floor Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "78cf5fe61d25767f",
+   "answer": {
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Low Floor Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Toy Chest",
+    "window_treatment": "Patterned Curtains"
+   },
+   "prompt_tokens": 1085,
+   "completion_tokens": 59
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 6,
+   "narrative_words": 114,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Jorge enjoys spaces that are imaginative, colorful, and unapologetically cheerful. g8 suits his toy-designer mindset with its graphic polka dots, art corner, framed prints, and lively palette that still feels structured enough for kids.",
+  "persona_index": 15,
+  "call": "v4_assign_children_room_c2"
+ }
+}

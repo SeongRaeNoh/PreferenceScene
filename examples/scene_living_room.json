@@ -1,0 +1,3021 @@
+{
+ "format": "r2u-scene/0",
+ "quality": "final",
+ "room": {
+  "room_type": "living",
+  "polygon": [
+   [
+    0,
+    0
+   ],
+   [
+    6.2,
+    0
+   ],
+   [
+    6.2,
+    5.0
+   ],
+   [
+    0,
+    5.0
+   ]
+  ],
+  "height": 2.8,
+  "doors": [
+   {
+    "wall": 0,
+    "offset": 5.0,
+    "width": 0.9,
+    "height": 2.1,
+    "swing": "none"
+   }
+  ],
+  "windows": [
+   {
+    "wall": 3,
+    "offset": 1.6,
+    "width": 1.9,
+    "sill": 0.6,
+    "height": 1.7
+   },
+   {
+    "wall": 2,
+    "offset": 0.6,
+    "width": 1.4,
+    "sill": 0.9,
+    "height": 1.4
+   }
+  ],
+  "wall": {
+   "material": "acg:ps2paint_f9f6f2"
+  },
+  "floor": {
+   "material": "acg:Planks001"
+  },
+  "rug": null
+ },
+ "objects": [
+  {
+   "id": "accent_1",
+   "asset": "ps2:c9424cfc724d1b47bf98",
+   "type": "wall_panel",
+   "x": 5.9,
+   "y": 4.993,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    0.596,
+    0.012,
+    2.793
+   ],
+   "proc": {
+    "parts": [
+     {
+      "p": "box",
+      "c": [
+       0.0,
+       0.0,
+       1.3965
+      ],
+      "s": [
+       0.596,
+       0.012,
+       2.793
+      ],
+      "rz": 0.0,
+      "m": "s"
+     }
+    ],
+    "mats": {
+     "s": {
+      "rgb": [
+       0.9412,
+       1.0,
+       1.0
+      ],
+      "rough": 0.9
+     }
+    },
+    "bv": 9
+   },
+   "placement": "wall_mounted",
+   "layer": "skin"
+  },
+  {
+   "id": "accent_2",
+   "asset": "ps2:51be0671496bd428e0fd",
+   "type": "wall_panel",
+   "x": 4.9,
+   "y": 4.993,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    1.396,
+    0.012,
+    0.898
+   ],
+   "proc": {
+    "parts": [
+     {
+      "p": "box",
+      "c": [
+       0.0,
+       0.0,
+       0.449
+      ],
+      "s": [
+       1.396,
+       0.012,
+       0.898
+      ],
+      "rz": 0.0,
+      "m": "s"
+     }
+    ],
+    "mats": {
+     "s": {
+      "rgb": [
+       0.9412,
+       1.0,
+       1.0
+      ],
+      "rough": 0.9
+     }
+    },
+    "bv": 9
+   },
+   "placement": "wall_mounted",
+   "layer": "skin"
+  },
+  {
+   "id": "accent_3",
+   "asset": "ps2:121a42becf76b24b001b",
+   "type": "wall_panel",
+   "x": 4.9,
+   "y": 4.993,
+   "z": 2.3,
+   "yaw": 0.0,
+   "size": [
+    1.396,
+    0.012,
+    0.493
+   ],
+   "proc": {
+    "parts": [
+     {
+      "p": "box",
+      "c": [
+       0.0,
+       0.0,
+       0.2465
+      ],
+      "s": [
+       1.396,
+       0.012,
+       0.493
+      ],
+      "rz": 0.0,
+      "m": "s"
+     }
+    ],
+    "mats": {
+     "s": {
+      "rgb": [
+       0.9412,
+       1.0,
+       1.0
+      ],
+      "rough": 0.9
+     }
+    },
+    "bv": 9
+   },
+   "placement": "wall_mounted",
+   "layer": "skin"
+  },
+  {
+   "id": "accent_4",
+   "asset": "ps2:a2872af1408ec04c81dc",
+   "type": "wall_panel",
+   "x": 2.1,
+   "y": 4.993,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    4.196,
+    0.012,
+    2.793
+   ],
+   "proc": {
+    "parts": [
+     {
+      "p": "box",
+      "c": [
+       0.0,
+       0.0,
+       1.3965
+      ],
+      "s": [
+       4.196,
+       0.012,
+       2.793
+      ],
+      "rz": 0.0,
+      "m": "s"
+     }
+    ],
+    "mats": {
+     "s": {
+      "rgb": [
+       0.9412,
+       1.0,
+       1.0
+      ],
+      "rough": 0.9
+     }
+    },
+    "bv": 9
+   },
+   "placement": "wall_mounted",
+   "layer": "skin"
+  },
+  {
+   "id": "window_cover_1",
+   "asset": "ps2:4f2843007f727b7f4bdb",
+   "type": "curtain",
+   "x": 0.09,
+   "y": 2.45,
+   "z": 0.02,
+   "yaw": 1.5708,
+   "size": [
+    2.4199,
+    0.06,
+    2.4
+   ],
+   "proc": {
+    "parts": [
+     {
+      "p": "box",
+      "c": [
+       -1.1758,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -1.1075,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -1.0392,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.9708,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.9025,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.8342,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.7658,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.6975,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.6292,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.5608,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.4925,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.4242,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.3558,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.2875,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.2192,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.1508,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.0825,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.0142,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.0142,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.0825,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.1508,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.2192,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.2875,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.3558,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.4242,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.4925,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.5608,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.6292,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.6975,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.7658,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.8342,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.9025,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.9708,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       1.0392,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       1.1075,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       1.1758,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.0683,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     }
+    ],
+    "mats": {
+     "fabric": {
+      "rgb": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "rough": 0.95,
+      "trans": 0.65
+     }
+    },
+    "bv": 9
+   },
+   "ko_ok": true
+  },
+  {
+   "id": "window_cover_2",
+   "asset": "ps2:745ab16dfd75dcfd1d73",
+   "type": "curtain",
+   "x": 4.9,
+   "y": 4.91,
+   "z": 0.02,
+   "yaw": 0.0,
+   "size": [
+    1.92,
+    0.06,
+    2.4
+   ],
+   "proc": {
+    "parts": [
+     {
+      "p": "box",
+      "c": [
+       -0.925,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.855,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.785,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.715,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.645,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.575,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.505,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.435,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.365,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.295,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.225,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.155,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.085,
+       -0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       -0.015,
+       0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.015,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.085,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.155,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.225,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.295,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.365,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.435,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.505,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.575,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.645,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.715,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.785,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.855,
+       -0.0175,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     },
+     {
+      "p": "box",
+      "c": [
+       0.925,
+       0.0075,
+       1.2
+      ],
+      "s": [
+       0.07,
+       0.025,
+       2.4
+      ],
+      "rz": 0.0,
+      "m": "fabric"
+     }
+    ],
+    "mats": {
+     "fabric": {
+      "rgb": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "rough": 0.95,
+      "trans": 0.65
+     }
+    },
+    "bv": 9
+   },
+   "ko_ok": true
+  },
+  {
+   "id": "coffee_table_1",
+   "asset": "ps2:a631f3569218c00d7869",
+   "type": "coffee_table",
+   "x": 3.1,
+   "y": 2.5,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    1.1762,
+    0.4622,
+    0.5855
+   ],
+   "proc": {
+    "gen": "tables",
+    "gv": 1,
+    "params": {
+     "top_shape": "rect",
+     "base": "four_legs",
+     "top_material": "wood",
+     "top_thickness": "thin",
+     "shelf": "none",
+     "upstand": "none",
+     "wood_tone": "bleached",
+     "metal_finish": "matte_black",
+     "ornament": "simple",
+     "edge": "soft"
+    },
+    "dims": [
+     1.1762,
+     0.4622,
+     0.5855
+    ],
+    "seed": 0,
+    "mats": {
+     "leg": {
+      "acg": "acg:Wood066",
+      "tile": [
+       1.2,
+       1.2
+      ],
+      "tint": [
+       0.0592,
+       0.4023,
+       1.5
+      ]
+     },
+     "top": {
+      "acg": "acg:Wood066",
+      "tile": [
+       1.2,
+       1.2
+      ],
+      "tint": [
+       0.0592,
+       0.4023,
+       1.5
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sofa_1",
+   "asset": "ps2:1492e9280a1ece3887e2",
+   "type": "sofa",
+   "x": 2.0106,
+   "y": 3.5949,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    2.0789,
+    0.8277,
+    0.7791
+   ],
+   "proc": {
+    "gen": "seating",
+    "gv": 2,
+    "params": {
+     "arm_style": "sloped",
+     "back_style": "tight",
+     "back_height": "medium",
+     "seat_cushions": "three",
+     "base": "legs",
+     "pillows": "two",
+     "frame_style": "wood_tapered",
+     "piece": "sofa",
+     "wood_tone": "bleached",
+     "metal_finish": "matte_black",
+     "ornament": "simple",
+     "edge": "soft",
+     "accent_textile": "mixed"
+    },
+    "dims": [
+     2.0789,
+     0.8277,
+     0.7791
+    ],
+    "seed": 0,
+    "mats": {
+     "leg": {
+      "acg": "acg:Wood049",
+      "tile": [
+       1.2,
+       1.2
+      ],
+      "tint": [
+       0.0407,
+       0.6052,
+       1.5
+      ]
+     },
+     "pillow": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.9883,
+       0.9531,
+       0.8697
+      ]
+     },
+     "piping": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.5294,
+       0.5106,
+       0.4659
+      ]
+     },
+     "uph": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.8824,
+       0.851,
+       0.7765
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sofa_2",
+   "asset": "ps2:1492e9280a1ece3887e2",
+   "type": "sofa",
+   "x": 4.1895,
+   "y": 3.5949,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    2.0789,
+    0.8277,
+    0.7791
+   ],
+   "proc": {
+    "gen": "seating",
+    "gv": 2,
+    "params": {
+     "arm_style": "sloped",
+     "back_style": "tight",
+     "back_height": "medium",
+     "seat_cushions": "three",
+     "base": "legs",
+     "pillows": "two",
+     "frame_style": "wood_tapered",
+     "piece": "sofa",
+     "wood_tone": "bleached",
+     "metal_finish": "matte_black",
+     "ornament": "simple",
+     "edge": "soft",
+     "accent_textile": "mixed"
+    },
+    "dims": [
+     2.0789,
+     0.8277,
+     0.7791
+    ],
+    "seed": 0,
+    "mats": {
+     "leg": {
+      "acg": "acg:Wood049",
+      "tile": [
+       1.2,
+       1.2
+      ],
+      "tint": [
+       0.0407,
+       0.6052,
+       1.5
+      ]
+     },
+     "pillow": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.9883,
+       0.9531,
+       0.8697
+      ]
+     },
+     "piping": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.5294,
+       0.5106,
+       0.4659
+      ]
+     },
+     "uph": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.8824,
+       0.851,
+       0.7765
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "sofa_3",
+   "asset": "ps2:1492e9280a1ece3887e2",
+   "type": "sofa",
+   "x": 3.1,
+   "y": 1.405,
+   "z": 0.0,
+   "yaw": 3.14159,
+   "size": [
+    2.0789,
+    0.8277,
+    0.7791
+   ],
+   "proc": {
+    "gen": "seating",
+    "gv": 2,
+    "params": {
+     "arm_style": "sloped",
+     "back_style": "tight",
+     "back_height": "medium",
+     "seat_cushions": "three",
+     "base": "legs",
+     "pillows": "two",
+     "frame_style": "wood_tapered",
+     "piece": "sofa",
+     "wood_tone": "bleached",
+     "metal_finish": "matte_black",
+     "ornament": "simple",
+     "edge": "soft",
+     "accent_textile": "mixed"
+    },
+    "dims": [
+     2.0789,
+     0.8277,
+     0.7791
+    ],
+    "seed": 0,
+    "mats": {
+     "leg": {
+      "acg": "acg:Wood049",
+      "tile": [
+       1.2,
+       1.2
+      ],
+      "tint": [
+       0.0407,
+       0.6052,
+       1.5
+      ]
+     },
+     "pillow": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.9883,
+       0.9531,
+       0.8697
+      ]
+     },
+     "piping": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.5294,
+       0.5106,
+       0.4659
+      ]
+     },
+     "uph": {
+      "acg": "acg:Fabric035",
+      "tile": [
+       0.5,
+       0.5
+      ],
+      "rough": 0.85,
+      "mul": [
+       0.8824,
+       0.851,
+       0.7765
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "side_table_1",
+   "asset": "ps2:f595b1dc03586634fc66",
+   "type": "side_table",
+   "x": 3.1,
+   "y": 4.7116,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    0.6319,
+    0.4968,
+    0.75
+   ],
+   "proc": {
+    "gen": "tables",
+    "gv": 1,
+    "params": {
+     "top_shape": "rect",
+     "base": "four_legs",
+     "top_material": "wood",
+     "top_thickness": "thin",
+     "shelf": "none",
+     "upstand": "none",
+     "wood_tone": "bleached",
+     "metal_finish": "matte_black",
+     "ornament": "simple",
+     "edge": "soft"
+    },
+    "dims": [
+     0.6319,
+     0.4968,
+     0.75
+    ],
+    "seed": 0,
+    "mats": {
+     "leg": {
+      "acg": "acg:Wood066",
+      "tile": [
+       1.2,
+       1.2
+      ],
+      "tint": [
+       0.0592,
+       0.4023,
+       1.5
+      ]
+     },
+     "top": {
+      "acg": "acg:Wood066",
+      "tile": [
+       1.2,
+       1.2
+      ],
+      "tint": [
+       0.0592,
+       0.4023,
+       1.5
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "painting_1",
+   "asset": "d7b8d5711daf4794b946f349d822cd83",
+   "type": "painting",
+   "x": 3.1,
+   "y": 4.963,
+   "z": 1.1545,
+   "yaw": 0.0,
+   "size": [
+    0.544,
+    0.054,
+    0.591
+   ],
+   "placement": "wall_mounted"
+  },
+  {
+   "id": "painting_2",
+   "asset": "0a9d41c4b68148a29c87899bae529c2f",
+   "type": "painting",
+   "x": 3.8,
+   "y": 4.9748,
+   "z": 1.3321,
+   "yaw": 0.0,
+   "size": [
+    0.1763,
+    0.0305,
+    0.2357
+   ],
+   "placement": "wall_mounted"
+  },
+  {
+   "id": "floor_lamp_1",
+   "asset": "d29b237e5b9c41c6be293378dacabef5",
+   "type": "floor_lamp",
+   "x": 0.42,
+   "y": 4.58,
+   "z": 0.0,
+   "yaw": 0.0,
+   "size": [
+    0.3774,
+    0.3774,
+    1.6397
+   ]
+  },
+  {
+   "id": "lamp_bulb_1",
+   "asset": "ps2:fc08c6fdb53da45251b8",
+   "type": "lamp_bulb",
+   "x": 0.42,
+   "y": 4.58,
+   "z": 1.2246,
+   "yaw": 0.0,
+   "size": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "proc": {
+    "parts": [
+     {
+      "p": "sph",
+      "c": [
+       0.0,
+       0.0,
+       0.05
+      ],
+      "r": 0.05,
+      "sc": [
+       1,
+       1,
+       1
+      ],
+      "m": "e"
+     }
+    ],
+    "mats": {
+     "e": {
+      "rgb": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "emit": 20.0,
+      "emit_rgb": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "rough": 0.5
+     }
+    },
+    "bv": 9
+   }
+  }
+ ],
+ "lighting": {
+  "ceiling_cct_K": 3950,
+  "ceiling_W": 200,
+  "lamps_on": true,
+  "window_W": 0,
+  "window_cct_K": 3500,
+  "hdri": "ph:reading_room",
+  "hdri_strength": 0.12
+ },
+ "post": {
+  "lamp_cct_K": 3000,
+  "lamp_scale": 2.0,
+  "backdrop_rgb": [
+   6.0,
+   6.0,
+   6.0
+  ]
+ },
+ "views": [
+  "cutaway",
+  "eye_A"
+ ],
+ "meta": {
+  "scene_id": "living_room_d75b458ec538ded2",
+  "room_type": "living_room",
+  "plan": {
+   "furniture_style": "Slim Tapered Leg Table",
+   "wall_color": "Warm White",
+   "feature_wall": "Organic Cluster",
+   "flooring": "Wide Ash Planks",
+   "upholstery": "Beige Linen Pillow",
+   "seating_config": "Tapered Leg Sofa",
+   "layout_type": "Open Conversation Circle",
+   "lighting_scheme": "Blond Wood Floor Lamp",
+   "window_treatment": "Sheer White Linen",
+   "decor_theme": "Dense Gallery Wall"
+  },
+  "seed": 0,
+  "violations": [
+   "overlap:floor_lamp_1:lamp_bulb_1"
+  ],
+  "dropped": [],
+  "n_objects": 15,
+  "realizer": "ps2-realize/3",
+  "schema": "v3",
+  "eye_clear": [],
+  "camera": "t2s-cam/1",
+  "open": {
+   "specs": {
+    "furniture_style": {
+     "format": "open-spec/1",
+     "attr": "furniture_style",
+     "cls": "style",
+     "field": "furniture",
+     "label": "Slim Tapered Leg Table",
+     "look": "A light wood table with thin legs.",
+     "voice": null,
+     "neutral": false,
+     "colours": {
+      "furniture": "#e3d5b8"
+     },
+     "surfaces": {
+      "wood": {
+       "acg": "acg:PaintedWood006C",
+       "tint": null,
+       "cover": "material",
+       "pattern": null
+      }
+     },
+     "style": {
+      "query": "Slim Tapered Leg Table: A light wood table with thin legs."
+     },
+     "objects": [],
+     "place": null,
+     "light": null,
+     "window": null,
+     "proc": null,
+     "furn": {
+      "seating": {
+       "arm_style": [
+        "sloped",
+        0.73
+       ],
+       "back_style": [
+        "tight",
+        0.71
+       ],
+       "back_height": [
+        "medium",
+        0.52
+       ],
+       "seat_cushions": [
+        "two",
+        0.41
+       ],
+       "base": [
+        "legs",
+        0.93
+       ],
+       "pillows": [
+        "two",
+        0.5
+       ],
+       "frame_style": [
+        "wood_tapered",
+        0.98
+       ]
+      },
+      "chairs": {
+       "back": [
+        "spindle",
+        0.82
+       ],
+       "seat": [
+        "wood",
+        0.88
+       ],
+       "legs": [
+        "tapered",
+        0.99
+       ],
+       "arms": [
+        "none",
+        0.5
+       ]
+      },
+      "tables": {
+       "top_shape": [
+        "rect",
+        0.72
+       ],
+       "base": [
+        "four_legs",
+        0.98
+       ],
+       "top_material": [
+        "wood",
+        0.95
+       ],
+       "top_thickness": [
+        "thin",
+        0.87
+       ]
+      },
+      "storage": {
+       "fronts": [
+        "flat",
+        0.83
+       ],
+       "handles": [
+        "none",
+        0.43
+       ],
+       "support": [
+        "splayed",
+        0.69
+       ],
+       "layout": [
+        "mixed",
+        0.38
+       ],
+       "finish": [
+        "wood",
+        0.98
+       ]
+      },
+      "shelving": {
+       "frame": [
+        "open",
+        0.93
+       ],
+       "sides": [
+        "posts",
+        0.86
+       ],
+       "trim": [
+        "plain",
+        0.55
+       ],
+       "shelf_thickness": [
+        "thin",
+        0.9
+       ],
+       "fill": [
+        "sparse",
+        0.67
+       ],
+       "book_palette": [
+        "white",
+        0.61
+       ]
+      },
+      "beds": {
+       "headboard": [
+        "slatted",
+        0.49
+       ],
+       "footboard": [
+        "none",
+        0.5
+       ],
+       "under": [
+        "legs",
+        0.97
+       ],
+       "bedding_style": [
+        "tucked",
+        0.8
+       ],
+       "pillow_count": [
+        "two",
+        0.85
+       ]
+      },
+      "room": {
+       "ornament": [
+        "simple",
+        0.99
+       ],
+       "edge": [
+        "soft",
+        0.75
+       ]
+      }
+     }
+    },
+    "wall_color": {
+     "format": "open-spec/1",
+     "attr": "wall_color",
+     "cls": "paint",
+     "field": "wall",
+     "label": "Warm White",
+     "look": "A soft, creamy white matte paint.",
+     "voice": null,
+     "neutral": false,
+     "colours": {
+      "wall": "#f9f6f2"
+     },
+     "surfaces": {},
+     "style": null,
+     "objects": [],
+     "place": null,
+     "light": null,
+     "window": null,
+     "proc": null
+    },
+    "feature_wall": {
+     "format": "open-spec/1",
+     "attr": "feature_wall",
+     "cls": "wall_finish",
+     "field": "feature_wall",
+     "label": "Organic Cluster",
+     "look": "Frames closely grouped in a soft, natural cloud.",
+     "voice": null,
+     "neutral": false,
+     "colours": {
+      "feature_wall": "#f0ffff"
+     },
+     "surfaces": {
+      "feature_wall": {
+       "acg": null,
+       "tint": null,
+       "cover": "paint",
+       "pattern": null
+      }
+     },
+     "style": null,
+     "objects": [],
+     "place": null,
+     "light": null,
+     "window": null,
+     "proc": null
+    },
+    "flooring": {
+     "format": "open-spec/1",
+     "attr": "flooring",
+     "cls": "floor",
+     "field": "floor",
+     "label": "Wide Ash Planks",
+     "look": "Extra-wide pale blond wood boards with a matte finish.",
+     "voice": null,
+     "neutral": false,
+     "colours": {
+      "floor": "#e8dcc4"
+     },
+     "surfaces": {
+      "floor": {
+       "acg": "acg:Planks001",
+       "tint": null,
+       "cover": "material",
+       "pattern": null
+      }
+     },
+     "style": null,
+     "objects": [],
+     "place": null,
+     "light": null,
+     "window": null,
+     "proc": null
+    },
+    "upholstery": {
+     "format": "open-spec/1",
+     "attr": "upholstery",
+     "cls": "fabric",
+     "field": "upholstery",
+     "label": "Beige Linen Pillow",
+     "look": "A square pillow matching the sofa.",
+     "voice": null,
+     "neutral": false,
+     "colours": {
+      "upholstery": "#e1d9c6"
+     },
+     "surfaces": {
+      "upholstery": {
+       "acg": "acg:Leather012",
+       "tint": "#e1d9c6",
+       "cover": "material",
+       "pattern": null
+      }
+     },
+     "style": null,
+     "objects": [],
+     "place": null,
+     "light": null,
+     "window": null,
+     "proc": null
+    },
+    "seating_config": {
+     "format": "open-spec/1",
+     "attr": "seating_config",
+     "cls": "seating",
+     "field": "seats",
+     "label": "Tapered Leg Sofa",
+     "look": "Linen seating elevated on pale blond wood legs.",
+     "voice": null,
+     "neutral": false,
+     "colours": {},
+     "surfaces": {},
+     "style": null,
+     "objects": [
+      {
+       "type": "sofa",
+       "count": 1,
+       "query": "sofa, Tapered Leg Sofa: Linen seating elevated on pale blond wood legs.",
+       "uids": [
+        "9818278299d84905ab51a1a8ff5aac2d",
+        "afcf3a0143f04f219fd1914fc0baef3f",
+        "2a1132f659d9495dba463d2b9e2f24d7",
+        "21934bc49573405a983eeb90e915eaeb",
+        "001fb6f270c044fc8546699453281d73"
+       ],
+       "surface": "floor",
+       "size_cm": [
+        205.5,
+        92.6,
+        86.8
+       ]
+      }
+     ],
+     "place": {
+      "anchor": "wall_back",
+      "along": 0.5,
+      "grouping": "edge",
+      "k": 1,
+      "symmetry": true,
+      "facing": "focal",
+      "spacing": "normal",
+      "rank": {
+       "anchor": {
+        "wall_back": 0.56,
+        "wall_left": 0.03,
+        "wall_right": 0.01,
+        "wall_window": 0.04,
+        "center": 0.36
+       },
+       "along": {
+        "0.2": 0.02,
+        "0.5": 0.98,
+        "0.8": 0.0
+       },
+       "grouping": {
+        "edge": 0.85,
+        "middle": 0.15
+       },
+       "k": {
+        "1": 0.99,
+        "2": 0.01,
+        "3": 0.0
+       },
+       "symmetry": {
+        "yes": 0.66,
+        "no": 0.34
+       },
+       "facing": {
+        "focal": 0.96,
+        "each_other": 0.01,
+        "wall": 0.02,
+        "out": 0.01
+       },
+       "spacing": {
+        "tight": 0.02,
+        "normal": 0.98,
+        "loose": 0.0
+       }
+      },
+      "n": "one"
+     },
+     "light": null,
+     "window": null,
+     "proc": null,
+     "furn": {
+      "seating": {
+       "arm_style": [
+        "square",
+        0.42
+       ],
+       "back_style": [
+        "tight",
+        0.69
+       ],
+       "back_height": [
+        "medium",
+        0.85
+       ],
+       "seat_cushions": [
+        "three",
+        0.41
+       ],
+       "base": [
+        "legs",
+        1.0
+       ],
+       "pillows": [
+        "two",
+        0.59
+       ],
+       "frame_style": [
+        "wood_tapered",
+        1.0
+       ]
+      },
+      "room": {
+       "ornament": [
+        "simple",
+        1.0
+       ],
+       "edge": [
+        "soft",
+        0.87
+       ]
+      }
+     }
+    },
+    "layout_type": {
+     "format": "open-spec/1",
+     "attr": "layout_type",
+     "cls": "arrangement",
+     "field": "layout",
+     "label": "Open Conversation Circle",
+     "look": "Sofa and chairs facing each other around the table.",
+     "voice": null,
+     "neutral": false,
+     "colours": {},
+     "surfaces": {},
+     "style": null,
+     "objects": [],
+     "place": {
+      "anchor": "center",
+      "along": 0.5,
+      "grouping": "middle",
+      "k": 1,
+      "symmetry": true,
+      "facing": "each_other",
+      "spacing": "normal",
+      "rank": {
+       "anchor": {
+        "wall_back": 0.0,
+        "wall_left": 0.0,
+        "wall_right": 0.0,
+        "wall_window": 0.0,
+        "center": 1.0
+       },
+       "along": {
+        "0.2": 0.0,
+        "0.5": 1.0,
+        "0.8": 0.0
+       },
+       "grouping": {
+        "edge": 0.0,
+        "middle": 1.0
+       },
+       "k": {
+        "1": 0.89,
+        "2": 0.1,
+        "3": 0.01
+       },
+       "symmetry": {
+        "yes": 0.63,
+        "no": 0.37
+       },
+       "facing": {
+        "focal": 0.02,
+        "each_other": 0.98,
+        "wall": 0.0,
+        "out": 0.0
+       },
+       "spacing": {
+        "tight": 0.3,
+        "normal": 0.67,
+        "loose": 0.03
+       }
+      },
+      "n": "three_four",
+      "mix": "mixed"
+     },
+     "light": null,
+     "window": null,
+     "proc": null
+    },
+    "lighting_scheme": {
+     "format": "open-spec/1",
+     "attr": "lighting_scheme",
+     "cls": "light",
+     "field": "light",
+     "label": "Blond Wood Floor Lamp",
+     "look": "A slim pale wood pole with a white shade.",
+     "voice": null,
+     "neutral": false,
+     "colours": {},
+     "surfaces": {},
+     "style": null,
+     "objects": [],
+     "place": null,
+     "light": {
+      "cct": 3000,
+      "power": "mid",
+      "lamps": false,
+      "daylight": "low",
+      "fixtures": [
+       {
+        "type": "floor_lamp",
+        "count": 1,
+        "query": "floor lamp, Blond Wood Floor Lamp: A slim pale wood pole with a white shade.",
+        "uids": [
+         "d29b237e5b9c41c6be293378dacabef5",
+         "aea464310259449a8763003672c33a94",
+         "a531156cab3e4d86a0385ffc0c0adab6",
+         "5a88798f1d3744cea9c873be4e23a182",
+         "e3182c148c6e4933bf743ac85edb6c1d"
+        ],
+        "surface": "floor",
+        "size_cm": [
+         42.4,
+         41.7,
+         163.6
+        ]
+       }
+      ],
+      "hidden": [],
+      "time": "day",
+      "source": "electric"
+     },
+     "window": null,
+     "proc": null
+    },
+    "window_treatment": {
+     "format": "open-spec/1",
+     "attr": "window_treatment",
+     "cls": "window",
+     "field": "window",
+     "label": "Sheer White Linen",
+     "look": "Light, translucent white curtains.",
+     "voice": null,
+     "neutral": false,
+     "colours": {},
+     "surfaces": {},
+     "style": null,
+     "objects": [],
+     "place": null,
+     "light": null,
+     "window": {
+      "form": "curtain",
+      "opacity": "sheer",
+      "length": "floor",
+      "surface": {
+       "acg": "acg:Fabric060",
+       "tint": null
+      },
+      "colour": "#ffffff",
+      "rise": "roll"
+     },
+     "proc": null
+    },
+    "decor_theme": {
+     "format": "open-spec/1",
+     "attr": "decor_theme",
+     "cls": "decor",
+     "field": "decor",
+     "label": "Dense Gallery Wall",
+     "look": "A large collection of small botanical sketches in matching pale blond wood frames hung closely together in a soft cloud shape.",
+     "voice": null,
+     "neutral": false,
+     "colours": {},
+     "surfaces": {},
+     "style": null,
+     "objects": [
+      {
+       "type": "painting",
+       "count": 2,
+       "query": "painting, Dense Gallery Wall: A large collection of small botanical sketches in matching pale blond wood frames hung closely together in a soft cloud shape.",
+       "uids": [
+        "d7b8d5711daf4794b946f349d822cd83",
+        "0a9d41c4b68148a29c87899bae529c2f",
+        "647b3097007b4a9197c1d0389103c5c5",
+        "6974a618c0a745b8a16a56b309ea5107",
+        "ec04d1c7db2e442e89e243f4b39d458c"
+       ],
+       "surface": "wall",
+       "size_cm": [
+        70.6,
+        4.3,
+        66.4
+       ]
+      }
+     ],
+     "place": null,
+     "light": null,
+     "window": null,
+     "proc": null
+    }
+   },
+   "placed": {
+    "chosen": {
+     "anchor": "center",
+     "along": "0.5",
+     "grouping": "middle",
+     "k": "1",
+     "symmetry": "yes",
+     "facing": "each_other",
+     "spacing": "normal"
+    },
+    "search": {
+     "first": {
+      "anchor": "center",
+      "grouping": "middle",
+      "k": "1",
+      "facing": "each_other",
+      "symmetry": "yes",
+      "spacing": "normal",
+      "along": "0.5"
+     },
+     "named": [
+      "anchor",
+      "grouping",
+      "k",
+      "facing",
+      "symmetry",
+      "spacing",
+      "along"
+     ],
+     "tries": 1,
+     "pruned": 0,
+     "capped": 0,
+     "fails": [],
+     "chosen": {
+      "anchor": "center",
+      "grouping": "middle",
+      "k": "1",
+      "facing": "each_other",
+      "symmetry": "yes",
+      "spacing": "normal",
+      "along": "0.5"
+     },
+     "changed": [],
+     "named_changed": [],
+     "capacity_dropped": [],
+     "tries_all": 1
+    },
+    "fails_final": [],
+    "small_lost": [],
+    "groups": [],
+    "hidden_lights": {},
+    "counts": [
+     {
+      "attr": "layout_type",
+      "n": "three_four",
+      "groups": 1,
+      "mix": "mixed",
+      "kind": "floor",
+      "target": 3,
+      "named": 1,
+      "arranged": [
+       "seating_config"
+      ],
+      "added": 2
+     }
+    ]
+   },
+   "retrieval": {
+    "room:coffee_table": {
+     "query": "Slim Tapered Leg Table: A light wood table with thin legs.; coffee table, a coffee table in a living room",
+     "uids": [
+      "9f8225ed99f748fd940a41d5dd0fe6a6",
+      "284848b291f647d48ea038ee30455289",
+      "991ce701db9e455ca567f851cd95be6d",
+      "d1a2bc531cbb45f0b144de2103aa75a2",
+      "849a6ca8116240e2921c11603f150e71"
+     ],
+     "source": "realize"
+    },
+    "room:side_table": {
+     "query": "Slim Tapered Leg Table: A light wood table with thin legs.; side table, a side table in a living room",
+     "uids": [
+      "affd7960350a432c92bb8d90a824f069",
+      "17274680886c442fa35356566becce8d",
+      "2a5b3681a0b743df858a7fb278b308fa",
+      "b563e0aa46bd473ca67fec6bec0eea73",
+      "96ed498fce8a423f89ea4fa281da1151"
+     ],
+     "source": "realize"
+    },
+    "seating_config:sofa": {
+     "query": "Slim Tapered Leg Table: A light wood table with thin legs.; sofa, Tapered Leg Sofa: Linen seating elevated on pale blond wood legs.; Beige Linen Pillow: A square pillow matching the sofa.",
+     "uids": [
+      "21934bc49573405a983eeb90e915eaeb",
+      "83b56452e0b64845b6fcc094690240bb",
+      "001fb6f270c044fc8546699453281d73",
+      "bc8dca11bb06451b8048a5a986e5e76a",
+      "9818278299d84905ab51a1a8ff5aac2d"
+     ],
+     "source": "realize"
+    }
+   },
+   "proc_furniture": [
+    {
+     "id": "coffee_table_1",
+     "attr": "room",
+     "type": "coffee_table",
+     "cat": "tables",
+     "pool_uid": "9f8225ed99f748fd940a41d5dd0fe6a6",
+     "params": {
+      "top_shape": "rect",
+      "base": "four_legs",
+      "top_material": "wood",
+      "top_thickness": "thin",
+      "ornament": "simple",
+      "edge": "soft"
+     },
+     "src": {
+      "top_shape": "furniture_style",
+      "base": "furniture_style",
+      "top_material": "furniture_style",
+      "top_thickness": "furniture_style",
+      "ornament": "room:furniture_style",
+      "edge": "room:furniture_style"
+     },
+     "desc": [
+      "rectangular",
+      "four legs",
+      "wooden top",
+      "slim top",
+      "thin edge details, tapered legs",
+      "slightly rounded edges"
+     ],
+     "mats": {
+      "frame": {
+       "acg": "acg:Wood066",
+       "hex": "#e3d5b8"
+      },
+      "top": {
+       "acg": "acg:Wood066",
+       "hex": "#e3d5b8"
+      }
+     },
+     "retrieval": {
+      "frame": {
+       "query": "coffee table frame and legs, Slim Tapered Leg Table: A light wood table with thin legs.",
+       "use": "furniture",
+       "acg": "acg:Wood066",
+       "source": "realize",
+       "score": "clip",
+       "families": [
+        "Metal",
+        "PaintedMetal",
+        "PaintedWood",
+        "Wicker",
+        "Wood"
+       ]
+      },
+      "frame_hex": {
+       "hex": "#e3d5b8",
+       "named": [],
+       "hue_reachable": true,
+       "kept": true
+      },
+      "top": {
+       "query": "coffee table top, Slim Tapered Leg Table: A light wood table with thin legs.",
+       "use": "furniture",
+       "acg": "acg:Wood066",
+       "source": "realize",
+       "score": "clip",
+       "families": [
+        "Metal",
+        "PaintedMetal",
+        "PaintedWood",
+        "Wicker",
+        "Wood"
+       ]
+      },
+      "top_hex": {
+       "hex": "#e3d5b8",
+       "named": [],
+       "hue_reachable": true,
+       "kept": true
+      }
+     },
+     "size": [
+      1.1762,
+      0.4622,
+      0.5855
+     ]
+    },
+    {
+     "id": "sofa_1",
+     "attr": "seating_config",
+     "type": "sofa",
+     "cat": "seating",
+     "pool_uid": "21934bc49573405a983eeb90e915eaeb",
+     "params": {
+      "arm_style": "sloped",
+      "back_style": "tight",
+      "back_height": "medium",
+      "seat_cushions": "three",
+      "base": "legs",
+      "pillows": "two",
+      "frame_style": "wood_tapered",
+      "ornament": "simple",
+      "edge": "soft"
+     },
+     "src": {
+      "arm_style": "furniture_style",
+      "back_style": "furniture_style",
+      "back_height": "seating_config",
+      "seat_cushions": "seating_config",
+      "base": "seating_config",
+      "pillows": "seating_config",
+      "frame_style": "seating_config",
+      "ornament": "room:seating_config",
+      "edge": "room:seating_config"
+     },
+     "desc": [
+      "thin sloped arms",
+      "smooth fixed back",
+      "standard back",
+      "three seat cushions",
+      "raised on visible legs",
+      "a pair of throw pillows",
+      "tapered wooden legs",
+      "thin edge details, tapered legs",
+      "slightly rounded edges"
+     ],
+     "mats": {
+      "frame": {
+       "acg": "acg:Wood049",
+       "hex": "#e3d5b8"
+      },
+      "upholstery": {
+       "acg": "acg:Fabric035",
+       "hex": "#e1d9c6"
+      }
+     },
+     "retrieval": {
+      "frame": {
+       "query": "sofa frame and legs, Slim Tapered Leg Table: A light wood table with thin legs.",
+       "use": "furniture",
+       "acg": "acg:Wood049",
+       "source": "realize",
+       "score": "clip",
+       "families": [
+        "Metal",
+        "PaintedMetal",
+        "PaintedWood",
+        "Wicker",
+        "Wood"
+       ]
+      },
+      "frame_hex": {
+       "hex": "#e3d5b8",
+       "named": [],
+       "hue_reachable": true,
+       "kept": true
+      },
+      "uph": {
+       "query": "sofa upholstery, Beige Linen Pillow: A square pillow matching the sofa.",
+       "use": "upholstery",
+       "acg": "acg:Fabric035",
+       "source": "realize",
+       "score": "clip"
+      }
+     },
+     "size": [
+      2.0789,
+      0.8277,
+      0.7791
+     ]
+    },
+    {
+     "id": "sofa_2",
+     "attr": "seating_config",
+     "type": "sofa",
+     "cat": "seating",
+     "pool_uid": "21934bc49573405a983eeb90e915eaeb",
+     "params": {
+      "arm_style": "sloped",
+      "back_style": "tight",
+      "back_height": "medium",
+      "seat_cushions": "three",
+      "base": "legs",
+      "pillows": "two",
+      "frame_style": "wood_tapered",
+      "ornament": "simple",
+      "edge": "soft"
+     },
+     "src": {
+      "arm_style": "furniture_style",
+      "back_style": "furniture_style",
+      "back_height": "seating_config",
+      "seat_cushions": "seating_config",
+      "base": "seating_config",
+      "pillows": "seating_config",
+      "frame_style": "seating_config",
+      "ornament": "room:seating_config",
+      "edge": "room:seating_config"
+     },
+     "desc": [
+      "thin sloped arms",
+      "smooth fixed back",
+      "standard back",
+      "three seat cushions",
+      "raised on visible legs",
+      "a pair of throw pillows",
+      "tapered wooden legs",
+      "thin edge details, tapered legs",
+      "slightly rounded edges"
+     ],
+     "mats": {
+      "frame": {
+       "acg": "acg:Wood049",
+       "hex": "#e3d5b8"
+      },
+      "upholstery": {
+       "acg": "acg:Fabric035",
+       "hex": "#e1d9c6"
+      }
+     },
+     "retrieval": {
+      "frame": {
+       "query": "sofa frame and legs, Slim Tapered Leg Table: A light wood table with thin legs.",
+       "use": "furniture",
+       "acg": "acg:Wood049",
+       "source": "realize",
+       "score": "clip",
+       "families": [
+        "Metal",
+        "PaintedMetal",
+        "PaintedWood",
+        "Wicker",
+        "Wood"
+       ]
+      },
+      "frame_hex": {
+       "hex": "#e3d5b8",
+       "named": [],
+       "hue_reachable": true,
+       "kept": true
+      },
+      "uph": {
+       "query": "sofa upholstery, Beige Linen Pillow: A square pillow matching the sofa.",
+       "use": "upholstery",
+       "acg": "acg:Fabric035",
+       "source": "realize",
+       "score": "clip"
+      }
+     },
+     "size": [
+      2.0789,
+      0.8277,
+      0.7791
+     ]
+    },
+    {
+     "id": "sofa_3",
+     "attr": "seating_config",
+     "type": "sofa",
+     "cat": "seating",
+     "pool_uid": "21934bc49573405a983eeb90e915eaeb",
+     "params": {
+      "arm_style": "sloped",
+      "back_style": "tight",
+      "back_height": "medium",
+      "seat_cushions": "three",
+      "base": "legs",
+      "pillows": "two",
+      "frame_style": "wood_tapered",
+      "ornament": "simple",
+      "edge": "soft"
+     },
+     "src": {
+      "arm_style": "furniture_style",
+      "back_style": "furniture_style",
+      "back_height": "seating_config",
+      "seat_cushions": "seating_config",
+      "base": "seating_config",
+      "pillows": "seating_config",
+      "frame_style": "seating_config",
+      "ornament": "room:seating_config",
+      "edge": "room:seating_config"
+     },
+     "desc": [
+      "thin sloped arms",
+      "smooth fixed back",
+      "standard back",
+      "three seat cushions",
+      "raised on visible legs",
+      "a pair of throw pillows",
+      "tapered wooden legs",
+      "thin edge details, tapered legs",
+      "slightly rounded edges"
+     ],
+     "mats": {
+      "frame": {
+       "acg": "acg:Wood049",
+       "hex": "#e3d5b8"
+      },
+      "upholstery": {
+       "acg": "acg:Fabric035",
+       "hex": "#e1d9c6"
+      }
+     },
+     "retrieval": {
+      "frame": {
+       "query": "sofa frame and legs, Slim Tapered Leg Table: A light wood table with thin legs.",
+       "use": "furniture",
+       "acg": "acg:Wood049",
+       "source": "realize",
+       "score": "clip",
+       "families": [
+        "Metal",
+        "PaintedMetal",
+        "PaintedWood",
+        "Wicker",
+        "Wood"
+       ]
+      },
+      "frame_hex": {
+       "hex": "#e3d5b8",
+       "named": [],
+       "hue_reachable": true,
+       "kept": true
+      },
+      "uph": {
+       "query": "sofa upholstery, Beige Linen Pillow: A square pillow matching the sofa.",
+       "use": "upholstery",
+       "acg": "acg:Fabric035",
+       "source": "realize",
+       "score": "clip"
+      }
+     },
+     "size": [
+      2.0789,
+      0.8277,
+      0.7791
+     ]
+    },
+    {
+     "id": "side_table_1",
+     "attr": "room",
+     "type": "side_table",
+     "cat": "tables",
+     "pool_uid": "affd7960350a432c92bb8d90a824f069",
+     "params": {
+      "top_shape": "rect",
+      "base": "four_legs",
+      "top_material": "wood",
+      "top_thickness": "thin",
+      "ornament": "simple",
+      "edge": "soft"
+     },
+     "src": {
+      "top_shape": "furniture_style",
+      "base": "furniture_style",
+      "top_material": "furniture_style",
+      "top_thickness": "furniture_style",
+      "ornament": "room:furniture_style",
+      "edge": "room:furniture_style"
+     },
+     "desc": [
+      "rectangular",
+      "four legs",
+      "wooden top",
+      "slim top",
+      "thin edge details, tapered legs",
+      "slightly rounded edges"
+     ],
+     "mats": {
+      "frame": {
+       "acg": "acg:Wood066",
+       "hex": "#e3d5b8"
+      },
+      "top": {
+       "acg": "acg:Wood066",
+       "hex": "#e3d5b8"
+      }
+     },
+     "retrieval": {
+      "frame": {
+       "query": "side table frame and legs, Slim Tapered Leg Table: A light wood table with thin legs.",
+       "use": "furniture",
+       "acg": "acg:Wood066",
+       "source": "realize",
+       "score": "clip",
+       "families": [
+        "Metal",
+        "PaintedMetal",
+        "PaintedWood",
+        "Wicker",
+        "Wood"
+       ]
+      },
+      "frame_hex": {
+       "hex": "#e3d5b8",
+       "named": [],
+       "hue_reachable": true,
+       "kept": true
+      },
+      "top": {
+       "query": "side table top, Slim Tapered Leg Table: A light wood table with thin legs.",
+       "use": "furniture",
+       "acg": "acg:Wood066",
+       "source": "realize",
+       "score": "clip",
+       "families": [
+        "Metal",
+        "PaintedMetal",
+        "PaintedWood",
+        "Wicker",
+        "Wood"
+       ]
+      },
+      "top_hex": {
+       "hex": "#e3d5b8",
+       "named": [],
+       "hue_reachable": true,
+       "kept": true
+      }
+     },
+     "size": [
+      0.6319,
+      0.4968,
+      0.75
+     ]
+    }
+   ],
+   "drw_bulbs": [
+    "lamp_bulb_1"
+   ],
+   "objects": [
+    {
+     "id": "accent_1",
+     "asset": "ps2:c9424cfc724d1b47bf98",
+     "type": "wall_panel",
+     "attr": null
+    },
+    {
+     "id": "accent_2",
+     "asset": "ps2:51be0671496bd428e0fd",
+     "type": "wall_panel",
+     "attr": null
+    },
+    {
+     "id": "accent_3",
+     "asset": "ps2:121a42becf76b24b001b",
+     "type": "wall_panel",
+     "attr": null
+    },
+    {
+     "id": "accent_4",
+     "asset": "ps2:a2872af1408ec04c81dc",
+     "type": "wall_panel",
+     "attr": null
+    },
+    {
+     "id": "window_cover_1",
+     "asset": "ps2:4f2843007f727b7f4bdb",
+     "type": "curtain",
+     "attr": null
+    },
+    {
+     "id": "window_cover_2",
+     "asset": "ps2:745ab16dfd75dcfd1d73",
+     "type": "curtain",
+     "attr": null
+    },
+    {
+     "id": "coffee_table_1",
+     "asset": "ps2:a631f3569218c00d7869",
+     "type": "coffee_table",
+     "attr": "room"
+    },
+    {
+     "id": "sofa_1",
+     "asset": "ps2:1492e9280a1ece3887e2",
+     "type": "sofa",
+     "attr": "seating_config"
+    },
+    {
+     "id": "sofa_2",
+     "asset": "ps2:1492e9280a1ece3887e2",
+     "type": "sofa",
+     "attr": "seating_config"
+    },
+    {
+     "id": "sofa_3",
+     "asset": "ps2:1492e9280a1ece3887e2",
+     "type": "sofa",
+     "attr": "seating_config"
+    },
+    {
+     "id": "side_table_1",
+     "asset": "ps2:f595b1dc03586634fc66",
+     "type": "side_table",
+     "attr": "room"
+    },
+    {
+     "id": "painting_1",
+     "asset": "d7b8d5711daf4794b946f349d822cd83",
+     "type": "painting",
+     "attr": "decor_theme"
+    },
+    {
+     "id": "painting_2",
+     "asset": "0a9d41c4b68148a29c87899bae529c2f",
+     "type": "painting",
+     "attr": "decor_theme"
+    },
+    {
+     "id": "floor_lamp_1",
+     "asset": "d29b237e5b9c41c6be293378dacabef5",
+     "type": "floor_lamp",
+     "attr": "lighting_scheme"
+    },
+    {
+     "id": "lamp_bulb_1",
+     "asset": "ps2:fc08c6fdb53da45251b8",
+     "type": "lamp_bulb",
+     "attr": null
+    }
+   ]
+  },
+  "backdrop": "bg-t2s-1"
+ }
+}

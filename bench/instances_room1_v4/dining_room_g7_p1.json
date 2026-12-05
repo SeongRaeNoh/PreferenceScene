@@ -1,0 +1,554 @@
+{
+ "instance_id": "dining_room_g7_p1",
+ "room_type": "dining_room",
+ "split": "test",
+ "profile_id": "dining_room_g7",
+ "query": "I’d love something warm and welcoming, with clay-colored walls, a bare brick back wall, and those square clay tiles underfoot. Please give me a round table, a corner banquette, a low sideboard, and fresh flowers on the table so it feels like a real family room.",
+ "persona": {
+  "name": "Rosa Alvarez",
+  "age": 59,
+  "occupation": "Former café owner now running a small home-based catering business",
+  "lifestyle": "She still cooks for a crowd most days, tests recipes for weekend orders, and likes to keep a pot simmering on the stove. Her home is the center of her family life, and she prefers spaces that feel warm, practical, and welcoming to everyone who drops in.",
+  "personality_traits": [
+   "generous",
+   "hands-on",
+   "maternal"
+  ],
+  "living_situation": "She lives with her husband in a house that is always full of relatives, neighbors, and food scents.",
+  "desires": [
+   "She wants an earthy room with warm clay-colored walls and a bare brick back wall that feels friendly and grounded.",
+   "She likes square clay tile floors, dark glossy wood furniture, and a round table for four that makes people feel welcome.",
+   "She would love a corner banquette, a low sideboard, and fresh flowers on the table so the room feels ready for long informal meals."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel cold, fragile, or too precious to eat in.",
+   "She avoids anything overly shiny, overly formal, or too delicate for a busy household.",
+   "She does not want a dining room that feels detached from real family life."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Terracotta",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Terracotta Tiles",
+  "lighting_scheme": "Warm Lamp Glow",
+  "furniture_style": "Traditional",
+  "table_shape": "Round Table",
+  "seating_arrangement": "Corner Banquette",
+  "storage_solution": "Low Sideboard",
+  "window_treatment": "Linen Side Panels",
+  "table_setting": "Flower Centrepiece"
+ },
+ "revealed_attributes": [
+  "feature_wall",
+  "flooring_type",
+  "seating_arrangement",
+  "storage_solution",
+  "table_setting"
+ ],
+ "taste_narrative": "I want my dining room to feel warm, practical, and ready for anyone who drops in. The walls should be a warm orange-brown clay colour, and the back wall should be bare brick with visible mortar lines. I like square unglazed clay tiles underfoot, and in the evening I want two amber floor lamps by the walls to be the only light, with the windows dark. The furniture should be very dark, glossy wood with turned legs and moulded edges. A round table for four works best, with an L-shaped built-in bench with a padded back in the corner and the table in front of it. I’d add a long low cabinet, beige linen curtains, and fresh flowers in the middle of the table.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "table_shape",
+    "value": "Round Table",
+    "match": "round table"
+   },
+   {
+    "attribute": "seating_arrangement",
+    "value": "Corner Banquette",
+    "match": "corner banquette"
+   },
+   {
+    "attribute": "storage_solution",
+    "value": "Low Sideboard",
+    "match": "low sideboard"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "table_shape",
+    "value": "Round Table",
+    "match": "round table"
+   },
+   {
+    "attribute": "seating_arrangement",
+    "value": "Corner Banquette",
+    "match": "corner banquette"
+   },
+   {
+    "attribute": "storage_solution",
+    "value": "Low Sideboard",
+    "match": "low sideboard"
+   }
+  ],
+  "label_hits_narrative": [
+   {
+    "attribute": "table_shape",
+    "value": "Round Table",
+    "match": "round table"
+   }
+  ],
+  "narrative_words": 125,
+  "query_sentences": 2,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 1.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 1.0,
+      "Polished Concrete": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 0.0,
+      "Wall Sconces": 0.0,
+      "Warm Lamp Glow": 1.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 1.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "table_shape": {
+     "pred": "Round Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 0.0,
+      "Oval Table": 0.0,
+      "Round Table": 1.0,
+      "Square Table": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Corner Banquette",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 0.0,
+      "Bench and Chairs": 0.0,
+      "Corner Banquette": 1.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 1.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 0.0,
+      "Wine Rack Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "table_setting": {
+     "pred": "Flower Centrepiece",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 0.0,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 0.0,
+      "Flower Centrepiece": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2614
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "seating_arrangement": {
+     "pred": "Corner Banquette",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "table_setting": {
+     "pred": "Flower Centrepiece",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1730
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_shape": {
+     "pred": "Round Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Corner Banquette",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_setting": {
+     "pred": "Flower Centrepiece",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "5095c6bac69b1bfb",
+   "answer": {
+    "wall_color": "Terracotta",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Terracotta Tiles",
+    "lighting_scheme": "Warm Lamp Glow",
+    "furniture_style": "Traditional",
+    "table_shape": "Round Table",
+    "seating_arrangement": "Corner Banquette",
+    "storage_solution": "Low Sideboard",
+    "window_treatment": "Linen Side Panels",
+    "table_setting": "Flower Centrepiece"
+   },
+   "prompt_tokens": 1709,
+   "completion_tokens": 110
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Corner Banquette",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_setting": {
+     "pred": "Flower Centrepiece",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "4c617fdd37c5bdc5",
+   "answer": {
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Terracotta Tiles",
+    "seating_arrangement": "Corner Banquette",
+    "storage_solution": "Low Sideboard",
+    "table_setting": "Flower Centrepiece"
+   },
+   "prompt_tokens": 1201,
+   "completion_tokens": 59
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_shape": {
+     "pred": "Round Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Corner Banquette",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_setting": {
+     "pred": "Flower Centrepiece",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "5095c6bac69b1bfb",
+   "answer": {
+    "wall_color": "Terracotta",
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Terracotta Tiles",
+    "lighting_scheme": "Warm Lamp Glow",
+    "furniture_style": "Traditional",
+    "table_shape": "Round Table",
+    "seating_arrangement": "Corner Banquette",
+    "storage_solution": "Low Sideboard",
+    "window_treatment": "Linen Side Panels",
+    "table_setting": "Flower Centrepiece"
+   },
+   "prompt_tokens": 1642,
+   "completion_tokens": 109
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Corner Banquette",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Low Sideboard",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_setting": {
+     "pred": "Flower Centrepiece",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "4c617fdd37c5bdc5",
+   "answer": {
+    "feature_wall": "Exposed Brick",
+    "flooring_type": "Terracotta Tiles",
+    "seating_arrangement": "Corner Banquette",
+    "storage_solution": "Low Sideboard",
+    "table_setting": "Flower Centrepiece"
+   },
+   "prompt_tokens": 1142,
+   "completion_tokens": 58
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 7,
+   "narrative_words": 125,
+   "query_sentences": 2,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Rosa values warmth, practicality, and rooms that can handle real family life, so this earthy Tuscan-inspired dining room fits her very well. The sturdy traditional furniture, corner banquette, and welcoming informality match her hospitality-driven home.",
+  "persona_index": 12,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

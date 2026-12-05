@@ -1,0 +1,196 @@
+{
+ "instance_id": "bedroom_g7_p2",
+ "room_type": "bedroom",
+ "split": "test",
+ "profile_id": "bedroom_g7",
+ "query": "I’m looking for a bedroom that feels practical, fresh, and easy to air out after a long day. Clean lines, light fabrics, and enough storage to keep things out of sight would be perfect.",
+ "persona": {
+  "name": "Imran Khan",
+  "age": 45,
+  "occupation": "Sailing instructor",
+  "lifestyle": "Imran teaches on the water most days and comes home wanting a room that feels calm, practical, and ready for sleep. He is sociable but values a bedroom that is private and low-fuss.",
+  "personality_traits": [
+   "easygoing",
+   "practical",
+   "steady"
+  ],
+  "living_situation": "He lives with his teenage son in a flat near the harbor and tries to keep the bedroom uncluttered despite the family traffic.",
+  "desires": [
+   "He wants a room with a fresh, open feel and enough storage to keep daily life out of sight.",
+   "He likes a bed that sits neatly in the room, with clean lines and light fabrics that do not feel heavy.",
+   "He prefers a bedroom that feels simple, comfortable, and easy to air out after a long day."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Hardwood",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Sage Green",
+  "storage_solution": "Built-in Wardrobe Wall",
+  "furniture_layout": "Sideways by the Window",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Statement Art"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a calm, low-fuss bedroom that still feels fresh, so I’d go for soft greyish blue walls and the back wall painted the same, with no special finish. Straight wooden floorboards would keep it practical. I want a bed with a thick padded, fabric-covered headboard and frame, dressed in a soft grey-green duvet and pillows, and a full-height run of closed wardrobe doors along one wall. The bed should sit sideways with its headboard by the side wall next to the window. In the morning I want strong daylight and no lamps lit, thin see-through white curtains at the window, and one large painting with one tall floor vase, nothing else.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c5",
+   "v4_write_bedroom_c6"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 1.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 1.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 1.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 1.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2503
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Imran wants a simple, comfortable bedroom that feels fresh and easy to air out after long days, which matches this breezy coastal scheme well. The light palette, clean lines, and uncluttered storage make the room feel practical and restful without becoming fussy.",
+  "persona_index": 13,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

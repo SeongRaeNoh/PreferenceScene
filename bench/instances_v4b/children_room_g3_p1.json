@@ -1,0 +1,195 @@
+{
+ "instance_id": "children_room_g3_p1",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g3",
+ "query": "Could you create a children’s room that feels warm, gentle, and a little storybook-like? I’d love it to have a cozy bedtime mood, with soft colors and plenty of charm.",
+ "persona": {
+  "name": "Margaret O'Neill",
+  "age": 68,
+  "occupation": "Retired music teacher",
+  "lifestyle": "She spends her mornings gardening and her afternoons reading or helping with her grandchildren. She has a tender, nostalgic taste and likes rooms that feel comforting, storybook-like, and a little romantic at night.",
+  "personality_traits": [
+   "sentimental",
+   "gentle",
+   "nurturing"
+  ],
+  "living_situation": "She lives alone in a cottage and keeps a bedroom ready for her granddaughter’s visits.",
+  "desires": [
+   "She wants the room to feel soft and bedtime-friendly, with a pale rose palette, a floral wall covering, and a bed draped in fabric so the room feels like a tiny retreat. She likes a lift-top trunk at the foot of the bed for blankets and toys, and she would enjoy tiny string lights after dark. The whole room should feel like a warm little storybook scene.",
+   "She would choose printed drapes and stuffed animals because they make the room feel loved and welcoming. Soft carpet underfoot would help the room feel cozy and quiet. She wants the room to be comforting rather than severe.",
+   "She is drawn to tenderness, tradition, and details that make a child feel cherished."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel cold, clinical, or overly modern. She also dislikes spaces that are stripped down so far that they lose all charm. A room with no softness would feel uninviting to her."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Floral Wallpaper",
+  "wall_color": "Blush Pink",
+  "flooring_type": "Wall-to-Wall Carpet",
+  "bed_type": "Canopy Bed",
+  "furniture_finish": "White Painted",
+  "storage_solution": "Toy Chest",
+  "activity_zone": "Reading Nook",
+  "lighting_scheme": "Fairy Lights",
+  "window_treatment": "Patterned Curtains",
+  "decor_theme": "Plush Toys"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I have a tender heart for rooms that feel like a bedtime story. I’d like the long side wall covered in dense flower-print wallpaper, with the other walls in a pale pink tone. Soft carpet across the whole floor would make everything feel quiet and gentle. I want a bed for one child, with a fabric canopy draped above it, and furniture in plain white. At the foot of the bed, a large chest with a lift-up lid would be perfect. I love a cozy corner with a bean bag and floor cushions, tiny glowing bulbs along the walls at night, bold printed curtains, and lots of large soft toys resting on the bed and floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6",
+   "v4_write_children_room_c7"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Floral Wallpaper",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 1.0
+     }
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 1.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wall-to-Wall Carpet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 1.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Canopy Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 1.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 1.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Toy Chest",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 1.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 1.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Fairy Lights",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 1.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 1.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2351
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Margaret wants a nostalgic, storybook room with floral details, softness, and a bedtime-friendly glow. g3 matches that dreamy nest feeling through blush tones, canopy bed, fairy lights, plush textures, and the cozy, romantic mood she prefers.",
+  "persona_index": 4,
+  "call": "v4_assign_children_room_c2"
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "instance_id": "waiting_room_g4_p1",
+ "room_type": "waiting_room",
+ "split": "test",
+ "profile_id": "waiting_room_g4",
+ "query": "Could you make it feel warm and a little retro, with walnut furniture on angled legs and smooth tan leather seats? I’d love the chairs arranged around a low round table, with bold geometric shapes on the back wall and the speckled brown cork behind the desk. A soft greyish blue wall color would be perfect too.",
+ "persona": {
+  "name": "Sofia Morales",
+  "age": 31,
+  "occupation": "Museum educator and freelance printmaker",
+  "lifestyle": "She splits her week between school tours, studio time, and visiting independent galleries. Her apartment is full of sketches, secondhand furniture, and objects she has collected on trips with friends.",
+  "personality_traits": [
+   "curious",
+   "cheerful",
+   "stylistically adventurous"
+  ],
+  "living_situation": "She lives with a roommate in a walk-up apartment above a corner café.",
+  "desires": [
+   "She likes a lively, curated room with warm walnut furniture on tapered angled legs and smooth tan-brown leather seats.",
+   "Chairs should sit in a ring around a low round table, and the painted walls should be soft greyish blue so the room feels cheerful without shouting.",
+   "Bold geometric shapes on the back wall, a polished floor with small coloured stone chips, and the speckled brown cork behind the desk would make it feel creative and complete."
+  ],
+  "dislikes": [
+   "She dislikes bland corporate rooms that wipe out personality, especially ones that feel clinical or severe.",
+   "She does not want a space that feels empty, unfinished, or too sparse to hold attention.",
+   "Generic, cold interiors make conversation feel stiff, so she prefers a room that stays cheerful and visually alive."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Mid-Century Modern",
+  "wall_color": "Dusty Blue",
+  "upholstery": "Cognac Leather",
+  "seating_layout": "Circle Around a Table",
+  "flooring_type": "Terrazzo",
+  "lighting_scheme": "Large Pendants",
+  "wall_decoration": "Geometric Colour Blocks",
+  "accessory_theme": "Pottery & Books Shelf",
+  "acoustic_treatment": "Cork Wall",
+  "window_treatment": "Bamboo Roman Shades"
+ },
+ "revealed_attributes": [
+  "furniture_style",
+  "upholstery",
+  "wall_decoration",
+  "acoustic_treatment"
+ ],
+ "taste_narrative": "I love a waiting room that feels stylish without trying too hard, warm and a little playful. I want orange-brown walnut furniture on angled tapered legs, soft greyish blue walls, and smooth tan-brown leather seats. The chairs should gather in a ring around a low round table in the middle, over a polished floor with tiny coloured stone chips. Low glowing pendant lamps should hang over the seating and make the room feel lively. On the back wall, I want bold geometric shapes painted in solid blocks of colour. An open shelf with handmade pottery and stacked books would suit me, and I like speckled brown cork behind the desk, with woven bamboo shades folded up at the windows.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4",
+   "v4_write_waiting_room_c6"
+  ],
+  "revisions": 1
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [],
+  "label_hits_narrative": [],
+  "narrative_words": 119,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 1.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 1.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "Circle Around a Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 1.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 0.0,
+      "Bench Rows": 0.0,
+      "L-Shaped Sofa Corner": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Terrazzo": 1.0,
+      "Large Ceramic Tiles": 0.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Large Pendants": 1.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 0.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 1.0,
+      "Living Green Wall": 0.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Pottery & Books Shelf",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 0.0,
+      "Digital Info Screen": 0.0,
+      "Pottery & Books Shelf": 1.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 0.0,
+      "Plain Wall": 0.0,
+      "Cork Wall": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2655
+  },
+  "stated_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1547
+  },
+  "narrative_qwen": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_layout": {
+     "pred": "Circle Around a Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendants",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "accessory_theme": {
+     "pred": "Pottery & Books Shelf",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "fcfc275c100b99f8",
+   "answer": {
+    "furniture_style": "Mid-Century Modern",
+    "wall_color": "Dusty Blue",
+    "upholstery": "Cognac Leather",
+    "seating_layout": "Circle Around a Table",
+    "flooring_type": "Terrazzo",
+    "lighting_scheme": "Large Pendants",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Pottery & Books Shelf",
+    "acoustic_treatment": "Cork Wall",
+    "window_treatment": "Bamboo Roman Shades"
+   },
+   "prompt_tokens": 1700,
+   "completion_tokens": 122
+  },
+  "stated_qwen": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "adb57bf3ddf15758",
+   "answer": {
+    "furniture_style": "Mid-Century Modern",
+    "upholstery": "Cognac Leather",
+    "wall_decoration": "Geometric Colour Blocks",
+    "acoustic_treatment": "Cork Wall"
+   },
+   "prompt_tokens": 1065,
+   "completion_tokens": 53
+  },
+  "narrative_glm": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_layout": {
+     "pred": "Circle Around a Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendants",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "accessory_theme": {
+     "pred": "Pottery & Books Shelf",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "fcfc275c100b99f8",
+   "answer": {
+    "furniture_style": "Mid-Century Modern",
+    "wall_color": "Dusty Blue",
+    "upholstery": "Cognac Leather",
+    "seating_layout": "Circle Around a Table",
+    "flooring_type": "Terrazzo",
+    "lighting_scheme": "Large Pendants",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Pottery & Books Shelf",
+    "acoustic_treatment": "Cork Wall",
+    "window_treatment": "Bamboo Roman Shades"
+   },
+   "prompt_tokens": 1630,
+   "completion_tokens": 121
+  },
+  "stated_glm": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_decoration": {
+     "pred": "Geometric Colour Blocks",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "adb57bf3ddf15758",
+   "answer": {
+    "furniture_style": "Mid-Century Modern",
+    "upholstery": "Cognac Leather",
+    "wall_decoration": "Geometric Colour Blocks",
+    "acoustic_treatment": "Cork Wall"
+   },
+   "prompt_tokens": 1010,
+   "completion_tokens": 52
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 0,
+   "narrative_words": 119,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 4,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Sofia likes rooms with personality, warmth, and a curated retro touch, and this mid-century profile gives her exactly that. The walnut furniture, cognac leather, and playful geometric accents create a lively but still design-savvy waiting room.",
+  "persona_index": 6,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

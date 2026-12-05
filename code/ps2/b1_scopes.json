@@ -1,0 +1,122 @@
+{
+ "bathroom": {
+  "wall_tile": "This attribute determines the lower section of the walls and the shower walls.",
+  "wall_color": "The attribute determines the upper walls above the tiles.",
+  "flooring_type": "The flooring type determines the floor surface of the bathroom.",
+  "vanity_layout": "The vanity layout determines the arrangement of the washbasin unit.",
+  "shower_configuration": "The shower configuration decides the shower or bath and its enclosure.",
+  "storage_solution": "This attribute determines the storage features located elsewhere in the room.",
+  "mirror_type": "The mirror type decides the mirror above the washbasin.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "window_treatment": "Window treatment decides the window.",
+  "decor_theme": "The decor theme decides the decorative objects on the walls, counter, and floor, as well as the bath mat."
+ },
+ "bedroom": {
+  "wall_color": "The wall color determines the finish of the walls, excluding any feature wall with its own finish.",
+  "feature_wall": "The feature wall determines the finish of the wall opposite the door.",
+  "flooring_type": "The flooring type decides the floor surface of the room.",
+  "bed_frame_material": "The bed frame and headboard.",
+  "bedding": "Bedding determines the appearance of the bed.",
+  "storage_solution": "The storage solution determines the arrangement of furniture for storing clothes and objects.",
+  "furniture_layout": "The furniture layout determines the placement of the bed and other furniture within the room.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "window_treatment": "Window treatment decides the window.",
+  "decor_theme": "The decor theme decides the decorative objects on the walls, tables, and floor."
+ },
+ "children_room": {
+  "feature_wall": "The feature wall attribute determines the finish of the long wall on the left as you enter.",
+  "wall_color": "The wall color determines the appearance of the walls.",
+  "flooring_type": "The attribute determines the floor surface of the room.",
+  "bed_type": "The bed type determines the shape and structure of the bed.",
+  "furniture_finish": "The furniture finish determines the appearance of the bed frame, storage furniture, and activity furniture.",
+  "storage_solution": "It determines the storage area.",
+  "activity_zone": "The activity zone determines the activity corner of the room.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "window_treatment": "Window treatment decides the window.",
+  "decor_theme": "The decor theme decides the walls, bed, shelves, and floor."
+ },
+ "gallery": {
+  "hanging_style": "Hanging style determines the arrangement of artworks on the walls.",
+  "art_type": "The art type attribute decides the artworks and their framing.",
+  "wall_color": "The wall color determines the finish of the walls, excluding any feature wall with its own finish.",
+  "feature_wall": "The feature wall determines the finish of the wall opposite the entrance.",
+  "flooring_type": "The flooring type decides the floor surface of the room.",
+  "display_fixtures": "Display fixtures decide the floor-level stands and cases.",
+  "seating_integration": "The seating integration attribute decides the seating area of the room.",
+  "furniture_arrangement": "Furniture arrangement decides where the display fixtures and seats stand on the floor.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "decor_theme": "The decor theme determines the decorative objects other than wall artworks and display fixtures."
+ },
+ "kitchen": {
+  "cabinet_color": "This attribute determines the appearance of the cabinet doors and drawer fronts.",
+  "upper_cabinets": "Upper cabinets determine the wall space above the counters.",
+  "countertop_material": "The attribute determines the material of the countertops and island top.",
+  "backsplash_type": "It determines the wall surface between the counters and the wall cabinets.",
+  "wall_color": "The wall color determines the appearance of the wall surfaces not covered by cabinets or the backsplash.",
+  "flooring_type": "The attribute decides the floor surface of the kitchen.",
+  "spatial_layout": "The spatial layout determines the placement of the counter within the room.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "dining_seating": "The dining seating determines the seating area for eating in the kitchen.",
+  "decor_theme": "The decor theme decides the decorative and everyday objects on the counters, the window sill, and the walls."
+ },
+ "library": {
+  "furniture_style": "The furniture style determines the design of the bookcases, tables, desk and chair frames.",
+  "wall_color": "The wall color determines the finish of the walls, excluding any feature wall with its own finish.",
+  "feature_wall": "The feature wall determines the finish of the back wall opposite the door.",
+  "flooring_type": "The attribute determines the floor surface of the room.",
+  "upholstery": "Upholstery determines the covering of the armchairs, sofas, and cushions.",
+  "shelving_configuration": "The shelving configuration determines the placement of bookshelves within the room.",
+  "seating_arrangement": "The seating arrangement determines the placement and orientation of the seats.",
+  "workspace_integration": "Workspace integration determines the placement of desks and work tables.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "decor_theme": "The decor theme decides the decorative objects on the shelves, tables, walls, and floor, excluding books."
+ },
+ "living_room": {
+  "furniture_style": "Furniture style determines the design of the seating, tables, shelving, sideboard, and TV stand.",
+  "wall_color": "The wall color determines the appearance of the walls.",
+  "feature_wall": "The feature wall determines the finish of the wall opposite the room's entrance.",
+  "flooring": "Flooring determines the floor surface of the room.",
+  "upholstery": "Upholstery determines the covering of the seating furniture.",
+  "seating_config": "The seating config attribute decides the seat pieces in the room.",
+  "layout_type": "The layout type determines the placement and orientation of the seats.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "window_treatment": "Window treatment decides the window area.",
+  "decor_theme": "The decor theme decides the decorative objects on the walls, shelves, tables, and floor."
+ },
+ "waiting_room": {
+  "furniture_style": "The attribute determines the design of the chairs' frames, tables, and reception desk.",
+  "wall_color": "The wall color determines the finish of the walls, excluding the section behind the reception desk.",
+  "upholstery": "Upholstery determines the covering of the seating.",
+  "seating_layout": "The seating layout determines the placement and orientation of the room's seating.",
+  "flooring_type": "The attribute determines the floor of the room.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "wall_decoration": "It decides the free part of the back wall.",
+  "accessory_theme": "The accessory theme determines the objects placed among the seats and on the side walls.",
+  "acoustic_treatment": "It decides the wall section behind the reception desk.",
+  "window_treatment": "Window treatment decides the window area."
+ },
+ "dining_room": {
+  "wall_color": "The wall color determines the finish of the walls, excluding any feature wall with its own finish.",
+  "feature_wall": "The feature wall attribute determines the finish of the wall opposite the door.",
+  "flooring_type": "The flooring type decides the floor surface of the room.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "furniture_style": "The furniture style determines the design of the table, chairs, bench, built-in seat bases, and storage furniture.",
+  "table_shape": "The table shape determines the dining table.",
+  "seating_arrangement": "The seating arrangement determines the placement of the table and its seats within the room.",
+  "storage_solution": "The storage solution determines the location of the storage piece within the room.",
+  "window_treatment": "Window treatment decides the window area.",
+  "table_setting": "Table setting determines the arrangement of items on the dining table."
+ },
+ "office": {
+  "wall_color": "The wall color determines the finish of the walls, excluding any feature wall with its own finish.",
+  "feature_wall": "The feature wall determines the finish of the back wall opposite the door.",
+  "flooring_type": "The attribute determines the floor of the room.",
+  "lighting_scheme": "The lighting scheme decides the illumination of the room.",
+  "furniture_style": "The furniture style determines the design of the desk, chair and seat frames, tables, and storage furniture.",
+  "desk_type": "The desk type determines the work desk and its accompanying seating.",
+  "storage_solution": "The storage solution determines the placement of storage furniture within the room.",
+  "seating_area": "The seating area determines which part of the room is designated for seating.",
+  "window_treatment": "Window treatment decides the window area.",
+  "decor_theme": "The decor theme decides the decorative objects on the walls, shelves, desk, and floor."
+ }
+}

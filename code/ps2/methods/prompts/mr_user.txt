@@ -1,0 +1,12 @@
+The brief (the same text the other systems receive):
+$brief
+
+A realizer builds the $room from exactly one value for each of its parts. The parts, each with what it decides and the candidate values written for this person (label: what a viewer sees in the room; main colour). The candidates of one part can come from several design aspects; the aspects only group the candidates, and the part still takes one value:
+$parts
+$history
+$task
+
+Answer with a JSON object with two fields:
+- "analysis": at most 80 words on the person's preferences as shown by $sources;
+- "plan": an object with one key for each part, in this form: $form
+Each VALUE is one value for the whole part, never an object with one value per design aspect. A value is the label of one of the part's candidates, written exactly; or a new value that you write for the whole part, as {"label": "2-5 words", "look": "one sentence that describes only what a viewer sees in the room", "hex": "#rrggbb of its main colour, or null"}; or null, which keeps the realizer's default for the part.

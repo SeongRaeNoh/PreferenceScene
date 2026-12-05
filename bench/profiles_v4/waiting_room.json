@@ -1,0 +1,333 @@
+{
+ "scene_type": "waiting_room",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "waiting_room_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Scandinavian",
+    "wall_color": "Warm White",
+    "upholstery": "Oatmeal Linen",
+    "seating_layout": "Small Clusters",
+    "flooring_type": "Wood-look Vinyl Planks",
+    "lighting_scheme": "Bright Daylight",
+    "wall_decoration": "One Large Painting",
+    "accessory_theme": "Side Tables",
+    "acoustic_treatment": "Plain Wall",
+    "window_treatment": "Sheer Curtains"
+   },
+   "style_note": {
+    "design style": "Soft Nordic: An airy Scandinavian waiting room that feels calm, bright, and quietly welcoming.",
+    "target mood": "Fresh Calm: The space should lower stress immediately and feel clean without being cold."
+   },
+   "reasons": {
+    "furniture_style": "Pale blond wood keeps the room light and friendly, matching the airy calm.",
+    "wall_color": "Soft warm white supports the bright, clean Nordic palette without feeling stark.",
+    "upholstery": "The matte beige fabric reinforces the natural, relaxed look and stays understated.",
+    "seating_layout": "Small clusters give waiting guests privacy and suit a gentle conversational mood better than formal rows.",
+    "flooring_type": "Light planks add warmth under the seating and keep the room practical and uncomplicated.",
+    "lighting_scheme": "Strong daylight makes the room feel open and restorative, which is ideal for a calm Scandinavian space.",
+    "wall_decoration": "A single restrained artwork preserves the uncluttered look and provides a quiet focal point.",
+    "accessory_theme": "A few small side tables feel tidy and functional, giving each cluster a place for drinks and papers.",
+    "acoustic_treatment": "A plain painted desk wall keeps the space visually simple and suits the minimal Nordic language.",
+    "window_treatment": "Thin white sheers soften the daylight while preserving the light, airy character."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "waiting_room_g2",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Industrial",
+    "wall_color": "Charcoal",
+    "upholstery": "Slate Grey",
+    "seating_layout": "Bench Rows",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Cool Bright Overhead",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Digital Info Screen",
+    "acoustic_treatment": "Wood Slats",
+    "window_treatment": "Venetian Blinds"
+   },
+   "style_note": {
+    "design style": "Urban Efficient: An industrial waiting room that feels focused, businesslike, and comfortably rugged.",
+    "target mood": "Focused Utility: The room should communicate efficiency and clarity without feeling overly bare."
+   },
+   "reasons": {
+    "furniture_style": "Black steel and dark wood give the room a sturdy urban character that fits a no-nonsense waiting space.",
+    "wall_color": "Dark grey walls amplify the industrial mood and make the metal frames feel intentional rather than harsh.",
+    "upholstery": "The mid-to-dark grey fabric keeps the seating tough and understated, matching the pragmatic palette.",
+    "seating_layout": "Parallel benches maximize seating and create a straightforward, efficient waiting arrangement.",
+    "flooring_type": "Concrete floors are durable and visually true to the industrial look.",
+    "lighting_scheme": "Even bluish-white light keeps the room clear and legible, which suits an efficient public interior.",
+    "wall_decoration": "Bold abstract shapes add energy without softening the strong industrial geometry too much.",
+    "accessory_theme": "A large screen reinforces the functional, contemporary feel and helps people orient themselves quickly.",
+    "acoustic_treatment": "Vertical slats bring acoustic control while echoing the linear rhythm of an industrial shell.",
+    "window_treatment": "Metal slats are practical and crisp, and they match the mechanical character of the furniture."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "waiting_room_g3",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Traditional",
+    "wall_color": "Warm White",
+    "upholstery": "Navy Blue",
+    "seating_layout": "Rows Along the Walls",
+    "flooring_type": "Herringbone Wood",
+    "lighting_scheme": "Wall Sconces",
+    "wall_decoration": "One Large Painting",
+    "accessory_theme": "Magazine Racks",
+    "acoustic_treatment": "Fabric Panels",
+    "window_treatment": "Wooden Shutters"
+   },
+   "style_note": {
+    "design style": "Classic Assurance: A dignified traditional waiting room that feels trustworthy, polished, and quietly upscale.",
+    "target mood": "Reassuring Formality: The room should feel composed, respectful, and reliably professional."
+   },
+   "reasons": {
+    "furniture_style": "Dark glossy wood with moulded details gives the waiting room a formal, trustworthy presence.",
+    "wall_color": "Soft warm white keeps the classic wood from feeling heavy and makes the room feel bright and respectful.",
+    "upholstery": "Deep blue upholstery feels dignified and timeless, which suits a traditional professional setting.",
+    "seating_layout": "Wall-lined chairs preserve a formal circulation pattern and keep the center of the room open.",
+    "flooring_type": "The patterned wood floor adds heritage character and pairs naturally with classic furniture.",
+    "lighting_scheme": "Warm wall lamps create a composed, hotel-like atmosphere that feels calm after dark.",
+    "wall_decoration": "A single substantial painting gives the room a formal focal point without clutter.",
+    "accessory_theme": "Reading material belongs in a traditional waiting room and reinforces the classic, service-oriented mood.",
+    "acoustic_treatment": "The acoustic panels make the reception wall quieter while reading as a refined upholstered finish.",
+    "window_treatment": "White shutters suit the classic style and give controlled daylight with a tidy, tailored look."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "waiting_room_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Mid-Century Modern",
+    "wall_color": "Dusty Blue",
+    "upholstery": "Cognac Leather",
+    "seating_layout": "Circle Around a Table",
+    "flooring_type": "Terrazzo",
+    "lighting_scheme": "Large Pendants",
+    "wall_decoration": "Geometric Colour Blocks",
+    "accessory_theme": "Pottery & Books Shelf",
+    "acoustic_treatment": "Cork Wall",
+    "window_treatment": "Bamboo Roman Shades"
+   },
+   "style_note": {
+    "design style": "Retro Optimism: A stylish mid-century waiting room that feels warm, lively, and design-savvy.",
+    "target mood": "Confident Warmth: The space should feel cheerful and curated, with a welcoming retro energy."
+   },
+   "reasons": {
+    "furniture_style": "Walnut tones and tapered legs capture the retro character that defines this playful, design-conscious room.",
+    "wall_color": "The soft greyish blue feels sophisticated with walnut and keeps the room lively but calm.",
+    "upholstery": "Warm tan-brown leather is a classic mid-century material that adds richness and comfort.",
+    "seating_layout": "A circular grouping encourages conversation and gives the room a relaxed lounge-like social center.",
+    "flooring_type": "The speckled floor is period-appropriate and adds subtle visual interest without overwhelming the furniture.",
+    "lighting_scheme": "Oversized pendants provide a bold mid-century gesture and a warm pool of light over the seating.",
+    "wall_decoration": "Graphic shapes echo the era's design language and make the back wall feel deliberately styled.",
+    "accessory_theme": "Handmade objects and books add curated personality and suit a cultured mid-century mood.",
+    "acoustic_treatment": "Cork behind the desk softens sound and brings in a retro material that feels authentic to the style.",
+    "window_treatment": "Woven shades warm the windows and reinforce the natural, vintage-inspired palette."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "waiting_room_g5",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "furniture_style": "Rattan & Cane",
+    "wall_color": "Warm White",
+    "upholstery": "Oatmeal Linen",
+    "seating_layout": "Small Clusters",
+    "flooring_type": "Wood-look Vinyl Planks",
+    "lighting_scheme": "Hidden Cove Glow",
+    "wall_decoration": "Living Green Wall",
+    "accessory_theme": "Pottery & Books Shelf",
+    "acoustic_treatment": "Cork Wall",
+    "window_treatment": "Bamboo Roman Shades"
+   },
+   "style_note": {
+    "design style": "Botanical Retreat: A relaxed waiting room inspired by natural materials and a softly resort-like feel.",
+    "target mood": "Restorative Ease: The room should feel sun-warmed, healthy, and gently immersive."
+   },
+   "reasons": {
+    "furniture_style": "Light tan woven furniture creates the breezy natural character that defines this restorative waiting room.",
+    "wall_color": "Soft warm walls let the rattan tones and greenery feel fresh and sunlit rather than busy.",
+    "upholstery": "The pale linen upholstery keeps the seating soft and organic, matching the relaxed natural materials.",
+    "seating_layout": "Small groupings feel intimate and informal, like a boutique retreat rather than a formal lobby.",
+    "flooring_type": "Light planks support the natural look while staying practical for a high-traffic waiting room.",
+    "lighting_scheme": "Warm hidden lighting makes the room feel cocooning at dusk and flatters the woven textures.",
+    "wall_decoration": "A dense plant wall is the most natural focal point for this botanical style and energizes the room.",
+    "accessory_theme": "Handmade objects and books add gentle, lived-in interest that suits a wellness-oriented atmosphere.",
+    "acoustic_treatment": "Cork adds warmth and acoustic softness while continuing the earthy material story.",
+    "window_treatment": "Bamboo shades feel natural and resort-like, and they filter light in a calm, relaxed way."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "waiting_room_g6",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "furniture_style": "Contemporary",
+    "wall_color": "Warm White",
+    "upholstery": "Slate Grey",
+    "seating_layout": "Small Clusters",
+    "flooring_type": "Large Ceramic Tiles",
+    "lighting_scheme": "Cool Bright Overhead",
+    "wall_decoration": "One Large Painting",
+    "accessory_theme": "Digital Info Screen",
+    "acoustic_treatment": "Plain Wall",
+    "window_treatment": "Venetian Blinds"
+   },
+   "style_note": {
+    "design style": "Sleek Clarity: A crisp contemporary waiting room that feels efficient, polished, and high-end.",
+    "target mood": "Polished Efficiency: The room should read as modern, controlled, and confidently professional."
+   },
+   "reasons": {
+    "furniture_style": "Glossy white forms, chrome legs, and glass surfaces create the clean, high-end look this room needs.",
+    "wall_color": "A soft neutral wall color keeps the glossy furniture from feeling sterile while still reading as minimal.",
+    "upholstery": "The darker grey upholstery grounds the bright finishes and gives the seating a professional, upscale tone.",
+    "seating_layout": "Clustered seating makes the space feel more hospitable than rows while staying orderly and modern.",
+    "flooring_type": "Large plain tiles emphasize clean lines and are easy to maintain in a polished public room.",
+    "lighting_scheme": "Even cool ceiling light makes the room feel crisp, bright, and efficiently managed.",
+    "wall_decoration": "A single restrained artwork keeps the room refined and avoids cluttering the minimalist composition.",
+    "accessory_theme": "A wall-mounted screen supports the contemporary, service-driven feel and keeps information visible.",
+    "acoustic_treatment": "A plain desk wall is enough in a minimal scheme and lets the furniture and lighting do the work.",
+    "window_treatment": "Metal blinds reinforce the sharp, modern character and control glare in a very direct way."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "waiting_room_g7",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Scandinavian",
+    "wall_color": "Blush Pink",
+    "upholstery": "Mustard Yellow",
+    "seating_layout": "L-Shaped Sofa Corner",
+    "flooring_type": "Herringbone Wood",
+    "lighting_scheme": "Large Pendants",
+    "wall_decoration": "Gallery Cluster",
+    "accessory_theme": "Magazine Racks",
+    "acoustic_treatment": "Fabric Panels",
+    "window_treatment": "Linen Side Panels"
+   },
+   "style_note": {
+    "design style": "Playful Nordic: A cheerful Scandinavian waiting room designed to feel friendly, soft, and a little more expressive.",
+    "target mood": "Cheerful Comfort: The room should feel approachable and gentle, with enough color to lift spirits."
+   },
+   "reasons": {
+    "furniture_style": "Pale blond wood keeps the room light and friendly, but here it can support a more cheerful, family-oriented expression.",
+    "wall_color": "The pale pink walls add warmth and personality while staying soft enough for a calm waiting room.",
+    "upholstery": "The bright golden-yellow upholstery brings a playful, optimistic accent that livens up the pastel envelope.",
+    "seating_layout": "A corner sofa creates a cozy landing zone and feels more social and home-like than individual chairs.",
+    "flooring_type": "The patterned wood floor adds warmth and a bit more visual richness, balancing the bolder color accents.",
+    "lighting_scheme": "Oversized pendants give the room a welcoming glow and add a slightly playful design note.",
+    "wall_decoration": "Many small framed pictures make the room feel personal and approachable, like a curated family space.",
+    "accessory_theme": "Magazines suit a casual, friendly waiting room and keep the setting relaxed rather than formal.",
+    "acoustic_treatment": "Soft acoustic panels help the livelier color scheme still feel comfortable and calm to sit in.",
+    "window_treatment": "Opaque linen curtains soften the windows and complement the pink-and-yellow palette with a gentle finish."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "waiting_room_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "furniture_style": "Industrial",
+    "wall_color": "Deep Green",
+    "upholstery": "Cognac Leather",
+    "seating_layout": "L-Shaped Sofa Corner",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Hidden Cove Glow",
+    "wall_decoration": "One Large Painting",
+    "accessory_theme": "Side Tables",
+    "acoustic_treatment": "Wood Slats",
+    "window_treatment": "Wooden Shutters"
+   },
+   "style_note": {
+    "design style": "Loft Lounge: An industrial waiting room softened into a lounge-like space with a more social, hospitality-driven mood.",
+    "target mood": "Relaxed Drama: The room should feel premium, moody, and comfortable, like a stylish city lounge."
+   },
+   "reasons": {
+    "furniture_style": "Black steel framing and dark wood give the room a loft-like backbone that suits a more upscale lounge interpretation.",
+    "wall_color": "The dark forest green walls make the industrial shell feel richer, warmer, and more immersive.",
+    "upholstery": "Warm leather seating softens the hard-edged frame materials and gives the room a premium lounge feel.",
+    "seating_layout": "A corner sofa creates a relaxed hospitality zone that feels more like a club lounge than a waiting hall.",
+    "flooring_type": "Concrete keeps the industrial identity clear while the softer furnishings lift it from austere to elegant.",
+    "lighting_scheme": "Indirect warm light makes the room feel moody and comfortable, which suits an evening lounge atmosphere.",
+    "wall_decoration": "A single large artwork gives the back wall a dramatic focal point while staying appropriate for a moody lounge.",
+    "accessory_theme": "Several side tables support the lounge setup and make the corner seating practical for drinks and belongings.",
+    "acoustic_treatment": "Vertical slats behind the desk add texture and acoustic control while echoing the room's linear industrial language.",
+    "window_treatment": "White louvred shutters give privacy and a tailored finish that keeps the loft from feeling too raw."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_waiting_room_c2",
+     "v4_p6prof_waiting_room_c3"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

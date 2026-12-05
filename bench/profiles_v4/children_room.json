@@ -1,0 +1,325 @@
+{
+ "scene_type": "children_room",
+ "version": "v4",
+ "num_profiles": 8,
+ "profiles": [
+  {
+   "g_id": "children_room_g1",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "feature_wall": "Plain Paint",
+    "wall_color": "Warm White",
+    "flooring_type": "Hardwood with Rug",
+    "bed_type": "House-Frame Bed",
+    "furniture_finish": "Natural Light Wood",
+    "storage_solution": "Wall Shelves",
+    "activity_zone": "Reading Nook",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Sheer Curtains",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Scandi Calm: A serene Nordic-style children room with natural materials, soft light, and very little visual clutter.",
+    "target mood": "Quiet Comfort: The room should feel bright, safe, and soothing for reading and winding down."
+   },
+   "reasons": {
+    "feature_wall": "A plain side wall keeps the room understated and lets the simple Scandinavian palette stay calm.",
+    "wall_color": "Warm white keeps the room airy and cozy without feeling stark.",
+    "flooring_type": "Light wood flooring with one rug gives the room warmth while preserving the clean Nordic look.",
+    "bed_type": "The house-frame bed adds a gentle, childlike touch without breaking the room's simple geometry.",
+    "furniture_finish": "Pale natural wood fits the Scandinavian preference for honest materials and a soft, organic feel.",
+    "storage_solution": "Open wall shelves keep toys and books accessible while maintaining the room's light, uncluttered look.",
+    "activity_zone": "A reading nook supports the quiet, cozy mood and suits a child who likes calm downtime.",
+    "lighting_scheme": "Strong daylight keeps the room fresh and relaxed, which suits the clean, minimal design.",
+    "window_treatment": "Sheer curtains soften the window without blocking the natural light that this style depends on.",
+    "decor_theme": "Bare surfaces reinforce the restrained, peaceful aesthetic and prevent the room from feeling busy."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "children_room_g2",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "feature_wall": "Geometric Shapes",
+    "wall_color": "Sky Blue",
+    "flooring_type": "Foam Play Mats",
+    "bed_type": "Bunk Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Cubby Grid",
+    "activity_zone": "Art & Craft Corner",
+    "lighting_scheme": "Playful Pendant",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Plush Toys"
+   },
+   "style_note": {
+    "design style": "Primary Playroom: A bold, energetic room built around bright color, active play, and graphic shapes.",
+    "target mood": "Happy Energy: The room should feel lively, cheerful, and stimulating from morning to evening."
+   },
+   "reasons": {
+    "feature_wall": "Large colorful triangles and squares add the playful graphic energy this style wants.",
+    "wall_color": "Sky blue balances the bright graphics with an open, cheerful backdrop.",
+    "flooring_type": "Foam play mats make the room soft, safe, and perfect for active play.",
+    "bed_type": "A bunk bed makes practical use of space and fits the fun, lively spirit of the room.",
+    "furniture_finish": "Primary-colored furniture strengthens the bold, toy-like feel of the whole room.",
+    "storage_solution": "A cubby grid keeps toys sorted in a colorful, playful way that suits an energetic child.",
+    "activity_zone": "An art corner matches the creative, hands-on mood and gives the child a place to make things.",
+    "lighting_scheme": "A colorful pendant lamp adds a strong focal point and reinforces the room's playful personality.",
+    "window_treatment": "Bold printed curtains continue the room's lively, graphic language.",
+    "decor_theme": "Many plush toys make the space feel fun, friendly, and soft around the edges."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "children_room_g3",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "feature_wall": "Floral Wallpaper",
+    "wall_color": "Blush Pink",
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Canopy Bed",
+    "furniture_finish": "White Painted",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Reading Nook",
+    "lighting_scheme": "Fairy Lights",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Plush Toys"
+   },
+   "style_note": {
+    "design style": "Cottage Whimsy: A soft storybook room with romantic details, cozy textures, and a gently whimsical charm.",
+    "target mood": "Dreamy Nest: The room should feel comforting, tender, and a little magical at bedtime."
+   },
+   "reasons": {
+    "feature_wall": "Dense floral wallpaper gives the room a sweet, storybook backdrop that suits a cottage mood.",
+    "wall_color": "Blush pink keeps the room soft and romantic without becoming too intense.",
+    "flooring_type": "Full carpet adds warmth and plushness, which supports the cozy cottage feeling.",
+    "bed_type": "A canopy bed creates a charming, sheltered sleeping corner that feels dreamy and special.",
+    "furniture_finish": "White-painted furniture keeps the room light and airy against the floral pattern and pink walls.",
+    "storage_solution": "A toy chest feels nostalgic and simple, which matches the old-fashioned cottage mood.",
+    "activity_zone": "A reading nook suits the quiet, tucked-away atmosphere of a whimsical bedtime room.",
+    "lighting_scheme": "Fairy lights give the room a soft magical glow that enhances the dreamy mood.",
+    "window_treatment": "Patterned curtains add a charming decorative layer that echoes the wallpaper's sweetness.",
+    "decor_theme": "Plush toys make the room feel huggable, cozy, and comforting for a child."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "children_room_g4",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "feature_wall": "Plain Paint",
+    "wall_color": "Sage Green",
+    "flooring_type": "Cork Floor",
+    "bed_type": "Low Floor Bed",
+    "furniture_finish": "Natural Light Wood",
+    "storage_solution": "Closed Cupboards",
+    "activity_zone": "Study Desk Station",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Learning Props"
+   },
+   "style_note": {
+    "design style": "Montessori Study: A practical, orderly room designed to support independence, calm routines, and focused learning.",
+    "target mood": "Calm Focus: The room should feel structured, clear, and quietly motivating."
+   },
+   "reasons": {
+    "feature_wall": "A plain wall keeps distractions low and lets the room function as a disciplined learning space.",
+    "wall_color": "Sage green is soothing and grounded, which helps the room feel calm and balanced.",
+    "flooring_type": "Cork is practical, quiet underfoot, and suits an educational room with a natural finish.",
+    "bed_type": "A low floor bed encourages independence and keeps the room simple and accessible.",
+    "furniture_finish": "Natural light wood fits the Montessori emphasis on honest materials and durability.",
+    "storage_solution": "Closed cupboards keep supplies organized and visually tidy, which supports concentration.",
+    "activity_zone": "A proper desk station gives the child a dedicated place for schoolwork and focused tasks.",
+    "lighting_scheme": "Strong daylight helps the room feel alert and supports reading and study.",
+    "window_treatment": "Wooden shutters feel sturdy and controlled, matching the room's orderly character.",
+    "decor_theme": "A chalkboard and world map reinforce the educational purpose of the room."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "children_room_g5",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "feature_wall": "Landscape Mural",
+    "wall_color": "Warm White",
+    "flooring_type": "Cork Floor",
+    "bed_type": "Canopy Bed",
+    "furniture_finish": "Rattan & Cane",
+    "storage_solution": "Wall Shelves",
+    "activity_zone": "Art & Craft Corner",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Bamboo Roman Shade",
+    "decor_theme": "Framed Prints"
+   },
+   "style_note": {
+    "design style": "Earthy Boho: A warm, relaxed room with organic textures, handmade character, and an easy creative spirit.",
+    "target mood": "Natural Ease: The room should feel cozy, grounded, and softly imaginative."
+   },
+   "reasons": {
+    "feature_wall": "A landscape mural brings in a nature-inspired focal point that suits the boho connection to the outdoors.",
+    "wall_color": "Warm white keeps the room soft and versatile so the mural and textures remain the stars.",
+    "flooring_type": "Cork adds an earthy materiality that works well with the boho, organic palette.",
+    "bed_type": "A canopy bed adds relaxed softness and a slightly romantic handmade feel.",
+    "furniture_finish": "Rattan and cane bring texture and a natural woven look that is central to boho style.",
+    "storage_solution": "Open wall shelves let baskets and books become part of the relaxed decorative scheme.",
+    "activity_zone": "An art corner suits the creative, handmade spirit of a boho room.",
+    "lighting_scheme": "Amber lamp light makes the room feel intimate and cozy in the evening.",
+    "window_treatment": "A bamboo shade reinforces the natural, layered material palette.",
+    "decor_theme": "Framed prints add a curated, artsy touch that feels collected rather than crowded."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "children_room_g6",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "feature_wall": "Landscape Mural",
+    "wall_color": "Sky Blue",
+    "flooring_type": "Hardwood with Rug",
+    "bed_type": "Bunk Bed",
+    "furniture_finish": "White Painted",
+    "storage_solution": "Wall Shelves",
+    "activity_zone": "Study Desk Station",
+    "lighting_scheme": "Bright Daylight",
+    "window_treatment": "Wooden Shutters",
+    "decor_theme": "Learning Props"
+   },
+   "style_note": {
+    "design style": "Adventure Explorer: A fresh, travel-inspired room that feels open, practical, and ready for discovery.",
+    "target mood": "Open Adventure: The room should feel bright, expansive, and full of curiosity."
+   },
+   "reasons": {
+    "feature_wall": "A mural of hills, trees, and sky creates the sense of an outdoorsy adventure landscape.",
+    "wall_color": "Sky blue extends the open-sky feeling and keeps the room light and adventurous.",
+    "flooring_type": "Light wood with a rug gives the room a grounded base while keeping it spacious.",
+    "bed_type": "A bunk bed feels practical and expedition-like, which suits an explorer theme.",
+    "furniture_finish": "White-painted furniture keeps the room crisp and bright so the mural stands out.",
+    "storage_solution": "Wall shelves work well for maps, books, and collected objects in an explorer room.",
+    "activity_zone": "A desk station supports map-reading, drawing, and other discovery-themed activities.",
+    "lighting_scheme": "Bright daylight makes the room feel open and ready for daytime exploration.",
+    "window_treatment": "Wooden shutters give the room a practical, cabin-like character that fits the adventure theme.",
+    "decor_theme": "A world map and chalkboard strengthen the sense of travel, discovery, and curiosity."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "children_room_g7",
+   "profile_kind": "coherent",
+   "split": "dev",
+   "attributes": {
+    "feature_wall": "Plain Paint",
+    "wall_color": "Warm White",
+    "flooring_type": "Hardwood with Rug",
+    "bed_type": "Single Bed",
+    "furniture_finish": "White Painted",
+    "storage_solution": "Closed Cupboards",
+    "activity_zone": "Reading Nook",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Blackout Roller Blind",
+    "decor_theme": "Bare Surfaces"
+   },
+   "style_note": {
+    "design style": "Minimal Nest: A pared-back modern room with soft edges, clean surfaces, and a composed, uncluttered look.",
+    "target mood": "Restful Minimal: The room should feel quiet, tidy, and visually light."
+   },
+   "reasons": {
+    "feature_wall": "A plain wall keeps the room visually calm and reinforces the minimal approach.",
+    "wall_color": "Warm white keeps the room gentle and clean without feeling sterile.",
+    "flooring_type": "Wood flooring with a single rug gives warmth while preserving the simple, modern feel.",
+    "bed_type": "A simple single bed is unobtrusive and fits the room's stripped-back layout.",
+    "furniture_finish": "White-painted furniture blends smoothly into the room and supports the minimalist palette.",
+    "storage_solution": "Closed cupboards hide clutter and keep the room feeling composed and orderly.",
+    "activity_zone": "A reading nook offers a quiet retreat without adding visual busyness.",
+    "lighting_scheme": "Soft amber lamp light makes the minimal room feel cozy rather than cold.",
+    "window_treatment": "A blackout roller blind is sleek and simple, which suits the restrained design.",
+    "decor_theme": "Bare surfaces keep the room intentionally uncluttered and calm."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  },
+  {
+   "g_id": "children_room_g8",
+   "profile_kind": "coherent",
+   "split": "test",
+   "attributes": {
+    "feature_wall": "Polka Dots",
+    "wall_color": "Sunny Yellow",
+    "flooring_type": "Wall-to-Wall Carpet",
+    "bed_type": "Low Floor Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Toy Chest",
+    "activity_zone": "Art & Craft Corner",
+    "lighting_scheme": "Playful Pendant",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Framed Prints"
+   },
+   "style_note": {
+    "design style": "Creative Pop: A lively art-forward room that mixes playful graphics with a bright, expressive color palette.",
+    "target mood": "Bold Cheer: The room should feel upbeat, imaginative, and ready for drawing and make-believe."
+   },
+   "reasons": {
+    "feature_wall": "Large colored polka dots give the room a playful graphic identity that feels youthful and fun.",
+    "wall_color": "Sunny yellow makes the room feel bright, optimistic, and full of creative energy.",
+    "flooring_type": "Full carpet softens the room and makes it comfortable for sitting, playing, and making art.",
+    "bed_type": "A low floor bed keeps the room casual and open, which fits a playful creative space.",
+    "furniture_finish": "Primary-colored furniture reinforces the room's lively, art-class spirit.",
+    "storage_solution": "A toy chest keeps supplies easy to access while preserving the room's energetic, simple layout.",
+    "activity_zone": "An art and craft corner is the natural center of a room meant for expression and making things.",
+    "lighting_scheme": "A colorful pendant lamp adds another cheerful graphic element overhead.",
+    "window_treatment": "Patterned curtains keep the window treatment as lively as the rest of the room.",
+    "decor_theme": "Framed prints let the room feel like a little gallery while still staying child-friendly."
+   },
+   "source": {
+    "calls": [
+     "v4_p6prof_children_room_c2"
+    ],
+    "prompt_version": "p6_v2"
+   }
+  }
+ ],
+ "date": "2026-11-02",
+ "generation": {
+  "model": "gpt-5.4-mini",
+  "reasoning_effort": "medium",
+  "prompt_version": "p6_v2"
+ }
+}

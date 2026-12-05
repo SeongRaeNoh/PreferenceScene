@@ -1,0 +1,537 @@
+{
+ "instance_id": "children_room_g2_p2",
+ "room_type": "children_room",
+ "split": "test",
+ "profile_id": "children_room_g2",
+ "query": "I’m hoping for light sky blue walls and that side wall covered in big coloured triangles and squares. Please give me the bunk bed, bright red, yellow, and blue furniture, the cubby grid for storage, and a big colourful pendant lamp hanging low in the middle. I’d also like a few large soft toys around so it feels friendly and fun for the twins.",
+ "persona": {
+  "name": "Lucas Almeida",
+  "age": 38,
+  "occupation": "Freelance illustrator and father of twin boys",
+  "lifestyle": "He works from home sketching book covers and magazine art, so he is used to bright ideas and a lot of visual stimulation. He is playful with his children after dinner, but he still needs the house to feel organized enough for deadlines and bedtime.",
+  "personality_traits": [
+   "inventive",
+   "patient",
+   "playful"
+  ],
+  "living_situation": "He lives in a family apartment with his husband and their five-year-old twins.",
+  "desires": [
+   "I want the room to feel bold and graphic, but still practical for twins and bedtime. Strong colour on the furniture, a bunk bed, and a cubby grid with fabric bins would make cleanup simple and the room feel lively. I’d also like a big colourful pendant lamp hanging low in the middle, plus a few large soft toys around to keep it friendly."
+  ],
+  "dislikes": [
+   "I don’t like dull rooms that feel made only for adults. I also dislike clutter with no system, because twins need storage that actually works. Too many random decorations or bare, empty surfaces would make the room feel messy and tired."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Geometric Shapes",
+  "wall_color": "Sky Blue",
+  "flooring_type": "Foam Play Mats",
+  "bed_type": "Bunk Bed",
+  "furniture_finish": "Bright Primary Colours",
+  "storage_solution": "Cubby Grid",
+  "activity_zone": "Art & Craft Corner",
+  "lighting_scheme": "Playful Pendant",
+  "window_treatment": "Patterned Curtains",
+  "decor_theme": "Plush Toys"
+ },
+ "revealed_attributes": [
+  "wall_color",
+  "bed_type",
+  "storage_solution",
+  "lighting_scheme",
+  "decor_theme"
+ ],
+ "taste_narrative": "My boys would thrive in a room that feels lively and full of colour, but still tidy enough for real life. I want the long side wall painted with big coloured triangles and squares, the other walls in a clear pale blue, and the whole floor covered in bright interlocking foam squares in several colours. Two beds stacked with a ladder would work beautifully, especially with furniture painted in red, yellow, and blue. I like a grid of square cubbies with coloured fabric bins, plus an easel and a small table with art supplies. A large colourful pendant lamp should hang low in the middle, with bold printed curtains and plenty of large soft toys on the bed and floor.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6",
+   "v4_write_children_room_c8"
+  ],
+  "revisions": 2
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "bed_type",
+    "value": "Bunk Bed",
+    "match": "bunk bed"
+   },
+   {
+    "attribute": "storage_solution",
+    "value": "Cubby Grid",
+    "match": "cubby grid"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "wall_color",
+    "value": "Sky Blue",
+    "match": "sky blue"
+   },
+   {
+    "attribute": "bed_type",
+    "value": "Bunk Bed",
+    "match": "bunk bed"
+   },
+   {
+    "attribute": "storage_solution",
+    "value": "Cubby Grid",
+    "match": "cubby grid"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 120,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Geometric Shapes",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 1.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Foam Play Mats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 1.0
+     }
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 1.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 0.0,
+      "Bright Primary Colours": 1.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 1.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 1.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 1.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 1.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2355
+  },
+  "stated_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1635
+  },
+  "narrative_qwen": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Geometric Shapes",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Foam Play Mats",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "77f484aeb0c4b964",
+   "answer": {
+    "feature_wall": "Geometric Shapes",
+    "wall_color": "Sky Blue",
+    "flooring_type": "Foam Play Mats",
+    "bed_type": "Bunk Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Cubby Grid",
+    "activity_zone": "Art & Craft Corner",
+    "lighting_scheme": "Playful Pendant",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Plush Toys"
+   },
+   "prompt_tokens": 1505,
+   "completion_tokens": 111
+  },
+  "stated_qwen": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "aa37d46125fe11d9",
+   "answer": {
+    "wall_color": "Sky Blue",
+    "bed_type": "Bunk Bed",
+    "storage_solution": "Cubby Grid",
+    "lighting_scheme": "Playful Pendant",
+    "decor_theme": "Plush Toys"
+   },
+   "prompt_tokens": 1138,
+   "completion_tokens": 54
+  },
+  "narrative_glm": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Geometric Shapes",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Foam Play Mats",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "Bright Primary Colours",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Art & Craft Corner",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Patterned Curtains",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "77f484aeb0c4b964",
+   "answer": {
+    "feature_wall": "Geometric Shapes",
+    "wall_color": "Sky Blue",
+    "flooring_type": "Foam Play Mats",
+    "bed_type": "Bunk Bed",
+    "furniture_finish": "Bright Primary Colours",
+    "storage_solution": "Cubby Grid",
+    "activity_zone": "Art & Craft Corner",
+    "lighting_scheme": "Playful Pendant",
+    "window_treatment": "Patterned Curtains",
+    "decor_theme": "Plush Toys"
+   },
+   "prompt_tokens": 1443,
+   "completion_tokens": 110
+  },
+  "stated_glm": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Cubby Grid",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Playful Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Plush Toys",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "aa37d46125fe11d9",
+   "answer": {
+    "wall_color": "Sky Blue",
+    "bed_type": "Bunk Bed",
+    "storage_solution": "Cubby Grid",
+    "lighting_scheme": "Playful Pendant",
+    "decor_theme": "Plush Toys"
+   },
+   "prompt_tokens": 1086,
+   "completion_tokens": 53
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 5,
+   "narrative_words": 120,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Lucas likes bold, graphic rooms with strong color, visual energy, and practical storage for active kids. The bunk bed, bright primary furniture, craft corner, and expressive, playful atmosphere of g2 fit his twins and his illustrator eye best.",
+  "persona_index": 3,
+  "call": "v4_assign_children_room_c2"
+ }
+}

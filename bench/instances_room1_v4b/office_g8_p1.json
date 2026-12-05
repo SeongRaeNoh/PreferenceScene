@@ -1,0 +1,200 @@
+{
+ "instance_id": "office_g8_p1",
+ "room_type": "office",
+ "split": "test",
+ "profile_id": "office_g8",
+ "query": "Can you make the office feel stylish and edited, with a soft rosy note and a bit of texture? I want it polished enough for client calls, but still relaxed and a little surprising.",
+ "persona": {
+  "name": "Chloe Bernard",
+  "age": 28,
+  "occupation": "Creative director at a boutique advertising studio",
+  "lifestyle": "She works irregular hours, hosts small review sessions at home, and keeps a careful eye on colors, textures, and presentation. She lives alone in a city apartment and likes her surroundings to feel edited but never dull.",
+  "personality_traits": [
+   "expressive",
+   "polished",
+   "playful"
+  ],
+  "living_situation": "A one-bedroom apartment with one room set aside for client calls and concept development.",
+  "desires": [
+   "She wants a room with a soft rosy note, a textured feature wall, and furniture that feels sleek but not severe.",
+   "She likes a relaxed seating area where people can talk through ideas without formal distance.",
+   "She wants the room to feel gallery-like, stylish, and slightly surprising without becoming messy."
+  ],
+  "dislikes": []
+ },
+ "hidden_profile": {
+  "wall_color": "Blush Pink",
+  "feature_wall": "Fabric Panels",
+  "flooring_type": "Carpet Tiles",
+  "lighting_scheme": "Hidden Cove Glow",
+  "furniture_style": "Contemporary",
+  "desk_type": "Standing Desk",
+  "storage_solution": "Low Credenza",
+  "seating_area": "Lounge Sofa",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Abstract Paintings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want my office to feel edited, polished, and a little playful. I’d have the painted walls in a pale, soft pink, and the back wall covered in a grid of raised fabric-covered panels for that tailored texture I love. The floor should be square grey carpet tiles laid in a neat grid, with soft light glowing from hidden strips along the tops of the walls and the windows kept dark at night. I want glossy white furniture with chrome legs and glass tabletops, all in clean, simple shapes. A tall standing-height desk with a high stool, a long low cabinet against the wall, a two-seat sofa with a low coffee table, thin see-through white curtains, and large bright abstract paintings would finish it.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c2",
+   "v4_narratives_office_c2",
+   "v4_write_office_c3",
+   "v4_write_office_c5"
+  ],
+  "revisions": 4,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 4,
+   "results": {
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Fabric Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Carpet Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Carpet Tiles": 1.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "desk_type": {
+     "pred": "Standing Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 0.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 1.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Credenza",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 1.0
+     }
+    },
+    "seating_area": {
+     "pred": "Lounge Sofa",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 1.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 1.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2643
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Chloe wants something stylish, expressive, and a little surprising, which is exactly the tone of the Boutique Creative profile. The blush pink walls, textured feature wall, and sleek furniture create the polished-but-playful look she would curate for client calls and concept work.",
+  "persona_index": 14,
+  "call": "v4_assign_office_c1"
+ }
+}

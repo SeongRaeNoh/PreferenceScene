@@ -1,0 +1,241 @@
+{
+ "scene_type": "office",
+ "version": "v3",
+ "attributes": {
+  "wall_color": [
+   "Warm White",
+   "Dusty Blue",
+   "Terracotta",
+   "Deep Green",
+   "Charcoal",
+   "Blush Pink"
+  ],
+  "feature_wall": [
+   "Plain Paint",
+   "Exposed Brick",
+   "Wood Slats",
+   "Fabric Panels",
+   "Raw Concrete"
+  ],
+  "flooring_type": [
+   "Wide Plank Hardwood",
+   "Herringbone Parquet",
+   "Carpet Tiles",
+   "Polished Concrete",
+   "Cork Tiles"
+  ],
+  "lighting_scheme": [
+   "Bright Daylight",
+   "Cool Bright Overhead",
+   "Warm Lamp Glow",
+   "Green Banker's Lamps",
+   "Hidden Cove Glow"
+  ],
+  "furniture_style": [
+   "Scandinavian",
+   "Industrial",
+   "Mid-Century Modern",
+   "Traditional",
+   "Art Deco",
+   "Contemporary"
+  ],
+  "desk_type": [
+   "Executive Desk",
+   "L-Shaped Desk",
+   "Twin Facing Desks",
+   "Standing Desk"
+  ],
+  "storage_solution": [
+   "Filing Cabinets",
+   "Floor-to-Ceiling Bookshelves",
+   "Cube Shelving",
+   "Low Credenza"
+  ],
+  "seating_area": [
+   "Meeting Table",
+   "Lounge Sofa",
+   "Reading Armchair",
+   "No Extra Seating"
+  ],
+  "window_treatment": [
+   "Sheer Curtains",
+   "Linen Side Panels",
+   "Venetian Blinds",
+   "Blackout Roller Blind",
+   "Wooden Shutters"
+  ],
+  "decor_theme": [
+   "Bare Surfaces",
+   "Indoor Plants",
+   "Abstract Paintings",
+   "Whiteboard & Pinboard",
+   "Framed Photographs"
+  ]
+ },
+ "descriptions": {
+  "wall_color": {
+   "Warm White": "Where the walls are painted, they are a soft, warm white.",
+   "Dusty Blue": "Where the walls are painted, they are a soft greyish blue.",
+   "Terracotta": "Where the walls are painted, they are a warm orange-brown clay colour.",
+   "Deep Green": "Where the walls are painted, they are a dark forest green.",
+   "Charcoal": "Where the walls are painted, they are a very dark grey, almost black.",
+   "Blush Pink": "Where the walls are painted, they are a pale, soft pink."
+  },
+  "feature_wall": {
+   "Plain Paint": "The back wall is painted like the other walls, with no special finish.",
+   "Exposed Brick": "The back wall is bare brick with visible mortar lines.",
+   "Wood Slats": "The back wall is covered with narrow vertical wooden slats.",
+   "Fabric Panels": "The back wall is covered with a grid of raised fabric-covered panels.",
+   "Raw Concrete": "The back wall is bare cast concrete with visible formwork marks."
+  },
+  "flooring_type": {
+   "Wide Plank Hardwood": "Wide, straight wooden floorboards.",
+   "Herringbone Parquet": "Wooden blocks laid in a zigzag herringbone pattern.",
+   "Carpet Tiles": "Square grey carpet tiles laid in a grid.",
+   "Polished Concrete": "A smooth polished concrete floor with a soft sheen.",
+   "Cork Tiles": "A speckled light-brown cork floor."
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "Strong daylight streams through the windows; no lamps are lit.",
+   "Cool Bright Overhead": "Evening light: bright, cool bluish-white light from ceiling spotlights fills the room evenly; the windows are dark.",
+   "Warm Lamp Glow": "Evening light: floor and table lamps glow amber and the windows are dark.",
+   "Green Banker's Lamps": "Evening: brass lamps with green glass shades glow on the desk; the windows are dark.",
+   "Hidden Cove Glow": "Evening: soft light glows from hidden strips along the top of the walls; the windows are dark."
+  },
+  "furniture_style": {
+   "Scandinavian": "Pale blond wood furniture with slim, round, tapered legs and soft, simple shapes.",
+   "Industrial": "Furniture with black steel frames and dark, rough wood tops.",
+   "Mid-Century Modern": "Warm orange-brown walnut furniture on angled, tapered legs.",
+   "Traditional": "Very dark, glossy wood furniture with turned legs and carved mouldings.",
+   "Art Deco": "Black lacquered furniture with curved shapes and shiny brass trim.",
+   "Contemporary": "Glossy white furniture with chrome legs and glass tabletops in flat, plain shapes."
+  },
+  "desk_type": {
+   "Executive Desk": "A large, heavy desk with a closed front panel faces the door, with a chair behind it.",
+   "L-Shaped Desk": "An L-shaped desk with a long top and a shorter side top at a right angle.",
+   "Twin Facing Desks": "Two desks are pushed together face to face, each with its own chair.",
+   "Standing Desk": "A tall desk at standing height, with a high stool instead of a chair."
+  },
+  "storage_solution": {
+   "Filing Cabinets": "Tall, narrow cabinets of deep drawers stand side by side against the wall.",
+   "Floor-to-Ceiling Bookshelves": "Bookshelves filled with books and binders cover most of a wall from floor to ceiling.",
+   "Cube Shelving": "A low grid of square open cubbies holds boxes and binders.",
+   "Low Credenza": "A long, low cabinet with closed doors stands against the wall."
+  },
+  "seating_area": {
+   "Meeting Table": "A round table with four chairs stands away from the desk.",
+   "Lounge Sofa": "A two-seat sofa and a low coffee table stand away from the desk.",
+   "Reading Armchair": "One armchair with a footstool and a small side table stands in a corner.",
+   "No Extra Seating": "The floor away from the desk is left empty; there are no seats besides those at the desk."
+  },
+  "window_treatment": {
+   "Sheer Curtains": "Thin, see-through white curtains hang at the windows.",
+   "Linen Side Panels": "Opaque beige linen curtains hang at both sides of each window.",
+   "Venetian Blinds": "Horizontal metal slat blinds cover the windows.",
+   "Blackout Roller Blind": "Dark solid roller blinds are pulled halfway down the windows.",
+   "Wooden Shutters": "White louvred shutter panels cover the windows."
+  },
+  "decor_theme": {
+   "Bare Surfaces": "No pictures, plants, boards or ornaments anywhere in the room.",
+   "Indoor Plants": "Many potted plants stand on the floor and on the furniture or hang from the ceiling.",
+   "Abstract Paintings": "Large, bright abstract paintings hang on the walls.",
+   "Whiteboard & Pinboard": "A large whiteboard with writing and a cork pinboard covered in notes hang on the walls.",
+   "Framed Photographs": "Black-and-white photographs in thin black frames with white borders hang on the walls."
+  }
+ },
+ "definitions": {
+  "wall_color": "The paint colour of the walls (every wall except the feature wall when the feature wall has its own finish).",
+  "feature_wall": "The finish of the back wall, the window wall opposite the door.",
+  "flooring_type": "The floor surface of the room.",
+  "lighting_scheme": "The light sources that are visible and lit, and the colour and brightness of the light in the room.",
+  "furniture_style": "The design of the furniture: the desk, the frames of the chairs and seats, the tables and the storage furniture, with their wood, metal or lacquer finish; not the seat fabric.",
+  "desk_type": "The form of the work desk or desks, with the desk chair or stool that belongs to it.",
+  "storage_solution": "Which storage furniture the room has and where it stands; not its finish.",
+  "seating_area": "Which seats stand in the part of the room away from the desk, and how they are grouped.",
+  "window_treatment": "What covers the windows.",
+  "decor_theme": "The decorative objects on the walls, shelves, desk and floor, other than books, binders and boxes."
+ },
+ "groups": {
+  "wall_color": "envelope",
+  "feature_wall": "envelope",
+  "flooring_type": "envelope",
+  "lighting_scheme": "lighting",
+  "furniture_style": "furniture",
+  "desk_type": "furniture",
+  "storage_solution": "furniture",
+  "seating_area": "spatial",
+  "window_treatment": "soft_furnishings",
+  "decor_theme": "accessories"
+ },
+ "operators": {
+  "wall_color": {
+   "Warm White": "spec3.WALL['Warm White'] (shared table, copied as office3.WALL_OF): paint of every wall (realize.room_dict)",
+   "Dusty Blue": "spec3.WALL['Dusty Blue'] (shared table, copied as office3.WALL_OF): paint of every wall (realize.room_dict)",
+   "Terracotta": "spec3.WALL['Terracotta'] (shared table, copied as office3.WALL_OF): paint of every wall (realize.room_dict)",
+   "Deep Green": "spec3.WALL['Deep Green'] (shared table, copied as office3.WALL_OF): paint of every wall (realize.room_dict)",
+   "Charcoal": "spec3.WALL['Charcoal'] (shared table, copied as office3.WALL_OF): paint of every wall (realize.room_dict)",
+   "Blush Pink": "spec3.WALL['Blush Pink'] (shared table, copied as office3.WALL_OF): paint of every wall (realize.room_dict)"
+  },
+  "feature_wall": {
+   "Plain Paint": "no cover on wall 2 (painted like the other walls)",
+   "Exposed Brick": "spec3.FEATURE['Exposed Brick']: acg:Bricks051 skin over wall 2, split around the windows (living3.feature_wall)",
+   "Wood Slats": "office3.feature_slats: narrow vertical acg:Wood048 slats (living3._slats, pitch 0.085 m) over the full-height spans of wall 2 and the strips below the sills and above the window heads",
+   "Fabric Panels": "library3.feature_panels (panels3='fabric'): grid of raised felt panels, fixed grey-blue colours, over the spans and strips of wall 2",
+   "Raw Concrete": "spec3.FEATURE['Raw Concrete']: acg:Concrete031 skin over wall 2 + formwork joints and tie holes on the full-height spans (living3.feature_wall)"
+  },
+  "flooring_type": {
+   "Wide Plank Hardwood": "floor surface acg:WoodFloor051",
+   "Herringbone Parquet": "floor surface acg:WoodFloor034 (the herringbone surface of the gallery and waiting room)",
+   "Carpet Tiles": "office3.floor_cover: grey quarter-turned carpet-tile skin, fixed colours (copy of the waiting-room Carpet Tiles), over acg:Carpet004",
+   "Polished Concrete": "floor surface acg:Concrete030 + the shared low-roughness gloss skin (rooms.surfaces)",
+   "Cork Tiles": "floor surface acg:Cork002 (library Cork Tiles)"
+  },
+  "lighting_scheme": {
+   "Bright Daylight": "day: window 400 W at 6000 K, no lamp objects, HDRI reading_room (spec3.LIGHT3 + hdri)",
+   "Cool Bright Overhead": "night: 12 ceiling downlights at 6500 K, ceiling 400 W, dark windows and night backdrop (spec3.LIGHT3, living3.fixtures3 downlights)",
+   "Warm Lamp Glow": "night: a glowing table lamp on each lamp slot of the desk tops (two per desk, one per twin desk) + one floor lamp right of the desk zone, shades 2000 K (spec3.LIGHT3 with one floor lamp; office3.desks lamp slots), dark windows",
+   "Green Banker's Lamps": "night: library3.banker_lamp (brass, green glass shade) on the lamp slots of the desk tops, 2 per room (office3._post), dark windows (library3 LIGHT_LIB value)",
+   "Hidden Cove Glow": "night: hidden LED cove strips along the top of walls 2 and 3, 2900 K, dark windows (spec3.LIGHT3, fixtures3 cove_bright)"
+  },
+  "furniture_style": {
+   "Scandinavian": "kit scandi of library3.KIT_LIB (pale blond oak, wood_mul #d3b88b): desks, storage, tables and seat frames on round tapered legs",
+   "Industrial": "kit industrial of library3.KIT_LIB: black steel frames, posts and drawer fronts with dark rough wood tops and panels",
+   "Mid-Century Modern": "kit midcentury of library3.KIT_LIB (walnut, wood_mul #78482a): angled tapered legs, brass pulls",
+   "Traditional": "kit traditional of library3.KIT_LIB (dark glossy acg:Wood067): turned legs, plinths, crowns, raised panels, brass knobs",
+   "Art Deco": "kit artdeco of library3.KIT_LIB: black lacquer (waiting_room3.kmats) with brass bands, edges and shoes, rounded panel ends",
+   "Contemporary": "kit contemporary of library3.KIT_LIB: white gloss bodies, chrome legs and plinths, glass desk and table tops"
+  },
+  "desk_type": {
+   "Executive Desk": "office3.exec_desk3 1.8 x 0.85 x 0.76 m: two drawer pedestals joined by a closed front panel facing the door (camera); kit office chair (library3.office_chair3) behind it",
+   "L-Shaped Desk": "office3.l_desk3: main top 1.6 x 0.7 m along the back and a 0.55 x 1.0 m return at a right angle toward the door, drawer unit under the return; kit office chair inside the L",
+   "Twin Facing Desks": "two library3.desk3 desks 1.3 x 0.65 m pushed together at their backs, one kit office chair on each outer side, the chairs facing each other",
+   "Standing Desk": "office3.stand_desk3: top at 1.08 m on tall kit legs or a chrome column frame with a footrest bar; one high stool (office3.tall_stool3, seat 0.75 m) on the user's side"
+  },
+  "storage_solution": {
+   "Filing Cabinets": "4 office3.filing3 cabinets 0.47 x 0.6 x 1.32 m side by side on wall 3, 4 drawers each with pulls and label cards (bedroom3.dresser3 drawer pattern)",
+   "Floor-to-Ceiling Bookshelves": "library3.builtin_run on wall 3 from the front corner to y 3.3 m (4 units, 2.7 m tall, no ladder; the back 1.1 m of wall 3 stays painted as in the library), books and binder rows in fixed colours",
+   "Cube Shelving": "office3.cube3: 4 x 3 grid of 0.4 m open cubes, 1.6 x 1.2 m, on wall 3, fabric storage boxes and upright binders in fixed colours",
+   "Low Credenza": "office3.credenza3 1.8 x 0.45 x 0.75 m on wall 3 with closed doors (kit3.sideboard; industrial and Art Deco variants here)"
+  },
+  "seating_area": {
+   "Meeting Table": "round kit table 1.1 m, 0.75 m high (waiting_room3.round_table3) + 4 armless kit chairs (waiting_room3.chair3) around it, left part of the room",
+   "Lounge Sofa": "two-seat kit sofa (waiting_room3.chair3 n=2) facing the door under the left window + library3.coffee_table3 in front of it",
+   "Reading Armchair": "kit armchair (waiting_room3.chair3) in the back-left corner + footstool (waiting_room3.stool3) + library3.side_table3",
+   "No Extra Seating": "no objects in the seating zone"
+  },
+  "window_treatment": {
+   "Sheer Curtains": "spec3.WINDOW3 sheer, one closed translucent white layer per window (R.sheer_closed3)",
+   "Linen Side Panels": "spec3.WINDOW3 beige linen side panels #cdb894 at both sides of each window",
+   "Venetian Blinds": "spec3.WINDOW3 steel slat blinds over each window",
+   "Blackout Roller Blind": "office3.roller_blinds: navy roller blinds pulled halfway down (children-room roller blind copy)",
+   "Wooden Shutters": "spec3.WINDOW3 white louvred shutter panels over each window"
+  },
+  "decor_theme": {
+   "Bare Surfaces": "no decor objects",
+   "Indoor Plants": "office3.plants: 2 tall catalogue floor plants (fixed picks), 2 procedural hanging planters, up to 6 small potted plants on the desk, storage and table tops",
+   "Abstract Paintings": "2 large bright procedural canvases (build.painting, unframed, gallery BRIGHT colours): 1.15 x 0.95 m on wall 2 left of the windows, 0.85 x 1.12 m on the back of wall 3",
+   "Whiteboard & Pinboard": "office3.whiteboard3 1.2 x 0.9 m (writing, diagram and chart in blue, red, black and green markers) on wall 2 + office3.pinboard3 0.95 x 0.75 m cork with coloured paper notes on wall 3",
+   "Framed Photographs": "6 office3.photo3 black-and-white prints (gallery photo kind: greyscale print, white mat, thin black frame): 4 on wall 2, 2 on wall 3"
+  }
+ }
+}
