@@ -5,6 +5,22 @@
 
 Seongrae Noh, RyunHa Lee, HyeongYeop Kang
 
+<p align="center">
+  <img src="assets/teaser.jpg" alt="Four simulated users of the test set, each with a persona summary, the 3D room that PreferenceScene reached after three feedback turns, and a quote from the instruction" width="100%">
+</p>
+
+*PreferenceScene designs a room for the person who asks. Four simulated users of our test set, each with a summary of
+the persona, the 3D scene that PreferenceScene reached after three turns, and a quote from the instruction. Insets: the
+whole scene.*
+
+PreferenceScene addresses personalized indoor scene synthesis under hidden user preferences: over several turns, the
+system shows a 3D scene, and the user, who sees only rendered images of the scene, replies with brief free-form feedback
+and a satisfaction score. A large language model keeps an explicit estimate of the user's preferences for every design
+attribute of the room and, after each turn, infers the taste behind the feedback and revises the whole estimate,
+including the parts that the feedback does not mention. A scene instantiation module builds every estimated value as its
+own part of the room (surfaces, lighting, textiles, furniture and their arrangement), so that each part can follow the
+user's preferences.
+
 This repository holds the code of PreferenceScene and the test instances of its benchmark: the method (plan update
 from user feedback with a decision model), scene instantiation (plan to 3D scene description), the Blender renderer, the
 simulated user, and the evaluator (pAMR). Section references ("Sec. 4", "Appendix B.3") point to the
