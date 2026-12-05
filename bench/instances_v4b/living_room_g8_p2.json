@@ -1,0 +1,207 @@
+{
+ "instance_id": "living_room_g8_p2",
+ "room_type": "living_room",
+ "split": "dev",
+ "profile_id": "living_room_g8",
+ "query": "Please design the living room to feel lively, welcoming, and prepared for guests. I’d like it to have a bit of energy and a strong sense of style without sacrificing comfort.",
+ "persona": {
+  "name": "Farah El-Sayed",
+  "age": 41,
+  "occupation": "Event planner",
+  "lifestyle": "Farah spends her working life coordinating color, timing, and people, so at home she likes a room with a little theater. She lives with her teenage daughter and often hosts family and friends for dinner or game nights. Her taste is bold but practical, and she wants the living room to feel ready for company without losing comfort.",
+  "personality_traits": [
+   "confident",
+   "hospitable",
+   "energetic"
+  ],
+  "living_situation": "She lives with her daughter in a city apartment and uses the living room for both everyday life and entertaining.",
+  "desires": [
+   "She wants glossy surfaces, a strong wall finish, and seating in a bright fabric that instantly lifts the room.",
+   "She likes the idea of a large pendant over the main seating area and a separate dining zone nearby for hosting.",
+   "She would enjoy a patterned floor covering and framed art hung closely together because they make the room feel lively and intentional."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel blank or too polite to be memorable.",
+   "She does not enjoy bland color schemes that drain energy from the space.",
+   "She avoids interiors that feel underdressed when friends come over."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Contemporary",
+  "wall_color": "Blush Pink",
+  "feature_wall": "Patterned Wallpaper",
+  "flooring": "Large Patterned Rug",
+  "upholstery": "Mustard Yellow",
+  "seating_config": "Sofa & Accent Chairs",
+  "layout_type": "Lounge + Dining",
+  "lighting_scheme": "Large Pendant",
+  "window_treatment": "Linen Side Panels",
+  "decor_theme": "Gallery Wall"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room with a little theatre, but it still has to work for real life. Glossy white furniture with chrome legs and glass tabletops in flat plain shapes gives me that clean base, with pale soft pink walls and a back wall covered in bold repeating wallpaper. I want a large rug with a bold repeating pattern and border, bright golden-yellow fabric seats, and one sofa with two separate armchairs. The space should be divided into a small seating area and a dining table with chairs in the other half. One low decorative pendant should light the seats at night, the windows should stay dark behind opaque beige linen curtains at both sides, and many framed pictures should be grouped closely on one wall.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_living_room_c4",
+   "v4_write_living_room_c4",
+   "v4_narratives_living_room_c4",
+   "v4_write_living_room_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_living_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Patterned Wallpaper",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Patterned Wallpaper": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring": {
+     "pred": "Large Patterned Rug",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Polished Concrete": 0.0,
+      "Large Format Tile": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Large Patterned Rug": 1.0
+     }
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 1.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_config": {
+     "pred": "Sofa & Accent Chairs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large U-Sectional": 0.0,
+      "Sofa & Accent Chairs": 1.0,
+      "Classic 3-Piece Set": 0.0,
+      "Low Floor Cushions": 0.0,
+      "Paired Loveseats": 0.0,
+      "Bench & Ottoman Cluster": 0.0
+     }
+    },
+    "layout_type": {
+     "pred": "Lounge + Dining",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Conversation Circle": 0.0,
+      "TV-Facing": 0.0,
+      "Wall-Lined": 0.0,
+      "Lounge + Dining": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.01,
+      "Large Pendant": 0.99,
+      "Cool Bright Overhead": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Gallery Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Pieces": 0.0,
+      "Gallery Wall": 1.0,
+      "Indoor Jungle": 0.0,
+      "Collector Shelves": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2804
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Farah wants a room with energy, gloss, strong color, and a clear hosting function, which g8 delivers well. Its bright upholstery, dramatic pendant, patterned rug, and nearby dining zone fit her event-planning instinct for theatrical but practical entertaining. The room feels memorable and ready for guests.",
+  "persona_index": 15,
+  "call": "v4_assign_living_room_c4"
+ }
+}

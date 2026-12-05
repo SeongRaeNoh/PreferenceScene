@@ -1,0 +1,199 @@
+{
+ "instance_id": "bedroom_g1_p2",
+ "room_type": "bedroom",
+ "split": "dev",
+ "profile_id": "bedroom_g1",
+ "query": "I’m after a bedroom that feels clean and restful, with a light palette and nothing unnecessary going on. It should be practical, quiet, and easy to keep in order.",
+ "persona": {
+  "name": "Omar Rahman",
+  "age": 29,
+  "occupation": "IT support lead at a university",
+  "lifestyle": "Omar works long hours solving problems for students and staff, so home has to feel like the opposite of his job: simple, restful, and easy to keep in shape. On weekends he cooks, runs, and reorganizes his apartment with almost meditative care.",
+  "personality_traits": [
+   "practical",
+   "quietly ambitious",
+   "clean-minded"
+  ],
+  "living_situation": "He rents a compact flat with his partner and has one room that functions as a true shut-the-door bedroom.",
+  "desires": [
+   "He wants a room with a light, calm palette and clean lines so his mind can switch off quickly at night.",
+   "He prefers useful furniture over decoration, especially a sensible chest of drawers and a bed that feels neatly anchored in the room.",
+   "He likes the idea of soft fabrics, minimal ornament, and a private corner that feels composed rather than fashionable."
+  ],
+  "dislikes": [
+   "He dislikes clutter on surfaces because it makes the room feel unfinished to him.",
+   "He does not enjoy ornate furniture, heavy patterns, or anything that makes the room feel visually noisy.",
+   "He avoids bedrooms that feel overly dramatic or too precious to actually live in."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Hardwood",
+  "bed_frame_material": "Upholstered Fabric",
+  "bedding": "Crisp White",
+  "storage_solution": "Built-in Wardrobe Wall",
+  "furniture_layout": "Centred Symmetrical",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Sheer Curtains",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "After a long day fixing problems for everyone else, I want my bedroom to feel simple and composed. The painted walls should be a soft ivory-white, and the back wall should match the rest, with no special treatment. Straight wooden floorboards, a bed with a thick padded, fabric-covered headboard and frame, and plain white duvet and pillows would keep it clean and restful. I want one entire wall of closed wardrobe doors, and the bed centred on the back wall with matching bedside tables and lamps on both sides. In the evening, the lamps should give off amber light, the window should be dark behind thin see-through white curtains, and there should be nothing decorative on display.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c7"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 1.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Upholstered Fabric",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 0.0,
+      "Upholstered Fabric": 1.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Crisp White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 1.0,
+      "Sage Green": 0.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Built-in Wardrobe Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 1.0,
+      "Freestanding Dresser": 0.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Centred Symmetrical",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 1.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 0.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Bedside Reading Lights": 0.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Sheer Curtains",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 1.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Statement Art": 0.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2503
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Omar wants a simple, calm bedroom with clean lines and useful furniture, and this profile gives him exactly that without any visual noise. The built-in storage, crisp white bedding, and symmetrical layout suit his practical, clean-minded approach to home.",
+  "persona_index": 1,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

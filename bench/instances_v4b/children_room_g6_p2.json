@@ -1,0 +1,195 @@
+{
+ "instance_id": "children_room_g6_p2",
+ "room_type": "children_room",
+ "split": "dev",
+ "profile_id": "children_room_g6",
+ "query": "I need a children’s room that’s efficient, calm, and easy to live with, even if our situation changes later. Please keep it practical, uncluttered, and restful for sleep.",
+ "persona": {
+  "name": "Omar Nasser",
+  "age": 42,
+  "occupation": "Civil engineer who frequently relocates for projects",
+  "lifestyle": "His work life is practical and mobile, so he values furniture and room layouts that can adapt easily. At home he tries to keep things simple for his children, especially at night when everyone needs quiet and a good routine.",
+  "personality_traits": [
+   "practical",
+   "adaptable",
+   "protective"
+  ],
+  "living_situation": "He lives with his wife and two children in a rental house that may be temporary for a few years.",
+  "desires": [
+   "He wants the room to feel efficient and calm, with a mural-like scene of hills and trees, simple white furniture, and a sleeping setup for two children that does not take up too much floor space. He would like a dark window shade for naps and early sun, plus storage that keeps toys and school things out of sight. The room should feel easy to maintain as their lives keep changing.",
+   "He prefers a layout that works hard without looking cold. He likes the idea of a few baskets, a small rug, and almost no wall clutter. The room should stay restful even when the family is packing for another move.",
+   "He is happiest with a room that is flexible, uncluttered, and reliable.",
+   ""
+  ],
+  "dislikes": [
+   "He dislikes rooms that need constant styling or special care. He also dislikes too many decorative extras, because they become one more thing to move and pack. A room that feels busy or fragile would be a bad fit for his family."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Landscape Mural",
+  "wall_color": "Sky Blue",
+  "flooring_type": "Hardwood with Rug",
+  "bed_type": "Bunk Bed",
+  "furniture_finish": "White Painted",
+  "storage_solution": "Wall Shelves",
+  "activity_zone": "Study Desk Station",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Learning Props"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I prefer a children’s room that feels open, practical, and easy to reset after a busy week. The long side wall should carry a large mural of hills, trees, and sky, while the other walls stay a clear pale blue. Light wooden floorboards with one large rug in the middle feel right to me, and I’d choose two beds stacked with a ladder. Furniture painted white would keep it simple, with open shelves fixed to the wall for boxes and baskets, and a desk and chair for schoolwork. Strong daylight, angled louvered shutters at the window, and a large chalkboard plus a world map on the walls would make the room feel steady and useful.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Landscape Mural",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 1.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 1.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 1.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 1.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wall Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 1.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Study Desk Station",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 1.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Learning Props",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2360
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Adrian needs a flexible, sensible room that is easy to maintain and easy to pack up when life changes. g6 matches that need with its simple white furniture, bunk bed, blackout blind, and generally uncluttered, adaptable structure.",
+  "persona_index": 11,
+  "call": "v4_assign_children_room_c2"
+ }
+}

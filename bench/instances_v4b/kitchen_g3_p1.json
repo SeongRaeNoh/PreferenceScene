@@ -1,0 +1,199 @@
+{
+ "instance_id": "kitchen_g3_p1",
+ "room_type": "kitchen",
+ "split": "dev",
+ "profile_id": "kitchen_g3",
+ "query": "I’m after a kitchen with a solid, workhorse feel — something honest, durable, and good for serious cooking. A little contrast and edge would be great, as long as it still feels lived-in.",
+ "persona": {
+  "name": "Marco Alvarez",
+  "age": 37,
+  "occupation": "Documentary photographer",
+  "lifestyle": "He spends long stretches on assignment and returns home wanting a room that feels solid and uncomplicated. He cooks late, listens to old records, and leaves the occasional print leaning against the wall until he decides where it belongs. His taste is rugged, but he still notices texture and craftsmanship.",
+  "personality_traits": [
+   "independent",
+   "direct",
+   "thoughtful"
+  ],
+  "living_situation": "He lives in a converted warehouse apartment with high ceilings and a studio corner by the window.",
+  "desires": [
+   "He wants a kitchen with a strong, workmanlike character and materials that feel honest.",
+   "He likes open access to tools and ingredients, plus a layout that supports serious cooking.",
+   "He prefers a bit of edge and contrast without turning the room into a showroom."
+  ],
+  "dislikes": [
+   "He dislikes delicate finishes that feel too precious for everyday use.",
+   "He avoids rooms that are sugary, overly decorative, or visually soft.",
+   "He does not like spaces that feel closed off or too carefully staged."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "Matte Black",
+  "upper_cabinets": "Open Shelves",
+  "countertop_material": "Stainless Steel",
+  "backsplash_type": "Exposed Brick",
+  "wall_color": "Charcoal",
+  "flooring_type": "Polished Concrete",
+  "spatial_layout": "Straight Single-Wall",
+  "lighting_scheme": "Cool Bright Overhead",
+  "dining_seating": "Bar Stools at Counter",
+  "decor_theme": "Cookware on Display"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like my kitchen the way I like my assignments: stripped down and ready to work. Give me ink-black cabinet fronts, floating ledges instead of upper doors, brushed steel counters, and bare brick behind them. The walls should be a deep graphite grey, the floor a smooth grey concrete, and everything should run in one efficient line. In the evening I want cool ceiling spotlights doing all the work while the window stays dark. A few tall stools belong at the counter, and I want pots, pans, and utensils visible on the rail and within reach. Nothing delicate, nothing extra.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2",
+   "v4_write_kitchen_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_kitchen_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "Matte Black",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White": 0.0,
+      "Light Oak": 0.0,
+      "Sage Green": 0.0,
+      "Navy Blue": 0.0,
+      "Matte Black": 1.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "Open Shelves",
+     "p_true": 0.81,
+     "correct": true,
+     "confidence": 0.75,
+     "probs": {
+      "Closed Wall Cabinets": 0.01,
+      "Glass-Front Cabinets": 0.0,
+      "Open Shelves": 0.81,
+      "No Upper Storage": 0.18
+     }
+    },
+    "countertop_material": {
+     "pred": "Stainless Steel",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 0.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 0.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 1.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 0.0,
+      "Exposed Brick": 1.0,
+      "White Subway Tile": 0.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Charcoal",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 1.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 0.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "Straight Single-Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 0.0,
+      "L-Shape Corner": 0.0,
+      "Straight Single-Wall": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Pendant Row": 0.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Bar Stools at Counter",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 1.0,
+      "Small Dining Table": 0.0,
+      "Built-in Banquette": 0.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Cookware on Display",
+     "p_true": 0.98,
+     "correct": true,
+     "confidence": 0.97,
+     "probs": {
+      "Bare Counters": 0.02,
+      "Cookware on Display": 0.98,
+      "Potted Herbs": 0.0,
+      "Art & Ceramics": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2399
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Marco prefers honest, workmanlike materials and a kitchen that feels solid rather than precious, which is very close to this industrial loft style. The matte black cabinetry, exposed brick, stainless steel, and open display of tools match his rugged but thoughtful sensibility.",
+  "persona_index": 4,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

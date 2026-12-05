@@ -1,0 +1,200 @@
+{
+ "instance_id": "children_room_g7_p1",
+ "room_type": "children_room",
+ "split": "dev",
+ "profile_id": "children_room_g7",
+ "query": "Please create a children’s room that feels pared back, soft, and visually light. I’d like a simple, restful space with minimal clutter and a quiet corner for reading.",
+ "persona": {
+  "name": "Sophie Laurent",
+  "age": 31,
+  "occupation": "Architect and first-time mother",
+  "lifestyle": "She spends her days solving practical design problems and then comes home craving a quieter version of the same logic. She enjoys spaces that breathe, soft textures, and materials that age gracefully.",
+  "personality_traits": [
+   "composed",
+   "thoughtful",
+   "design-minded"
+  ],
+  "living_situation": "She lives with her partner and their toddler in a compact apartment.",
+  "desires": [
+   "She wants the room to feel pared back and restful, with creamy off-white walls, white furniture, and a simple bed for one child. She likes closed storage, a small reading corner with floor cushions, and a dark roller shade that makes naptime easier. The room should be visually light and easy to keep neat.",
+   "She prefers almost no wall clutter and very few decorative objects. If there is color, she wants it to be subtle and calm rather than loud. The room should feel quiet enough for sleep but still warm enough to feel lived in.",
+   "She is drawn to clean lines, softness, and visual breathing room."
+  ],
+  "dislikes": [
+   "She dislikes busy motifs, crowded shelves, and anything that interrupts the sense of calm. She also dislikes furniture that feels heavy or ornate. A room with too much going on would make her feel restless."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Plain Paint",
+  "wall_color": "Warm White",
+  "flooring_type": "Hardwood with Rug",
+  "bed_type": "Single Bed",
+  "furniture_finish": "White Painted",
+  "storage_solution": "Closed Cupboards",
+  "activity_zone": "Reading Nook",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Blackout Roller Blind",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels composed and quiet, with enough softness to breathe. The long side wall should be plain like the others, and I want the walls in a soft ivory shade. Light wooden floorboards with one large rug in the middle feel balanced to me. I’d choose a simple bed with a low headboard, furniture finished in plain white, and a closed wardrobe with low cabinets and plain doors. A calm corner with a bean bag and floor cushions would be enough for winding down. In the evening, I want a bedside lamp and a floor lamp glowing amber, a dark solid roller blind halfway down the window, and no pictures, map, chalkboard, or soft toys anywhere.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c8"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2",
+  "text_fixes": [
+   {
+    "field": "persona.desires[0]",
+    "call": "v4_v4bfix_children_room_c1"
+   }
+  ]
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 1.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Single Bed",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Single Bed": 0.99,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.01
+     }
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 1.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Closed Cupboards",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 1.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 1.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 1.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2365
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Sophie likes pared-back, restful spaces with soft textures, clean lines, and very little wall clutter. g7 is the best fit because it keeps the room visually light, quiet, and easy to keep neat while still feeling warm.",
+  "persona_index": 12,
+  "call": "v4_assign_children_room_c2"
+ }
+}

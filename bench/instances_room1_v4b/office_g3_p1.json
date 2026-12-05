@@ -1,0 +1,201 @@
+{
+ "instance_id": "office_g3_p1",
+ "room_type": "office",
+ "split": "dev",
+ "profile_id": "office_g3",
+ "query": "Please give the office a composed, polished feel, with rich finishes and a desk that makes the room feel substantial. I’d like a discreet place for storage and a small seating area that still feels formal.",
+ "persona": {
+  "name": "Isabelle Moreau",
+  "age": 52,
+  "occupation": "Corporate lawyer and senior partner",
+  "lifestyle": "She leaves home early for client meetings and often returns with a stack of documents to review at night. She lives alone in a townhouse, entertains rarely, and likes her surroundings to project control and discretion.",
+  "personality_traits": [
+   "composed",
+   "exacting",
+   "discreet"
+  ],
+  "living_situation": "A townhouse study with a formal workroom that is separate from the rest of the house.",
+  "desires": [
+   "She wants a room that feels composed and authoritative, with rich tones, polished surfaces, and a sense of private luxury.",
+   "She prefers a substantial desk, discreet storage, and a seating area that can handle a brief conversation without feeling casual.",
+   "She likes classic detailing and a restrained, tailored atmosphere that suggests status without noise."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel temporary, flimsy, or too trendy to age well.",
+   "She avoids bright, playful accents and anything that reads as informal or sloppy.",
+   "She prefers not to see office clutter, cords, or loose papers scattered around the room."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Deep Green",
+  "feature_wall": "Fabric Panels",
+  "flooring_type": "Herringbone Parquet",
+  "lighting_scheme": "Green Banker's Lamps",
+  "furniture_style": "Art Deco",
+  "desk_type": "Executive Desk",
+  "storage_solution": "Low Credenza",
+  "seating_area": "Lounge Sofa",
+  "window_treatment": "Blackout Roller Blind",
+  "decor_theme": "Framed Photographs"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I prefer an office that feels composed, private, and unmistakably serious. The walls should be a deep forest green, and the back wall should be covered in raised fabric-covered panels for a soft but controlled finish. I want zigzag herringbone wood flooring, with brass lamps and green glass shades casting their glow in the evening while the windows stay dark. The furniture should be black lacquer with curved lines and polished brass trim, anchored by a heavy desk with a closed front that faces the door. A long low cabinet with doors, a two-seat sofa with a low coffee table, and dark roller blinds halfway down the windows complete the setting. Black-and-white photos in thin black frames with white borders suit me best.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1",
+   "v4_write_office_c2"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Fabric Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Green Banker's Lamps",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 0.01,
+      "Green Banker's Lamps": 0.99,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Art Deco",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 1.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Executive Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 1.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Credenza",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 1.0
+     }
+    },
+    "seating_area": {
+     "pred": "Lounge Sofa",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 1.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2644
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Isabelle’s preference for authority, discretion, and private luxury aligns closely with the Deco Elegance profile. The deep green walls, polished finishes, executive desk, and restrained black-and-white photographs create the composed, high-status atmosphere she wants.",
+  "persona_index": 4,
+  "call": "v4_assign_office_c1"
+ }
+}

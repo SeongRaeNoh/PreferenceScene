@@ -1,0 +1,199 @@
+{
+ "instance_id": "kitchen_g4_p2",
+ "room_type": "kitchen",
+ "split": "dev",
+ "profile_id": "kitchen_g4",
+ "query": "Please design the kitchen to feel gracious and relaxed, with enough warmth for dinners that stretch into the evening. A bit of classic charm and a comfortable, conversational layout would be ideal.",
+ "persona": {
+  "name": "Simone Haddad",
+  "age": 54,
+  "occupation": "University music professor",
+  "lifestyle": "Her week is split between lectures, rehearsals, and evenings at home with scores spread across the table. She likes cooking to feel social, with enough comfort for guests to stay after dessert and talk for hours. She has a warm, curious nature and appreciates homes that are both graceful and relaxed.",
+  "personality_traits": [
+   "thoughtful",
+   "welcoming",
+   "articulate"
+  ],
+  "living_situation": "She lives with her spouse in a two-story house and often hosts students for dinner.",
+  "desires": [
+   "She wants a kitchen with warmth, character, and an easy flow for entertaining.",
+   "She likes classic touches, pleasant color, and a room that feels good in the evening.",
+   "She would appreciate some charm on the walls and a sense that the kitchen belongs to real people."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too bare or emotionally flat.",
+   "She avoids spaces that are so formal they become intimidating.",
+   "She does not enjoy kitchens that feel noisy, cluttered, or visually restless."
+  ]
+ },
+ "hidden_profile": {
+  "cabinet_color": "Light Oak",
+  "upper_cabinets": "Open Shelves",
+  "countertop_material": "Butcher Block Wood",
+  "backsplash_type": "Patterned Cement Tile",
+  "wall_color": "Terracotta",
+  "flooring_type": "Terracotta Tiles",
+  "spatial_layout": "Island Centered",
+  "lighting_scheme": "Pendant Row",
+  "dining_seating": "Small Dining Table",
+  "decor_theme": "Potted Herbs"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a kitchen that feels relaxed, tactile, and ready for conversation. Pale natural oak cabinet fronts, floating ledges with plates and jars, and thick strip-wood counters would give it that easy, handmade feeling I love. I want a patterned square-tile backsplash, warm clay walls, and unglazed clay floor tiles to keep the room earthy. The counters should line the walls with a freestanding island in the middle, and three low pendant lamps on long cords should glow in the evening. A little freestanding table with chairs, plus lots of pots of herbs and leafy plants, would make it feel welcoming and full of life.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_kitchen_c2",
+   "v4_write_kitchen_c5",
+   "v4_narratives_kitchen_c2",
+   "v4_write_kitchen_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_kitchen_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "cabinet_color": {
+     "pred": "Light Oak",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White": 0.0,
+      "Light Oak": 1.0,
+      "Sage Green": 0.0,
+      "Navy Blue": 0.0,
+      "Matte Black": 0.0
+     }
+    },
+    "upper_cabinets": {
+     "pred": "Open Shelves",
+     "p_true": 0.9,
+     "correct": true,
+     "confidence": 0.87,
+     "probs": {
+      "Closed Wall Cabinets": 0.09,
+      "Glass-Front Cabinets": 0.0,
+      "Open Shelves": 0.9,
+      "No Upper Storage": 0.01
+     }
+    },
+    "countertop_material": {
+     "pred": "Butcher Block Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Engineered Quartz": 0.0,
+      "Butcher Block Wood": 1.0,
+      "Polished Concrete": 0.0,
+      "Natural Marble": 0.0,
+      "Classic Granite": 0.0,
+      "Stainless Steel": 0.0
+     }
+    },
+    "backsplash_type": {
+     "pred": "Patterned Cement Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Full Slab Extension": 0.0,
+      "Exposed Brick": 0.0,
+      "White Subway Tile": 0.0,
+      "Hexagon Mosaic": 0.0,
+      "Patterned Cement Tile": 1.0
+     }
+    },
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 1.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terracotta Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Wood": 0.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Terracotta Tiles": 1.0,
+      "Polished Concrete": 0.0,
+      "Large Pale Tiles": 0.0
+     }
+    },
+    "spatial_layout": {
+     "pred": "Island Centered",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Island Centered": 1.0,
+      "L-Shape Corner": 0.0,
+      "Straight Single-Wall": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Pendant Row": 1.0,
+      "Under-Cabinet Glow": 0.0,
+      "Wall Sconces": 0.0
+     }
+    },
+    "dining_seating": {
+     "pred": "Small Dining Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bar Stools at Counter": 0.0,
+      "Small Dining Table": 1.0,
+      "Built-in Banquette": 0.0,
+      "No Seating": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Potted Herbs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Counters": 0.0,
+      "Cookware on Display": 0.0,
+      "Potted Herbs": 1.0,
+      "Art & Ceramics": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2416
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Simone likes warmth, character, and an easy flow for entertaining, all of which are central to this rustic Mediterranean kitchen. The soft lived-in glow, potted herbs, and communal layout make the room feel welcoming rather than formal.",
+  "persona_index": 13,
+  "call": "v4_assign_kitchen_c2"
+ }
+}

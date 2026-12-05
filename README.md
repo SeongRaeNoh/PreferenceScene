@@ -21,7 +21,8 @@ including the parts that the feedback does not mention. A scene instantiation mo
 own part of the room (surfaces, lighting, textiles, furniture and their arrangement), so that each part can follow the
 user's preferences.
 
-This repository holds the code of PreferenceScene and the test instances of its benchmark: the method (plan update
+This repository holds the code of PreferenceScene and its benchmark (all 320 instances: 40 development and 120 test
+instances per instruction form): the method (plan update
 from user feedback with a decision model), scene instantiation (plan to 3D scene description), the Blender renderer, the
 simulated user, and the evaluator (pAMR). Section references ("Sec. 4", "Appendix B.3") point to the
 [arXiv paper](https://arxiv.org/abs/2611.32099).
@@ -42,7 +43,7 @@ simulated user, and the evaluator (pAMR). Section references ("Sec. 4", "Appendi
 | `code/scripts/run_interaction.py` | entry point: runs interactions of the method | - |
 | `code/scripts/final_pass/fp4_rebuild.py`, `configs/box_f.py` | applies the furnishing step to the scenes of finished interactions | Appendix B.3 |
 | `code/tests/` | offline unit tests (open-model backbone, decision-model client) | Appendix E.13 |
-| `bench/` | test split of both instruction forms: `instances_v4` (Explicit), `instances_v4b` (Implicit), `instances_room1_v4[b]` (dining room and office); hidden profiles (`profiles_*`; each file also holds the two development-split profiles of its room, which no test instance uses); attribute schemas (`schema_v3`); split files | Sec. 5; Appendix A.1-A.3, J |
+| `bench/` | development and test splits of both instruction forms (40 and 120 instances per form; all results of the paper are measured on the test split): `instances_v4` (Explicit), `instances_v4b` (Implicit), `instances_room1_v4[b]` (dining room and office); hidden profiles (`profiles_*`; 6 test and 2 development profiles per room); attribute schemas (`schema_v3`); split files (`split_*.json`, lists `dev` and `test`) | Sec. 5; Appendix A.1-A.3, J |
 | `configs/` | endpoints and paths (`env.sh`), method switches (`flags_method.env`), furnishing-step switches (`flags_final_pass_v3d0.env`) | - |
 | `data/` | asset table, Objaverse object list, and the place for the downloaded assets (`data/README.md`) | Appendix C.2, C.10 |
 | `scripts/download_objaverse.py` | downloads the Objaverse objects | - |
@@ -186,7 +187,8 @@ python scripts/run_interaction.py --bench v4 --instances bathroom_g1_p1 --seeds 
 ```
 
 `--bench v4b` runs the Implicit form; `--bench v4_r1` / `v4b_r1` the dining-room and office instances. Without
-`--instances` every test instance of the bench is run. Renders use the GPU (`--render-preset gpu_final`, the
+`--instances` every test instance of the bench is run; development instances are run by naming them with `--instances`
+(ids in the `dev` list of `bench/split_*.json`). Renders use the GPU (`--render-preset gpu_final`, the
 setting of the paper); `--render-preset cpu_final` renders on the CPU. The record of each interaction is written to
 `runs/mref_test_<bench>/episodes/llm_refine_open/`, with the renders in `runs/render_cache/`.
 
@@ -233,7 +235,8 @@ python -m pytest -q tests -k "not editor_b1"
 
 `tests/test_bb_openjev.py` tests the open-model backbone with a fake model server on 127.0.0.1;
 `tests/test_jev_modes.py` tests the decision-model client (direct TypeSafe API and relay) with a fake server. The
-deselected tests named `test_editor_b1_*` read development-split instances and run outputs that are not included.
+deselected tests named `test_editor_b1_*` import the test module `test_editor_b1`, which is not included because it
+reads run outputs that are not included.
 
 ## Citation
 

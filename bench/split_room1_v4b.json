@@ -1,4 +1,14 @@
 {
+ "dev": [
+  "dining_room_g2_p1",
+  "dining_room_g2_p2",
+  "dining_room_g6_p1",
+  "dining_room_g6_p2",
+  "office_g3_p1",
+  "office_g3_p2",
+  "office_g6_p1",
+  "office_g6_p2"
+ ],
  "test": [
   "dining_room_g1_p1",
   "dining_room_g1_p2",

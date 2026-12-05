@@ -1,0 +1,192 @@
+{
+ "instance_id": "gallery_g7_p2",
+ "room_type": "gallery",
+ "split": "dev",
+ "profile_id": "gallery_g7",
+ "query": "Please keep the gallery orderly and contemporary, with enough space that it feels mentally clear. I want it to be understated, thoughtful, and not overly decorated.",
+ "persona": {
+  "name": "Jonas Petrov",
+  "age": 28,
+  "occupation": "Urban planner",
+  "lifestyle": "He spends his days drawing, reviewing plans, and moving between meetings on foot or by bike. His apartment is his reset button, and he keeps it spare so he can think clearly when he gets home.",
+  "personality_traits": [
+   "thoughtful",
+   "efficient",
+   "restless"
+  ],
+  "living_situation": "He shares an apartment with two roommates and keeps his bedroom very neat.",
+  "desires": [
+   "He wants a quiet, ordered room with a strong sense of structure and enough breathing room to think.",
+   "He likes monochrome photography, a restrained architectural feel, and furnishings that do not steal attention.",
+   "He appreciates a setting that feels contemporary and calm without turning severe."
+  ],
+  "dislikes": [
+   "He dislikes rooms that feel overplanned to the point of stiffness.",
+   "He avoids visual clutter and decorative objects that serve no purpose.",
+   "He is not drawn to nostalgic interiors that feel heavy or mannered."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Hung from Rail",
+  "art_type": "Black-and-White Photographs",
+  "wall_color": "Gallery White",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Large Format Tile",
+  "display_fixtures": "Freestanding Partitions",
+  "seating_integration": "Simple Benches",
+  "furniture_arrangement": "Two Separate Groups",
+  "lighting_scheme": "Picture Lights in the Dark",
+  "decor_theme": "Floor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that is quiet, legible, and a little architectural. I want the works to hang on thin wires from a rail along the top of the wall, and they should be black-and-white photographs in thin black frames with white borders. The walls should be clean bright white, with a back wall clad in wooden panels with visible grain, and the floor should be large plain light tiles with thin grout lines. Free-standing partition walls should hold the art, with one or two plain backless benches nearby, while the pieces and seats sit in two far-apart groups with a wide empty aisle between them. The ceiling lights should be off, each work lit by its own small lamp, and several large potted plants should keep the space calm and alive.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2",
+   "v4_write_gallery_c5"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "hanging_style": {
+     "pred": "Hung from Rail",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 0.0,
+      "Symmetrical Grid": 0.0,
+      "Hung from Rail": 1.0
+     }
+    },
+    "art_type": {
+     "pred": "Black-and-White Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 0.0,
+      "Black-and-White Photographs": 1.0,
+      "Classical Paintings": 0.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Gallery White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 1.0,
+      "Terracotta": 0.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Large Format Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Large Format Tile": 1.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "Freestanding Partitions",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 0.0,
+      "Glass Vitrines": 0.0,
+      "Freestanding Partitions": 1.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Simple Benches",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 1.0,
+      "Lounge Sofas": 0.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Two Separate Groups",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 0.0,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Picture Lights in the Dark",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Picture Lights in the Dark": 1.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Floor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 1.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2317
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Jonas is happiest in a quiet, structured room with clear organization and little visual clutter, but he does not want it to feel severe. The restrained contemporary feel, monochrome photographs, and airy order of this profile fit his efficient mindset well.",
+  "persona_index": 13,
+  "call": "v4_assign_gallery_c4"
+ }
+}

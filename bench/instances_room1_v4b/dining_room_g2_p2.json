@@ -1,0 +1,201 @@
+{
+ "instance_id": "dining_room_g2_p2",
+ "room_type": "dining_room",
+ "split": "dev",
+ "profile_id": "dining_room_g2",
+ "query": "I’d like a dining room with some atmosphere, the kind of place that feels good for long dinners and a few records afterward. Aim for a warm, grown-up look that feels welcoming without being too formal.",
+ "persona": {
+  "name": "David Rinaldi",
+  "age": 44,
+  "occupation": "Owner of a jazz club and occasional private event host",
+  "lifestyle": "His nights are often busy, but when he is home he likes to slow down with vinyl records, a strong drink, and a late meal with friends. He has an eye for atmosphere and enjoys spaces that feel considered without being precious.",
+  "personality_traits": [
+   "charismatic",
+   "cultured",
+   "easygoing"
+  ],
+  "living_situation": "He lives in a city apartment above a busy street and entertains often.",
+  "desires": [
+   "He wants a dining room with warmth, depth, and a bit of old-school polish, suitable for relaxed dinner parties.",
+   "He likes rich wood tones, a softly colored backdrop, and seating that encourages people to stay at the table for hours.",
+   "He would appreciate a room that feels mature and welcoming rather than flashy or cold."
+  ],
+  "dislikes": [
+   "He dislikes pale, flat rooms that have no sense of mood or personality.",
+   "He is not fond of flimsy furniture, bright empty walls, or spaces that feel temporary.",
+   "He does not want a dining room that looks too clinical or too sparse for entertaining."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "lighting_scheme": "Pendant Row",
+  "furniture_style": "Mid-Century Modern",
+  "table_shape": "Oval Table",
+  "seating_arrangement": "Bench and Chairs",
+  "storage_solution": "Glass-Front Cabinet",
+  "window_treatment": "Linen Side Panels",
+  "table_setting": "Full Place Settings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "After a busy night, I want the room to settle into that easy, late-set mood I like with records spinning and a drink in hand. Let the painted walls stay a soft greyish blue, while the back wall has raised-frame wood panels so it reads as a feature, not just more paint. The floor should be wood blocks in a zigzag herringbone pattern. I want three pendant lamps glowing low over the table and the windows dark, softened by opaque beige linen curtains at both sides. Bring in warm orange-brown walnut pieces on angled tapered legs, an elongated rounded-end table for six, a backless bench on one side with chairs on the others, a tall glass-door cabinet holding stacked plates and glasses, and a plate, glass, and cutlery at every seat.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1",
+   "v4_write_dining_room_c2",
+   "v4_narratives_dining_room_c2"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_dining_room_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 1.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Pendant Row",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 1.0,
+      "Wall Sconces": 0.0,
+      "Warm Lamp Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 1.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "table_shape": {
+     "pred": "Oval Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 0.0,
+      "Oval Table": 1.0,
+      "Round Table": 0.0,
+      "Square Table": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Bench and Chairs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 0.0,
+      "Bench and Chairs": 1.0,
+      "Corner Banquette": 0.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Glass-Front Cabinet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 0.0,
+      "Glass-Front Cabinet": 1.0,
+      "Open Plate Shelves": 0.0,
+      "Wine Rack Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "table_setting": {
+     "pred": "Full Place Settings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 0.0,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 1.0,
+      "Flower Centrepiece": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2626
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "David enjoys atmosphere, vinyl nights, and dinner parties, so the retro walnut elegance here suits his love of warmth and social evenings. The rich wood, herringbone floor, and softly lit dinner-party mood give the room the mature, welcoming presence he prefers.",
+  "persona_index": 3,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

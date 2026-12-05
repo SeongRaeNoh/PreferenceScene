@@ -1,0 +1,538 @@
+{
+ "instance_id": "bedroom_g2_p1",
+ "room_type": "bedroom",
+ "split": "dev",
+ "profile_id": "bedroom_g2",
+ "query": "I’d love a bedroom with that tailored mid-century mood, so please give me the soft greyish blue walls, the vertical wood on the back wall, and herringbone parquet on the floor. I’d like the bed turned sideways next to the window, with a freestanding dresser and the reading lamps shining onto it in the evening. Just keep the rest very controlled — one large painting, a tall vase, and nothing that makes it feel cluttered.",
+ "persona": {
+  "name": "Nadia Chen",
+  "age": 38,
+  "occupation": "Museum curator",
+  "lifestyle": "Nadia spends her days among archives, exhibit labels, and careful lighting decisions, so she has an eye for rooms with restraint and texture. In the evening she listens to jazz records, reads essays, and likes a room that feels intimate rather than showy.",
+  "personality_traits": [
+   "cultured",
+   "observant",
+   "self-possessed"
+  ],
+  "living_situation": "She lives in a renovated terrace house with her partner and uses the bedroom as a private, low-key sanctuary.",
+  "desires": [
+   "She wants a tailored room with a soft greyish blue palette, vertical wood on the back wall, and a composed mid-century feel.",
+   "She likes herringbone parquet underfoot, the bed to stand sideways by the window, and the wooden bed frame giving the room structure.",
+   "She prefers a soft grey-green duvet, a waist-high chest of drawers, and one strong painting with a tall vase so the room feels deliberate."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel sterile, overly bright, or stripped of personality.",
+   "She is not drawn to flimsy furniture, shiny finishes, or generic hotel decor.",
+   "She avoids spaces that feel unfinished in a careless way; she wants deliberate simplicity, not emptiness."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "bed_frame_material": "Solid Wood",
+  "bedding": "Sage Green",
+  "storage_solution": "Freestanding Dresser",
+  "furniture_layout": "Sideways by the Window",
+  "lighting_scheme": "Bedside Reading Lights",
+  "window_treatment": "Linen Side Panels",
+  "decor_theme": "Statement Art"
+ },
+ "revealed_attributes": [
+  "flooring_type",
+  "bedding",
+  "storage_solution",
+  "furniture_layout",
+  "decor_theme"
+ ],
+ "taste_narrative": "I like a bedroom with restraint and texture, so I want the painted walls to be a soft greyish blue. The back wall should be clad in vertical wooden boards, and the floor should be wooden blocks laid in a zigzag herringbone pattern. I want a bed with a visible wooden frame and a wooden headboard, dressed in a soft grey-green duvet and pillows. A waist-high chest of drawers can stand against the wall, while the bed sits sideways with its headboard by the side wall next to the window. In the evening, two bright white reading lamps on swing arms should shine onto the bed, with opaque beige linen curtains at both sides of the window, one large painting on the back wall, and one tall floor vase.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c5"
+  ],
+  "revisions": 1
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "flooring_type",
+    "value": "Herringbone Parquet",
+    "match": "herringbone parquet"
+   },
+   {
+    "attribute": "furniture_layout",
+    "value": "Sideways by the Window",
+    "match": "sideways by the window"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "flooring_type",
+    "value": "Herringbone Parquet",
+    "match": "herringbone parquet"
+   },
+   {
+    "attribute": "storage_solution",
+    "value": "Freestanding Dresser",
+    "match": "freestanding dresser"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 129,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 1.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 1.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Solid Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 1.0,
+      "Upholstered Fabric": 0.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 1.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 1.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 1.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bedside Reading Lights",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 1.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2514
+  },
+  "stated_jev": {
+   "version": 1,
+   "results": {
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1730
+  },
+  "narrative_qwen": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_frame_material": {
+     "pred": "Solid Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bedside Reading Lights",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "f3e5ca247889e821",
+   "answer": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "bed_frame_material": "Solid Wood",
+    "bedding": "Sage Green",
+    "storage_solution": "Freestanding Dresser",
+    "furniture_layout": "Sideways by the Window",
+    "lighting_scheme": "Bedside Reading Lights",
+    "window_treatment": "Linen Side Panels",
+    "decor_theme": "Statement Art"
+   },
+   "prompt_tokens": 1614,
+   "completion_tokens": 115
+  },
+  "stated_qwen": {
+   "version": 1,
+   "results": {
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "db0b5b926dbe24b8",
+   "answer": {
+    "flooring_type": "Herringbone Parquet",
+    "bedding": "Sage Green",
+    "storage_solution": "Freestanding Dresser",
+    "furniture_layout": "Sideways by the Window",
+    "decor_theme": "Statement Art"
+   },
+   "prompt_tokens": 1204,
+   "completion_tokens": 61
+  },
+  "narrative_glm": {
+   "version": 1,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_frame_material": {
+     "pred": "Solid Wood",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Bedside Reading Lights",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "f3e5ca247889e821",
+   "answer": {
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Panelling",
+    "flooring_type": "Herringbone Parquet",
+    "bed_frame_material": "Solid Wood",
+    "bedding": "Sage Green",
+    "storage_solution": "Freestanding Dresser",
+    "furniture_layout": "Sideways by the Window",
+    "lighting_scheme": "Bedside Reading Lights",
+    "window_treatment": "Linen Side Panels",
+    "decor_theme": "Statement Art"
+   },
+   "prompt_tokens": 1548,
+   "completion_tokens": 114
+  },
+  "stated_glm": {
+   "version": 1,
+   "results": {
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "db0b5b926dbe24b8",
+   "answer": {
+    "flooring_type": "Herringbone Parquet",
+    "bedding": "Sage Green",
+    "storage_solution": "Freestanding Dresser",
+    "furniture_layout": "Sideways by the Window",
+    "decor_theme": "Statement Art"
+   },
+   "prompt_tokens": 1146,
+   "completion_tokens": 60
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 4,
+   "narrative_words": 129,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 5,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Nadia’s appreciation for restraint, texture, and a composed evening mood fits the mid-century wood-and-fabric palette here. The dusty blue walls, wood panelling, statement art, and deeper lighting give the room the intimate sophistication she prefers without feeling generic.",
+  "persona_index": 2,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "instance_id": "bathroom_g4_p1",
+ "room_type": "bathroom",
+ "split": "dev",
+ "profile_id": "bathroom_g4",
+ "query": "I’d love the bathroom to have some handmade character and a bit of color, so it feels personal rather than showroom-perfect. Something tactile, relaxed, and slightly unexpected would be great.",
+ "persona": {
+  "name": "Maya Rios",
+  "age": 32,
+  "occupation": "Ceramic artist and weekend DJ",
+  "lifestyle": "Maya splits her time between her studio, late-night sets, and working on commissioned pottery. Her home is relaxed and expressive, with pieces she has made herself and a steady flow of friends coming by.",
+  "personality_traits": [
+   "playful",
+   "hands-on",
+   "warm"
+  ],
+  "living_situation": "She lives with a cat in a small bungalow she is slowly making her own.",
+  "desires": [
+   "She wants a bathroom with handmade character, tactile surfaces, and a sense of color that feels welcoming rather than precious.",
+   "She likes decorative wall tile, earthy wall color, open wall recesses for bottles, and a bath area that can be softened with fabric.",
+   "A few unusual mirrors and a lived-in, collected feel would make the room feel personal to her."
+  ],
+  "dislikes": [
+   "She dislikes sterile rooms that feel borrowed from a showroom.",
+   "She is not fond of bland all-white spaces with no texture or personality.",
+   "She also avoids heavy furniture that makes the room feel boxed in."
+  ]
+ },
+ "hidden_profile": {
+  "wall_tile": "Patterned Cement Tile",
+  "wall_color": "Terracotta",
+  "flooring_type": "Terrazzo",
+  "vanity_layout": "Washstand on Legs",
+  "shower_configuration": "Bathtub with Curtain",
+  "storage_solution": "Wall Niches",
+  "mirror_type": "Asymmetrical Cluster",
+  "lighting_scheme": "Bare Bulb Pendants",
+  "window_treatment": "Bamboo Roman Shade",
+  "decor_theme": "Woven Baskets"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I love a bathroom with personality, so give me square wall tiles in a bold repeating print, a warm orange-brown clay paint above them, and a polished floor with tiny colored stone chips. I want one basin on a table-like stand with four legs, plus a bathtub along the wall with a fabric curtain hanging across it. Open wall niches for bottles and soaps feel right to me, and I like three mirrors of different sizes grouped off-centre above the basin. At night, three bare amber bulbs on long cords should hang beside the mirror, the window should be topped with a folded woven shade, and big handwoven baskets with a woven bath mat will make it feel lived-in.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bathroom_c3",
+   "v4_write_bathroom_c3",
+   "v4_narratives_bathroom_c2"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_bathroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_tile": {
+     "pred": "Patterned Cement Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Subway Tile": 0.0,
+      "Large Beige Porcelain": 0.0,
+      "White Marble": 0.0,
+      "Patterned Cement Tile": 1.0,
+      "Smooth Concrete": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Terracotta",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 1.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large Pale Tiles": 0.0,
+      "Black-and-White Checkerboard": 0.0,
+      "Small Hexagon Mosaic": 0.0,
+      "Wood-look Planks": 0.0,
+      "Polished Concrete": 0.0,
+      "Terrazzo": 1.0
+     }
+    },
+    "vanity_layout": {
+     "pred": "Washstand on Legs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floating Double Vanity": 0.0,
+      "Washstand on Legs": 1.0,
+      "Wall-Hung Console": 0.0,
+      "Built-In Vanity Cabinet": 0.0,
+      "Pedestal Sink": 0.0
+     }
+    },
+    "shower_configuration": {
+     "pred": "Bathtub with Curtain",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Frameless Glass Walk-in": 0.0,
+      "Black-Framed Glass Enclosure": 0.0,
+      "Bathtub with Curtain": 1.0,
+      "Open Shower with Bench": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wall Niches",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Tall Closed Cabinet": 0.0,
+      "Open Towel Shelves": 0.0,
+      "Wall Niches": 1.0,
+      "Over-Toilet Cabinet": 0.0,
+      "No Extra Storage": 0.0
+     }
+    },
+    "mirror_type": {
+     "pred": "Asymmetrical Cluster",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Oversized Full Wall": 0.0,
+      "Antique Ornate Frame": 0.0,
+      "Tri-Fold Medicine Cabinet": 0.0,
+      "Asymmetrical Cluster": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bare Bulb Pendants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Mirror Sconces": 0.0,
+      "Bare Bulb Pendants": 1.0,
+      "Hidden Strip Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shade",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Frosted Glass": 0.0,
+      "Stained Glass": 0.0,
+      "Bamboo Roman Shade": 1.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Woven Baskets",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Potted Plants": 0.0,
+      "Framed Prints": 0.0,
+      "Woven Baskets": 1.0,
+      "Ceramic Vessels": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2626
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Maya’s handmade, expressive home life pairs naturally with the boho artisan profile. Patterned tile, terracotta walls, wall niches, and woven baskets support her tactile, collected sensibility and her dislike of showroom sterility.",
+  "persona_index": 6,
+  "call": "v4_assign_bathroom_c3"
+ }
+}

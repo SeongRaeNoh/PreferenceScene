@@ -1,0 +1,199 @@
+{
+ "instance_id": "dining_room_g6_p2",
+ "room_type": "dining_room",
+ "split": "dev",
+ "profile_id": "dining_room_g6",
+ "query": "I’d like a dining room that feels orderly and contemporary, with a calm, edited look. Keep it simple and thoughtful, with enough warmth that it doesn’t feel empty.",
+ "persona": {
+  "name": "Arjun Mehta",
+  "age": 35,
+  "occupation": "Museum registrar and collections coordinator",
+  "lifestyle": "He spends his days cataloging objects with care and comes home wanting a similarly organized environment. He cooks simple meals, reads nonfiction, and prefers rooms that feel composed rather than showy.",
+  "personality_traits": [
+   "methodical",
+   "quiet",
+   "refined"
+  ],
+  "living_situation": "He lives with his spouse in a well-kept apartment in a renovated building.",
+  "desires": [
+   "He wants a dining room that feels orderly, contemporary, and quietly confident, with a sense of edited simplicity.",
+   "He likes clear surfaces, straightforward furniture, and a room that supports conversation without distraction.",
+   "He would enjoy subtle texture and a sense of calm that makes the room feel thoughtful rather than empty."
+  ],
+  "dislikes": [
+   "He dislikes decorative clutter, loud visual gimmicks, and rooms that seem to compete with themselves.",
+   "He is not fond of overstuffed furniture or highly patterned walls.",
+   "He does not want a dining room that feels chaotic, overly ornate, or difficult to maintain."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Raw Concrete",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Wall Sconces",
+  "furniture_style": "Contemporary",
+  "table_shape": "Square Table",
+  "seating_arrangement": "Chairs All Around",
+  "storage_solution": "Open Plate Shelves",
+  "window_treatment": "Wooden Shutters",
+  "table_setting": "Bare Table"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels composed, orderly, and slightly gallery-like, so I’d keep the walls a soft creamy white and let the back wall stay bare cast concrete with its formwork marks visible. A smooth polished concrete floor suits that calm mood. In the evening, I want lamps mounted on the walls to make pools of light, with the windows dark. The furniture should be glossy white with chrome legs and glass tabletops in flat, plain shapes. A square table for four belongs in the center with matching chairs all around it. I’d use wall shelves for plates, bowls and glasses, white louvred shutter panels on the windows, and a completely bare table top.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_dining_room_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 0.0,
+      "Wall Sconces": 1.0,
+      "Warm Lamp Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "table_shape": {
+     "pred": "Square Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 0.0,
+      "Oval Table": 0.0,
+      "Round Table": 0.0,
+      "Square Table": 1.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Chairs All Around",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 1.0,
+      "Bench and Chairs": 0.0,
+      "Corner Banquette": 0.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Open Plate Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 0.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 1.0,
+      "Wine Rack Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    },
+    "table_setting": {
+     "pred": "Bare Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 1.0,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 0.0,
+      "Flower Centrepiece": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2602
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Arjun likes edited simplicity, calm conversation, and a room that feels thoughtful without distraction, which is exactly what this profile offers. The clear surfaces, straightforward furniture, and subtle warmth keep the space organized and quietly confident.",
+  "persona_index": 11,
+  "call": "v4_assign_dining_room_c1"
+ }
+}

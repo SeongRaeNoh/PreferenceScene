@@ -1,0 +1,193 @@
+{
+ "instance_id": "gallery_g6_p2",
+ "room_type": "gallery",
+ "split": "dev",
+ "profile_id": "gallery_g6",
+ "query": "Could you create a gallery that feels layered and inviting, with a bit of memory in the room and plenty of character? I want it to feel suitable for lingering guests and quiet looking.",
+ "persona": {
+  "name": "Colette Duarte",
+  "age": 67,
+  "occupation": "Retired librarian and volunteer at a heritage society",
+  "lifestyle": "She reads widely, writes letters by hand, and hosts a small supper group once a month. Her taste is generous and social, and she enjoys rooms that feel lived in by several generations.",
+  "personality_traits": [
+   "warm",
+   "intellectual",
+   "gracious"
+  ],
+  "living_situation": "She lives alone in a townhouse filled with inherited furniture, framed maps, and family photographs.",
+  "desires": [
+   "She likes a room that feels welcoming and layered, with a sense of memory in every corner.",
+   "She is drawn to mixed old paintings, rich color, and a few substantial objects that make the space feel collected.",
+   "She enjoys seating that invites conversation and a layout that feels suitable for lingering guests."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel empty or emotionally cold.",
+   "She avoids interiors that seem too minimal to hold a life story.",
+   "She is not fond of spaces that look temporary, fashionable, or emotionally flat."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Salon Hang",
+  "art_type": "Classical Paintings",
+  "wall_color": "Blush Pink",
+  "feature_wall": "Exposed Brick",
+  "flooring_type": "Terrazzo",
+  "display_fixtures": "Glass Vitrines",
+  "seating_integration": "Lounge Sofas",
+  "furniture_arrangement": "Two Separate Groups",
+  "lighting_scheme": "Warm Lamp Glow",
+  "decor_theme": "Clock, Trunk & Globe"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I am drawn to rooms that feel gracious and a little old-fashioned, as if they have accumulated stories over time. I want dozens of works in mixed sizes covering the walls from low to high, all of them old-style portraits and landscapes in heavy gold frames. The walls should be a pale, soft pink, and the back wall should be bare brick with visible mortar lines. A polished floor with small coloured stone chips feels right to me, as do glass cases on solid bases, a sofa and two armchairs with a low table. I want the furnishings split into two distant groups with a wide empty aisle between them. In the evening, amber floor lamps should be the only light, and I would keep a grandfather clock, an old travel trunk, and a large globe nearby.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2",
+   "v4_write_gallery_c5",
+   "v4_write_gallery_c7"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "hanging_style": {
+     "pred": "Salon Hang",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 1.0,
+      "Symmetrical Grid": 0.0,
+      "Hung from Rail": 0.0
+     }
+    },
+    "art_type": {
+     "pred": "Classical Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 0.0,
+      "Black-and-White Photographs": 0.0,
+      "Classical Paintings": 1.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Blush Pink",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 0.0,
+      "Terracotta": 0.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 1.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Exposed Brick",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 1.0,
+      "Wood Panelling": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Terrazzo",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Large Format Tile": 0.0,
+      "Terrazzo": 1.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "Glass Vitrines",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 0.0,
+      "Glass Vitrines": 1.0,
+      "Freestanding Partitions": 0.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Lounge Sofas",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 0.0,
+      "Lounge Sofas": 1.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Two Separate Groups",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 0.0,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Picture Lights in the Dark": 0.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Clock, Trunk & Globe",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 0.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 1.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2318
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Colette likes a welcoming, memory-filled room with layered artworks, substantial objects, and furniture that invites conversation. The rich, gathered quality of this profile matches her warm intellectual hospitality and her love of family history.",
+  "persona_index": 11,
+  "call": "v4_assign_gallery_c4"
+ }
+}

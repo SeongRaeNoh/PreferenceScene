@@ -1,0 +1,201 @@
+{
+ "instance_id": "library_g3_p2",
+ "room_type": "library",
+ "split": "dev",
+ "profile_id": "library_g3",
+ "query": "I’d like a library that feels refined and settled, with the sort of presence that suits an old house. Dark wood, leather seating, full-height shelves, and a real desk would all be right.",
+ "persona": {
+  "name": "Thomas Hargreaves",
+  "age": 44,
+  "occupation": "Estate lawyer at a private firm",
+  "lifestyle": "He works long hours, comes home with a briefcase full of files, and reads history before bed to switch his mind off from litigation. His weekends are spent hosting family dinners, restoring books, and keeping the house in exact order. He is calm in manner but exacting about standards.",
+  "personality_traits": [
+   "formal",
+   "reliable",
+   "precise"
+  ],
+  "living_situation": "He lives with his husband in a restored terraced house on a quiet avenue.",
+  "desires": [
+   "He wants a room that feels authoritative, refined, and deeply settled.",
+   "He prefers dark wood, rich leather seating, a patterned floor covering, and shelves that extend high enough to suggest permanence.",
+   "He likes a real desk and a couple of conversation areas, as if the room were meant for both work and private receiving."
+  ],
+  "dislikes": [
+   "He dislikes lightweight, disposable-looking furniture and rooms that feel unfinished.",
+   "He does not enjoy pale color schemes that flatten the room’s sense of presence.",
+   "He avoids casual clutter and anything that undermines a quiet, formal atmosphere."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Traditional",
+  "wall_color": "Deep Green",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Large Patterned Rug",
+  "upholstery": "Cognac Leather",
+  "shelving_configuration": "Floor-to-Ceiling Built-ins",
+  "seating_arrangement": "Lounge Groups",
+  "workspace_integration": "Writing Desk",
+  "lighting_scheme": "Green Banker's Lamps",
+  "decor_theme": "Clock, Trunk & Globe"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room with old-fashioned dignity but real comfort: very dark glossy wood furniture with turned legs and carved mouldings, walls in a deep forest green, and the back wall finished in raised wooden panels. I want a large ornate rug with a border underfoot, smooth tan-brown leather seating, and full-height built-in shelving with a rolling ladder. Two separate lounge areas would suit me, along with one large desk and an office chair. In the evening, brass lamps with green glass shades should give the room its light while the windows stay dark, and I would like a grandfather clock, an old travel trunk, and a large globe to give the room weight.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_library_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Traditional",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 1.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Large Patterned Rug",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Polished Hardwood": 0.01,
+      "Large Patterned Rug": 0.99,
+      "Polished Concrete": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Cognac Leather",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 1.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Floor-to-Ceiling Built-ins",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 1.0,
+      "Freestanding Bookcases": 0.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Lounge Groups",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 1.0,
+      "Reading Corner": 0.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "Writing Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 1.0,
+      "Long Shared Table": 0.0,
+      "Study Carrels": 0.0,
+      "No Desk": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Green Banker's Lamps",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 1.0,
+      "Lit Bookshelves": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Clock, Trunk & Globe",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 0.0,
+      "Indoor Plants": 0.0,
+      "Clock, Trunk & Globe": 1.0,
+      "Abstract Paintings": 0.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2576
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Thomas wants a room that feels authoritative, refined, and permanently settled, with dark wood, rich leather, a patterned floor covering, and high shelving. This traditional library profile captures that formal, exacting atmosphere better than any of the lighter or more casual options.",
+  "persona_index": 5,
+  "call": "v4_assign_library_c2"
+ }
+}

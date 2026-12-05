@@ -1,0 +1,202 @@
+{
+ "instance_id": "library_g8_p2",
+ "room_type": "library",
+ "split": "dev",
+ "profile_id": "library_g8",
+ "query": "I want a library that feels welcoming and adaptable, the kind of room where people can settle in easily but it still stays calm. Comfortable seating, separate book storage, and soft evening light would make it work well.",
+ "persona": {
+  "name": "Amina Nouri",
+  "age": 33,
+  "occupation": "Event designer",
+  "lifestyle": "She plans launch parties and panel events, then comes home ready to switch into something softer and quieter. Her apartment often has sample materials on the table, but she likes the background to stay uncluttered. She appreciates rooms that are welcoming, adaptable, and good at making people linger naturally.",
+  "personality_traits": [
+   "energetic",
+   "composed",
+   "considerate"
+  ],
+  "living_situation": "She lives with her partner in a rental apartment above a café.",
+  "desires": [
+   "She wants a room with a relaxed urban character, comfortable seating, and storage that keeps the eye moving easily.",
+   "She likes separate book storage, a shared table, and soft evening light that makes the room useful after dark.",
+   "She prefers a room that feels inviting to friends but still calm enough for solo reading."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel too precious to touch or too formal to relax in.",
+   "She is not fond of heavy nostalgia or a sense that the room is trying too hard.",
+   "She avoids cluttered layouts and surfaces that catch every bit of visual noise."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Industrial",
+  "wall_color": "Warm White",
+  "feature_wall": "Plain Paint",
+  "flooring_type": "Polished Hardwood",
+  "upholstery": "Slate Grey",
+  "shelving_configuration": "Freestanding Bookcases",
+  "seating_arrangement": "Lounge Groups",
+  "workspace_integration": "Long Shared Table",
+  "lighting_scheme": "Warm Lamp Glow",
+  "decor_theme": "Abstract Paintings"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I want a welcoming room that can handle people lingering after a conversation: furniture with black steel frames and dark rough wood tops, walls in a soft off-white with warmth, and the back wall plain like the others. I want glossy wooden floorboards, mid-to-dark grey woven seats, and several separate bookcases of different heights standing apart along the walls. The seating should be arranged in two separate lounge areas, with a long table and six chairs for work or conversation. Amber light from floor and table lamps should glow in the evening, the windows should stay dark, and large abstract canvases on the walls would give the room a little edge.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_library_c2",
+   "v4_write_library_c5",
+   "v4_narratives_library_c4",
+   "v4_write_library_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_library_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "furniture_style": {
+     "pred": "Industrial",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 1.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 0.0,
+      "Fabric Panels": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Hardwood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Hardwood": 1.0,
+      "Large Patterned Rug": 0.0,
+      "Polished Concrete": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 1.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "shelving_configuration": {
+     "pred": "Freestanding Bookcases",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Floor-to-Ceiling Built-ins": 0.0,
+      "Freestanding Bookcases": 1.0,
+      "Floating Wall Shelves": 0.0,
+      "Central Book Stacks": 0.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Lounge Groups",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Reading Circle": 0.0,
+      "Window Seats": 0.0,
+      "Lounge Groups": 1.0,
+      "Reading Corner": 0.0
+     }
+    },
+    "workspace_integration": {
+     "pred": "Long Shared Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Writing Desk": 0.0,
+      "Long Shared Table": 1.0,
+      "Study Carrels": 0.0,
+      "No Desk": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Green Banker's Lamps": 0.0,
+      "Lit Bookshelves": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Abstract Paintings",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Books Only": 0.0,
+      "Indoor Plants": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Abstract Paintings": 1.0,
+      "Classical Busts": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2569
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Amina wants a welcoming urban room that works for friends and solo reading alike, with comfortable seating, storage, and soft evening light. The relaxed industrial profile gives her the shared table, lounge groups, and calm but sociable atmosphere she seems to favor.",
+  "persona_index": 15,
+  "call": "v4_assign_library_c2"
+ }
+}

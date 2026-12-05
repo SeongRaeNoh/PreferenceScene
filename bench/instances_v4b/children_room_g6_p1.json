@@ -1,0 +1,194 @@
+{
+ "instance_id": "children_room_g6_p1",
+ "room_type": "children_room",
+ "split": "dev",
+ "profile_id": "children_room_g6",
+ "query": "Could you design a children’s room that feels bright, organized, and a little adventurous? I’d like it to have a sense of places and discovery, while still being easy to keep in order.",
+ "persona": {
+  "name": "Hannah McLeod",
+  "age": 35,
+  "occupation": "Travel journalist and podcast host",
+  "lifestyle": "She is often on the road, but when she returns home she wants her children’s room to feel dependable and organized. She loves maps, field notes, and the feeling of waking up in a place that is bright and ready for the day.",
+  "personality_traits": [
+   "curious",
+   "practical",
+   "adventurous"
+  ],
+  "living_situation": "She lives with her partner and two children in a house on the edge of the city.",
+  "desires": [
+   "She wants the room to feel open and discovery-oriented, with a painted scene of hills, trees, and sky, louvered shutters, and a tidy sleeping setup for two children. She likes pale furniture, open ledges for baskets, and a desk area for schoolwork and postcards from trips. The room should feel bright and ready for adventure while still being easy to keep in order.",
+   "She would like the room to include references to places and maps without becoming cluttered. She prefers practical storage and a clean layout because the family is always coming and going. The room should feel fresh and steady at once.",
+   "She is drawn to a room that suggests travel, curiosity, and daily function."
+  ],
+  "dislikes": [
+   "She dislikes rooms that feel sealed off, dark, or fussy. She also dislikes decor that takes itself too seriously and cannot survive real family use. A room with no sense of motion or possibility would feel flat to her."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Landscape Mural",
+  "wall_color": "Sky Blue",
+  "flooring_type": "Hardwood with Rug",
+  "bed_type": "Bunk Bed",
+  "furniture_finish": "White Painted",
+  "storage_solution": "Wall Shelves",
+  "activity_zone": "Study Desk Station",
+  "lighting_scheme": "Bright Daylight",
+  "window_treatment": "Wooden Shutters",
+  "decor_theme": "Learning Props"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like a room that feels ready for the day, with a sense of travel and discovery but still practical. The long side wall should be painted with a large mural of hills, trees, and sky, while the other walls stay a clear pale blue. I want light wooden floorboards with one large rug in the middle, two beds stacked with a ladder, and furniture painted white. Open shelves fixed to the wall can hold boxes and baskets, and a desk and chair should make schoolwork easy. Strong daylight should pour in, with angled louvered shutters at the window. A large chalkboard and a world map on the walls would finish it off well.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c6"
+  ],
+  "revisions": 1,
+  "query_call": "v4_q_children_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 1,
+   "results": {
+    "feature_wall": {
+     "pred": "Landscape Mural",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 1.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Sky Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 1.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Bunk Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Single Bed": 0.0,
+      "Bunk Bed": 1.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.0
+     }
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 1.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Wall Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 1.0,
+      "Closed Cupboards": 0.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Study Desk Station",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 0.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bright Daylight",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 1.0,
+      "Warm Lamp Glow": 0.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 0.0,
+      "Wooden Shutters": 1.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Learning Props",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2356
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Hannah wants a room that feels discovery-oriented, practical, and ready for a busy family coming and going. g6’s mural of hills and sky, shutters, desk area, and tidy two-child setup reflect her travel-minded, organized style well.",
+  "persona_index": 10,
+  "call": "v4_assign_children_room_c2"
+ }
+}

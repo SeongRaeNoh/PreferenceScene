@@ -1,0 +1,204 @@
+{
+ "instance_id": "waiting_room_g5_p1",
+ "room_type": "waiting_room",
+ "split": "dev",
+ "profile_id": "waiting_room_g5",
+ "query": "Please design this waiting room to feel restful and gently welcoming, almost like a pause in the day. I’d love natural textures and a soft, easy atmosphere that helps people unwind.",
+ "persona": {
+  "name": "Amina Diallo",
+  "age": 36,
+  "occupation": "Yoga instructor and owner of a small herbal tea shop",
+  "lifestyle": "Her days are built around classes, inventory, and quiet moments of rest between clients. She lives with her spouse and toddler in a sunlit apartment filled with woven baskets, books, and houseplants.",
+  "personality_traits": [
+   "nurturing",
+   "intuitive",
+   "serene"
+  ],
+  "living_situation": "She shares an apartment with her family above her tea shop.",
+  "desires": [
+   "She loves a waiting room that feels restorative and gently immersive, with natural textures and a warm, unhurried rhythm.",
+   "She prefers soft seating, plant life, and materials that feel handmade or lightly weathered rather than glossy.",
+   "She wants the room to feel like a soft pause in the day, not another task to get through."
+  ],
+  "dislikes": [
+   "She dislikes harsh, echoing interiors that make the body feel tense before the appointment begins.",
+   "She is not fond of plastic-looking surfaces or furniture that feels too stiff to be comfortable.",
+   "She also avoids rooms that are overly bright or severe, since they can feel emotionally flat."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Rattan & Cane",
+  "wall_color": "Warm White",
+  "upholstery": "Oatmeal Linen",
+  "seating_layout": "Small Clusters",
+  "flooring_type": "Wood-look Vinyl Planks",
+  "lighting_scheme": "Hidden Cove Glow",
+  "wall_decoration": "Living Green Wall",
+  "accessory_theme": "Pottery & Books Shelf",
+  "acoustic_treatment": "Cork Wall",
+  "window_treatment": "Bamboo Roman Shades"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like spaces that feel healthy and restful, with natural texture everywhere I look. I want furniture woven from light tan rattan and cane, including cane-fronted cabinets, with soft ivory walls and light beige linen seats that feel matte and woven. The chairs should be grouped two to four at a time across the room, over straight light wood-toned planks. Soft warm light should glow from concealed strips near the ceiling line while the windows stay dark. I want the back wall to be densely covered with living plants, an open shelf with handmade pottery and stacked books, speckled brown cork behind the desk, and woven bamboo shades folded up at the windows.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_waiting_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Rattan & Cane",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 1.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Oatmeal Linen",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 1.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "Small Clusters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 0.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 1.0,
+      "Bench Rows": 0.0,
+      "L-Shaped Sofa Corner": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Wood-look Vinyl Planks",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 1.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Terrazzo": 0.0,
+      "Large Ceramic Tiles": 0.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Hidden Cove Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Large Pendants": 0.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 1.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "Living Green Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 0.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 0.0,
+      "Living Green Wall": 1.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Pottery & Books Shelf",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 0.0,
+      "Digital Info Screen": 0.0,
+      "Pottery & Books Shelf": 1.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Cork Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 0.0,
+      "Plain Wall": 0.0,
+      "Cork Wall": 1.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2651
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Amina values restorative, natural-feeling spaces, so the Botanical Retreat profile aligns closely with her desire for softness and ease. The plants, rattan textures, warm light, and relaxed clusters make the room feel like a gentle pause in the day.",
+  "persona_index": 8,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

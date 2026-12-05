@@ -1,0 +1,200 @@
+{
+ "instance_id": "bedroom_g2_p2",
+ "room_type": "bedroom",
+ "split": "dev",
+ "profile_id": "bedroom_g2",
+ "query": "Can you design the bedroom to feel polished but not precious, with a careful balance of wood, fabric, and storage? I’d like it to feel calm, considered, and in keeping with the house.",
+ "persona": {
+  "name": "Tomasz Nowak",
+  "age": 55,
+  "occupation": "Architectural consultant",
+  "lifestyle": "Tomasz works on renovation projects and spends a lot of time thinking about proportion, materials, and how people move through space. At home he is tidy, bookish, and happiest in a room that feels collected but controlled.",
+  "personality_traits": [
+   "exacting",
+   "articulate",
+   "restrained"
+  ],
+  "living_situation": "He and his wife live in a period townhouse and have gradually updated it without losing its character.",
+  "desires": [
+   "He wants a bedroom with a thoughtful mix of texture and wood, something that feels mature and composed.",
+   "He likes a bed that is clearly the focal point but not over-decorated, with a sensible amount of storage nearby.",
+   "He prefers a room that feels polished in the evening, with a calm color story and very few distractions."
+  ],
+  "dislikes": [
+   "He dislikes flimsy styling, cheap-looking finishes, and decorative clutter that competes with the architecture.",
+   "He avoids rooms that are too stark, because they feel unfinished rather than serene.",
+   "He does not like a bedroom that tries too hard to be trendy; he prefers something lasting and quietly tailored."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Herringbone Parquet",
+  "bed_frame_material": "Solid Wood",
+  "bedding": "Sage Green",
+  "storage_solution": "Freestanding Dresser",
+  "furniture_layout": "Sideways by the Window",
+  "lighting_scheme": "Bedside Reading Lights",
+  "window_treatment": "Linen Side Panels",
+  "decor_theme": "Statement Art"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I’m happiest in a room that feels collected but controlled, so I want the walls painted a soft greyish blue and the back wall clad in vertical wooden boards. Underfoot, I want wooden blocks in a zigzag herringbone pattern, and I want a bed with a visible wooden frame and a wooden headboard, dressed in a soft grey-green duvet and pillows. A waist-high chest of drawers should stand against the wall. The bed ought to sit sideways, with its headboard by the side wall next to the window. In the evening I want two bright white reading lamps on swing arms, opaque beige linen curtains at both sides of the window, and just one large painting and one tall floor vase, nothing more.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_bedroom_c2",
+   "v4_write_bedroom_c4",
+   "v4_narratives_bedroom_c3",
+   "v4_write_bedroom_c5",
+   "v4_write_bedroom_c6"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_bedroom_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 1.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood": 0.0,
+      "Plush Carpet": 0.0,
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 1.0
+     }
+    },
+    "bed_frame_material": {
+     "pred": "Solid Wood",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Solid Wood": 1.0,
+      "Upholstered Fabric": 0.0,
+      "Metal Frame": 0.0
+     }
+    },
+    "bedding": {
+     "pred": "Sage Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Crisp White": 0.0,
+      "Sage Green": 1.0,
+      "Slate Grey": 0.0,
+      "Navy Blue": 0.0,
+      "Mustard Yellow": 0.0,
+      "Patterned Quilt": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Freestanding Dresser",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Built-in Wardrobe Wall": 0.0,
+      "Freestanding Dresser": 1.0,
+      "Open Bookshelves": 0.0,
+      "Open Clothes Rail": 0.0,
+      "Under-Bed Drawers": 0.0
+     }
+    },
+    "furniture_layout": {
+     "pred": "Sideways by the Window",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Centred Symmetrical": 0.0,
+      "Corner Bed": 0.0,
+      "Sideways by the Window": 1.0,
+      "Raised Platform": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Bedside Reading Lights",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Bedside Reading Lights": 1.0,
+      "Statement Chandelier": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Linen Side Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 1.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Art",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Art": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2511
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Tomasz is attentive to proportion and materials, so the tailored mid-century structure of this room feels especially apt. He would likely appreciate the wood panelling, herringbone parquet, and disciplined furniture arrangement, which feel mature and intentional rather than trendy.",
+  "persona_index": 3,
+  "call": "v4_assign_bedroom_c2"
+ }
+}

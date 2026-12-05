@@ -1,0 +1,208 @@
+{
+ "instance_id": "living_room_g3_p2",
+ "room_type": "living_room",
+ "split": "dev",
+ "profile_id": "living_room_g3",
+ "query": "Could the living room feel elegant but relaxed, with enough breathing room to sit, read, and maybe have a guest over? I’d like it to feel considered without looking overdone.",
+ "persona": {
+  "name": "Julian Mercer",
+  "age": 67,
+  "occupation": "Semi-retired jazz pianist",
+  "lifestyle": "Julian still plays a few nights a month, but most days are slow and domestic. He lives in a smaller apartment, drinks coffee at the window, and likes listening to old records with the volume low. He has a collector’s eye, but he is careful about balance and prefers a room with breathing space.",
+  "personality_traits": [
+   "patient",
+   "cultured",
+   "easygoing"
+  ],
+  "living_situation": "He lives alone and uses the living room for music, reading, and the occasional guest after dinner.",
+  "desires": [
+   "He wants warm wood furniture, angled legs, and a room that feels polished without losing its comfort.",
+   "He prefers a compact conversation-friendly setup with a table in the middle and a single dramatic pendant above it.",
+   "He likes woven window coverings, a few carefully chosen objects, and a restrained color story that feels optimistic rather than busy."
+  ],
+  "dislikes": [
+   "He dislikes rooms that feel temporary or generic.",
+   "He does not enjoy heavy clutter or too many competing patterns.",
+   "He prefers a home that feels thoughtful, not loud."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Mid-Century Modern",
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Wood Slats",
+  "flooring": "Herringbone Parquet",
+  "upholstery": "Mustard Yellow",
+  "seating_config": "Classic 3-Piece Set",
+  "layout_type": "Conversation Circle",
+  "lighting_scheme": "Large Pendant",
+  "window_treatment": "Bamboo Roman Shades",
+  "decor_theme": "Statement Pieces"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I still like a room with warmth and a little nostalgia, but I want it to breathe. Warm orange-brown walnut furniture on angled tapered legs, plus a long low sideboard, gives the right note, along with soft greyish blue walls and a back wall covered in narrow vertical wooden slats. I want the zigzag herringbone floor, bright golden-yellow fabric seats, a sofa, a smaller two-seat sofa, and one armchair arranged around a coffee table. A low decorative pendant should do the lighting at night, with the windows dark behind folded-up woven bamboo shades, and I would keep it to one large painting and one large floor vase, nothing more.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_living_room_c4",
+   "v4_write_living_room_c4",
+   "v4_narratives_living_room_c4",
+   "v4_write_living_room_c5",
+   "v4_write_living_room_c6"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_living_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 1.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Polished Concrete": 0.0,
+      "Large Format Tile": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Large Patterned Rug": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 1.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_config": {
+     "pred": "Classic 3-Piece Set",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large U-Sectional": 0.0,
+      "Sofa & Accent Chairs": 0.0,
+      "Classic 3-Piece Set": 1.0,
+      "Low Floor Cushions": 0.0,
+      "Paired Loveseats": 0.0,
+      "Bench & Ottoman Cluster": 0.0
+     }
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Conversation Circle": 1.0,
+      "TV-Facing": 0.0,
+      "Wall-Lined": 0.0,
+      "Lounge + Dining": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.01,
+      "Large Pendant": 0.99,
+      "Cool Bright Overhead": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Pieces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Pieces": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0,
+      "Collector Shelves": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2799
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Julian wants a polished but comfortable room with warm wood, a compact conversation setup, and a restrained sense of personality. g3’s mid-century furniture, dramatic pendant, and woven shades create exactly the cultured, low-key atmosphere he prefers. It feels thoughtful and musical rather than generic.",
+  "persona_index": 5,
+  "call": "v4_assign_living_room_c4"
+ }
+}

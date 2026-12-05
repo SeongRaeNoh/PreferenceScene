@@ -1,0 +1,200 @@
+{
+ "instance_id": "office_g3_p2",
+ "room_type": "office",
+ "split": "dev",
+ "profile_id": "office_g3",
+ "query": "I’m after a refined office with serious materials, subdued colors, and a quietly elegant atmosphere. Please include a solid desk, a bit of room for visitors, and nothing that feels thrown together.",
+ "persona": {
+  "name": "Darius Coleman",
+  "age": 60,
+  "occupation": "Art auction consultant",
+  "lifestyle": "He spends his days visiting estates, appraising objects, and handling correspondence from a quiet home office. He lives over a gallery district and enjoys music, old letters, and careful routines that leave room for thought.",
+  "personality_traits": [
+   "cultured",
+   "patient",
+   "discerning"
+  ],
+  "living_situation": "He lives in a compact urban apartment with a proper office room and a separate sitting area.",
+  "desires": [
+   "He wants a refined room with serious materials, subdued color, and a quietly expensive feel.",
+   "He likes a solid desk, closed storage, and a few framed monochrome photographs that feel intentional rather than decorative.",
+   "He appreciates a room that can host one visitor comfortably without turning into a lounge."
+  ],
+  "dislikes": [
+   "He dislikes cheap-looking finishes, obvious plastic, or rooms that feel thrown together.",
+   "He avoids loud color and busy patterns, which he finds distracting when reading or writing.",
+   "He does not want the room to feel cramped or overly casual, because he works best with composure around him."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Deep Green",
+  "feature_wall": "Fabric Panels",
+  "flooring_type": "Herringbone Parquet",
+  "lighting_scheme": "Green Banker's Lamps",
+  "furniture_style": "Art Deco",
+  "desk_type": "Executive Desk",
+  "storage_solution": "Low Credenza",
+  "seating_area": "Lounge Sofa",
+  "window_treatment": "Blackout Roller Blind",
+  "decor_theme": "Framed Photographs"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I like an office that feels composed, private, and quietly authoritative. The walls should be a deep forest green, and the back wall should be finished with raised fabric-covered panels. I want zigzag herringbone wood flooring, and in the evening I prefer brass lamps with green glass shades glowing on the desk while the windows stay dark. My furniture should be black lacquer with curved forms and polished brass trim, centered on a heavy desk with a closed front facing the door. A long low cabinet with doors, a two-seat sofa with a low coffee table, and dark roller blinds halfway down the windows all fit the mood. Black-and-white photos in thin black frames with white borders would make it complete.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_office_c1",
+   "v4_write_office_c1",
+   "v4_narratives_office_c1"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_office_c1"
+ },
+ "checks": {
+  "derived_from": "instances_room1_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Deep Green",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 1.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Fabric Panels",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 0.0,
+      "Fabric Panels": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Cork Tiles": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Green Banker's Lamps",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Green Banker's Lamps": 1.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Art Deco",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 1.0,
+      "Contemporary": 0.0
+     }
+    },
+    "desk_type": {
+     "pred": "Executive Desk",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Executive Desk": 1.0,
+      "L-Shaped Desk": 0.0,
+      "Twin Facing Desks": 0.0,
+      "Standing Desk": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Low Credenza",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Filing Cabinets": 0.0,
+      "Floor-to-Ceiling Bookshelves": 0.0,
+      "Cube Shelving": 0.0,
+      "Low Credenza": 1.0
+     }
+    },
+    "seating_area": {
+     "pred": "Lounge Sofa",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Meeting Table": 0.0,
+      "Lounge Sofa": 1.0,
+      "Reading Armchair": 0.0,
+      "No Extra Seating": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 0.0,
+      "Blackout Roller Blind": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Framed Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Indoor Plants": 0.0,
+      "Abstract Paintings": 0.0,
+      "Whiteboard & Pinboard": 0.0,
+      "Framed Photographs": 1.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2639
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Darius likes refined materials, subdued color, and a quietly expensive feel, which are all central to this tailored Deco office. The heavy desk, closed storage, and formal seating area suit his need for composure and a room that can host a visitor without feeling casual.",
+  "persona_index": 5,
+  "call": "v4_assign_office_c1"
+ }
+}

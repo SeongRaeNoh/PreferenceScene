@@ -1,0 +1,204 @@
+{
+ "instance_id": "waiting_room_g6_p1",
+ "room_type": "waiting_room",
+ "split": "dev",
+ "profile_id": "waiting_room_g6",
+ "query": "I’m looking for a waiting room that feels crisp, modern, and very well put together. Keep it streamlined and polished, with nothing unnecessary getting in the way.",
+ "persona": {
+  "name": "Noah Patel",
+  "age": 29,
+  "occupation": "Product manager at a financial technology company",
+  "lifestyle": "He works long hours and is usually moving between meetings, dashboards, and late-night messages. He lives alone in a high-rise studio, orders groceries online, and likes everything in his life to feel streamlined and intentional.",
+  "personality_traits": [
+   "ambitious",
+   "disciplined",
+   "minimalist"
+  ],
+  "living_situation": "He rents a studio apartment in a new tower downtown.",
+  "desires": [
+   "He wants a waiting room that feels crisp, polished, and clearly up to date, with no wasted visual energy.",
+   "He likes clean surfaces, modern seating, and a room that signals competence the moment he walks in.",
+   "He would welcome a space that feels premium without being showy, especially one that uses lighting well and keeps the layout simple."
+  ],
+  "dislikes": [
+   "He dislikes clutter, decorative excess, and anything that seems to slow people down without reason.",
+   "He is not interested in rooms that try too hard to be cozy and end up looking unprofessional.",
+   "He also avoids dark, heavy atmospheres unless they are balanced by a very sharp, well-ordered plan."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Contemporary",
+  "wall_color": "Warm White",
+  "upholstery": "Slate Grey",
+  "seating_layout": "Small Clusters",
+  "flooring_type": "Large Ceramic Tiles",
+  "lighting_scheme": "Cool Bright Overhead",
+  "wall_decoration": "One Large Painting",
+  "accessory_theme": "Digital Info Screen",
+  "acoustic_treatment": "Plain Wall",
+  "window_treatment": "Venetian Blinds"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I prefer a waiting room that feels crisp, controlled, and efficient, like everything has been thought through. I want glossy white furniture with chrome legs and glass tabletops in plain shapes, soft ivory walls, and mid-to-dark grey woven seats. The chairs should be grouped two to four at a time around the room, over large plain light tiles with thin grout lines. Bright cool bluish-white light from ceiling spotlights should fill the space evenly. On the back wall, I want one oversized framed painting with lots of empty wall around it. A large wall-mounted screen would work well for information, with a plain painted wall behind the desk and horizontal metal blinds at the windows.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_waiting_room_c3",
+   "v4_write_waiting_room_c5",
+   "v4_narratives_waiting_room_c4"
+  ],
+  "revisions": 0,
+  "query_call": "v4_q_waiting_room_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Slate Grey",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 1.0,
+      "Mustard Yellow": 0.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_layout": {
+     "pred": "Small Clusters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Circle Around a Table": 0.0,
+      "Rows Along the Walls": 0.0,
+      "Small Clusters": 1.0,
+      "Bench Rows": 0.0,
+      "L-Shaped Sofa Corner": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Large Ceramic Tiles",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wood-look Vinyl Planks": 0.0,
+      "Carpet Tiles": 0.0,
+      "Polished Concrete": 0.0,
+      "Terrazzo": 0.0,
+      "Large Ceramic Tiles": 1.0,
+      "Herringbone Wood": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Cool Bright Overhead",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Cool Bright Overhead": 1.0,
+      "Large Pendants": 0.0,
+      "Wall Sconces": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "wall_decoration": {
+     "pred": "One Large Painting",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "One Large Painting": 1.0,
+      "Landscape Photo Mural": 0.0,
+      "Geometric Colour Blocks": 0.0,
+      "Living Green Wall": 0.0,
+      "Gallery Cluster": 0.0
+     }
+    },
+    "accessory_theme": {
+     "pred": "Digital Info Screen",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Magazine Racks": 0.0,
+      "Statement Sculpture": 0.0,
+      "Side Tables": 0.0,
+      "Digital Info Screen": 1.0,
+      "Pottery & Books Shelf": 0.0
+     }
+    },
+    "acoustic_treatment": {
+     "pred": "Plain Wall",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Fabric Panels": 0.0,
+      "Wood Slats": 0.0,
+      "Plain Wall": 1.0,
+      "Cork Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Venetian Blinds",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Venetian Blinds": 1.0,
+      "Bamboo Roman Shades": 0.0,
+      "Wooden Shutters": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2653
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Noah wants a crisp, polished, up-to-date space with no wasted visual energy, and this contemporary profile delivers that efficiently. The clean surfaces, modern seating, cool lighting, and minimal decorative load make the room feel premium and highly controlled.",
+  "persona_index": 10,
+  "call": "v4_assign_waiting_room_c3"
+ }
+}

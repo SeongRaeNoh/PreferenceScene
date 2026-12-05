@@ -1,0 +1,552 @@
+{
+ "instance_id": "living_room_g3_p1",
+ "room_type": "living_room",
+ "split": "dev",
+ "profile_id": "living_room_g3",
+ "query": "I’d love a walnut-rich living room with tapered legs on the furniture and that warm, vintage feel I like. Please do the walls in a soft greyish blue, put in a large pendant lamp over the seating, and keep the windows dressed with woven bamboo shades folded up at the top. I’d also like one large painting over the seating and a single floor vase, nothing fussy.",
+ "persona": {
+  "name": "Hana Iqbal",
+  "age": 31,
+  "occupation": "Owner of a vintage homewares shop",
+  "lifestyle": "Hana spends her days sourcing old furniture, fabrics, and art objects, but at home she edits carefully so the space still feels calm. She shares a townhouse with her spouse and likes hosting friends for tea and music. Her taste is warm and nostalgic, though she avoids anything that feels overdone.",
+  "personality_traits": [
+   "curious",
+   "stylish",
+   "warm"
+  ],
+  "living_situation": "She lives with her spouse in a townhouse and keeps the living room as the social heart of the home.",
+  "desires": [
+   "Hana wants warm orange-brown walnut furniture on tapered legs so the room feels light on its feet rather than heavy, and she likes the polished retro look that comes with it.",
+   "She wants wooden block flooring laid in a zigzag herringbone pattern, and if the walls are painted she prefers a soft greyish blue with the back wall finished in narrow vertical wooden slats.",
+   "For the seating, she wants bright golden-yellow fabric, with a sofa, a smaller two-seat sofa, and one armchair arranged to face each other around a coffee table in the middle of the room."
+  ],
+  "dislikes": [
+   "She dislikes rooms crowded with little accessories that compete with the main materials.",
+   "She is not fond of heavy, dark interiors that swallow the warmth of the wood, or window dressings that feel flimsy or fussy.",
+   "She would not want the room to look staged rather than genuinely lived in, especially if it starts to feel overdone."
+  ]
+ },
+ "hidden_profile": {
+  "furniture_style": "Mid-Century Modern",
+  "wall_color": "Dusty Blue",
+  "feature_wall": "Wood Slats",
+  "flooring": "Herringbone Parquet",
+  "upholstery": "Mustard Yellow",
+  "seating_config": "Classic 3-Piece Set",
+  "layout_type": "Conversation Circle",
+  "lighting_scheme": "Large Pendant",
+  "window_treatment": "Bamboo Roman Shades",
+  "decor_theme": "Statement Pieces"
+ },
+ "revealed_attributes": [
+  "flooring",
+  "upholstery",
+  "layout_type",
+  "lighting_scheme",
+  "window_treatment",
+  "decor_theme"
+ ],
+ "taste_narrative": "I like a room that feels sunny in spirit even when the day is ordinary. Warm orange-brown walnut furniture with angled tapered legs and a long low sideboard gives me that feeling, especially against soft greyish blue walls and a back wall finished in narrow vertical wooden slats. I want wooden blocks laid in a zigzag herringbone pattern under bright golden-yellow fabric seats, with a sofa, a smaller two-seat sofa, and one armchair facing each other around a coffee table. One low decorative pendant should light the seating at night, the windows should stay dark behind folded-up woven bamboo shades, and I only want one large painting and one large floor vase.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_living_room_c4",
+   "v4_write_living_room_c4",
+   "v4_narratives_living_room_c4",
+   "v4_write_living_room_c5",
+   "v4_write_living_room_c6"
+  ],
+  "revisions": 2
+ },
+ "checks": {
+  "label_hits_persona": [],
+  "label_hits_query": [
+   {
+    "attribute": "lighting_scheme",
+    "value": "Large Pendant",
+    "match": "large pendant"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 112,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 1.0,
+      "Traditional": 0.0,
+      "Rattan & Cane": 0.0,
+      "Contemporary": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 0.0,
+      "Dusty Blue": 1.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Slats",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Slats": 1.0,
+      "Patterned Wallpaper": 0.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 1.0,
+      "Polished Concrete": 0.0,
+      "Large Format Tile": 0.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Large Patterned Rug": 0.0
+     }
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Cognac Leather": 0.0,
+      "Emerald Velvet": 0.0,
+      "Oatmeal Linen": 0.0,
+      "Slate Grey": 0.0,
+      "Mustard Yellow": 1.0,
+      "Navy Blue": 0.0
+     }
+    },
+    "seating_config": {
+     "pred": "Classic 3-Piece Set",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Large U-Sectional": 0.0,
+      "Sofa & Accent Chairs": 0.0,
+      "Classic 3-Piece Set": 1.0,
+      "Low Floor Cushions": 0.0,
+      "Paired Loveseats": 0.0,
+      "Bench & Ottoman Cluster": 0.0
+     }
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Conversation Circle": 1.0,
+      "TV-Facing": 0.0,
+      "Wall-Lined": 0.0,
+      "Lounge + Dining": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Large Pendant": 1.0,
+      "Cool Bright Overhead": 0.0,
+      "Hidden Cove Glow": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Bamboo Roman Shades": 1.0,
+      "Wooden Shutters": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Statement Pieces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 0.0,
+      "Statement Pieces": 1.0,
+      "Gallery Wall": 0.0,
+      "Indoor Jungle": 0.0,
+      "Collector Shelves": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2797
+  },
+  "stated_jev": {
+   "version": 2,
+   "results": {
+    "flooring": {
+     "pred": "Herringbone Parquet",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "decor_theme": {
+     "pred": "Statement Pieces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2163
+  },
+  "narrative_qwen": {
+   "version": 2,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Wood Slats",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_config": {
+     "pred": "Classic 3-Piece Set",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Pieces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "580c7d315e03fb9c",
+   "answer": {
+    "furniture_style": "Mid-Century Modern",
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Slats",
+    "flooring": "Herringbone Parquet",
+    "upholstery": "Mustard Yellow",
+    "seating_config": "Classic 3-Piece Set",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Large Pendant",
+    "window_treatment": "Bamboo Roman Shades",
+    "decor_theme": "Statement Pieces"
+   },
+   "prompt_tokens": 1799,
+   "completion_tokens": 115
+  },
+  "stated_qwen": {
+   "version": 2,
+   "results": {
+    "flooring": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Pieces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "8dbb8dcfd7417518",
+   "answer": {
+    "flooring": "Herringbone Parquet",
+    "upholstery": "Mustard Yellow",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Large Pendant",
+    "window_treatment": "Bamboo Roman Shades",
+    "decor_theme": "Statement Pieces"
+   },
+   "prompt_tokens": 1504,
+   "completion_tokens": 68
+  },
+  "narrative_glm": {
+   "version": 2,
+   "results": {
+    "furniture_style": {
+     "pred": "Mid-Century Modern",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Dusty Blue",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Wood Slats",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_config": {
+     "pred": "Classic 3-Piece Set",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Pieces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "580c7d315e03fb9c",
+   "answer": {
+    "furniture_style": "Mid-Century Modern",
+    "wall_color": "Dusty Blue",
+    "feature_wall": "Wood Slats",
+    "flooring": "Herringbone Parquet",
+    "upholstery": "Mustard Yellow",
+    "seating_config": "Classic 3-Piece Set",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Large Pendant",
+    "window_treatment": "Bamboo Roman Shades",
+    "decor_theme": "Statement Pieces"
+   },
+   "prompt_tokens": 1727,
+   "completion_tokens": 114
+  },
+  "stated_glm": {
+   "version": 2,
+   "results": {
+    "flooring": {
+     "pred": "Herringbone Parquet",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "upholstery": {
+     "pred": "Mustard Yellow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "layout_type": {
+     "pred": "Conversation Circle",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Large Pendant",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Bamboo Roman Shades",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Statement Pieces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "8dbb8dcfd7417518",
+   "answer": {
+    "flooring": "Herringbone Parquet",
+    "upholstery": "Mustard Yellow",
+    "layout_type": "Conversation Circle",
+    "lighting_scheme": "Large Pendant",
+    "window_treatment": "Bamboo Roman Shades",
+    "decor_theme": "Statement Pieces"
+   },
+   "prompt_tokens": 1435,
+   "completion_tokens": 67
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 1,
+   "narrative_words": 112,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 6,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Hana’s warm, nostalgic sensibility aligns with g3’s walnut mid-century pieces, dusty blue walls, and one strong decorative light. She likes edited rooms where the materials do most of the talking, which fits the statement-art-and-vase simplicity of this profile. The room feels stylish and collected without becoming cluttered.",
+  "persona_index": 4,
+  "call": "v4_assign_living_room_c4"
+ }
+}

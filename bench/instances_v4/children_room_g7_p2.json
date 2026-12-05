@@ -1,0 +1,516 @@
+{
+ "instance_id": "children_room_g7_p2",
+ "room_type": "children_room",
+ "split": "dev",
+ "profile_id": "children_room_g7",
+ "query": "Could you keep the room very simple for me, with soft warm white walls, plain side walls, and a dark solid roller blind on the window? I’d like a plain single bed with a low headboard, white-painted furniture, and in the evening a bedside lamp and a floor lamp with a warm amber glow. Closed storage would be great too, so the room stays neat and low-key.",
+ "persona": {
+  "name": "Kenji Watanabe",
+  "age": 54,
+  "occupation": "Software consultant",
+  "lifestyle": "He works from home part of the week and spends the rest of his time coaching his teenage daughter’s robotics team. He is disciplined but not rigid, and he prefers rooms that keep distractions low and routines smooth.",
+  "personality_traits": [
+   "calm",
+   "methodical",
+   "supportive"
+  ],
+  "living_situation": "He lives in a quiet duplex and shares custody of his daughter on weekends.",
+  "desires": [
+   "I want the room to feel calm and pared back, with soft warm white walls, light wooden floorboards, and one large rug to soften the middle of the room. A plain single bed with a low headboard and furniture painted white would keep it simple and easy to live with. Closed storage and a small bean bag with floor cushions would give my daughter a quiet corner without making the room feel crowded."
+  ],
+  "dislikes": [
+   "I dislike clutter, busy patterns, and anything that adds visual noise to a room. I do not want decorative objects, framed pictures, maps, or soft toys scattered around where they collect dust. A room that feels too childish or theme-based would not work for us for long."
+  ]
+ },
+ "hidden_profile": {
+  "feature_wall": "Plain Paint",
+  "wall_color": "Warm White",
+  "flooring_type": "Hardwood with Rug",
+  "bed_type": "Single Bed",
+  "furniture_finish": "White Painted",
+  "storage_solution": "Closed Cupboards",
+  "activity_zone": "Reading Nook",
+  "lighting_scheme": "Warm Lamp Glow",
+  "window_treatment": "Blackout Roller Blind",
+  "decor_theme": "Bare Surfaces"
+ },
+ "revealed_attributes": [
+  "bed_type",
+  "furniture_finish",
+  "lighting_scheme",
+  "window_treatment"
+ ],
+ "taste_narrative": "I prefer a quiet, uncluttered room that keeps distractions low and routines smooth. The long side wall should be plain like the others, and the walls a soft ivory. I want light wooden floorboards with one large rug in the middle, a simple bed with a low headboard, and furniture finished in plain white. Storage should be a closed wardrobe with low cabinets and plain doors, and I like a calm corner with a bean bag and floor cushions. In the evening, a bedside lamp and a floor lamp should glow amber while a dark solid roller blind sits halfway down the window. I do not want pictures, a chalkboard, a map, or soft toys around.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_children_room_c2",
+   "v4_write_children_room_c5",
+   "v4_narratives_children_room_c4",
+   "v4_write_children_room_c8",
+   "v4_write_children_room_c9"
+  ],
+  "revisions": 2
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "wall_color",
+    "value": "Warm White",
+    "match": "warm white"
+   },
+   {
+    "attribute": "bed_type",
+    "value": "Single Bed",
+    "match": "single bed"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "wall_color",
+    "value": "Warm White",
+    "match": "warm white"
+   },
+   {
+    "attribute": "bed_type",
+    "value": "Single Bed",
+    "match": "single bed"
+   },
+   {
+    "attribute": "furniture_finish",
+    "value": "White Painted",
+    "match": "white-painted"
+   }
+  ],
+  "label_hits_narrative": [],
+  "narrative_words": 116,
+  "query_sentences": 3,
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 1.0,
+      "Polka Dots": 0.0,
+      "Geometric Shapes": 0.0,
+      "Landscape Mural": 0.0,
+      "Floral Wallpaper": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Blush Pink": 0.0,
+      "Sage Green": 0.0,
+      "Sunny Yellow": 0.0,
+      "Sky Blue": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Hardwood with Rug": 1.0,
+      "Wall-to-Wall Carpet": 0.0,
+      "Cork Floor": 0.0,
+      "Foam Play Mats": 0.0
+     }
+    },
+    "bed_type": {
+     "pred": "Single Bed",
+     "p_true": 0.99,
+     "correct": true,
+     "confidence": 0.99,
+     "probs": {
+      "Single Bed": 0.99,
+      "Bunk Bed": 0.0,
+      "House-Frame Bed": 0.0,
+      "Canopy Bed": 0.0,
+      "Low Floor Bed": 0.01
+     }
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Natural Light Wood": 0.0,
+      "White Painted": 1.0,
+      "Bright Primary Colours": 0.0,
+      "Rattan & Cane": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Closed Cupboards",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wall Shelves": 0.0,
+      "Closed Cupboards": 1.0,
+      "Cubby Grid": 0.0,
+      "Toy Chest": 0.0
+     }
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Art & Craft Corner": 0.0,
+      "Reading Nook": 1.0,
+      "Music Corner": 0.0,
+      "Study Desk Station": 0.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 1.0,
+      "Fairy Lights": 0.0,
+      "Playful Pendant": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Patterned Curtains": 0.0,
+      "Blackout Roller Blind": 1.0,
+      "Wooden Shutters": 0.0,
+      "Bamboo Roman Shade": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Surfaces": 1.0,
+      "Framed Prints": 0.0,
+      "Plush Toys": 0.0,
+      "Learning Props": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2359
+  },
+  "stated_jev": {
+   "version": 2,
+   "results": {
+    "bed_type": {
+     "pred": "Single Bed",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1489
+  },
+  "narrative_qwen": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Single Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Closed Cupboards",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "5b0761c0b33a6a1a",
+   "answer": {
+    "feature_wall": "Plain Paint",
+    "wall_color": "Warm White",
+    "flooring_type": "Hardwood with Rug",
+    "bed_type": "Single Bed",
+    "furniture_finish": "White Painted",
+    "storage_solution": "Closed Cupboards",
+    "activity_zone": "Reading Nook",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Blackout Roller Blind",
+    "decor_theme": "Bare Surfaces"
+   },
+   "prompt_tokens": 1506,
+   "completion_tokens": 108
+  },
+  "stated_qwen": {
+   "version": 2,
+   "results": {
+    "bed_type": {
+     "pred": "Single Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "82d8e077ba695d35",
+   "answer": {
+    "bed_type": "Single Bed",
+    "furniture_finish": "White Painted",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Blackout Roller Blind"
+   },
+   "prompt_tokens": 1031,
+   "completion_tokens": 47
+  },
+  "narrative_glm": {
+   "version": 2,
+   "results": {
+    "feature_wall": {
+     "pred": "Plain Paint",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Hardwood with Rug",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "bed_type": {
+     "pred": "Single Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Closed Cupboards",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "activity_zone": {
+     "pred": "Reading Nook",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "decor_theme": {
+     "pred": "Bare Surfaces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "5b0761c0b33a6a1a",
+   "answer": {
+    "feature_wall": "Plain Paint",
+    "wall_color": "Warm White",
+    "flooring_type": "Hardwood with Rug",
+    "bed_type": "Single Bed",
+    "furniture_finish": "White Painted",
+    "storage_solution": "Closed Cupboards",
+    "activity_zone": "Reading Nook",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Blackout Roller Blind",
+    "decor_theme": "Bare Surfaces"
+   },
+   "prompt_tokens": 1444,
+   "completion_tokens": 107
+  },
+  "stated_glm": {
+   "version": 2,
+   "results": {
+    "bed_type": {
+     "pred": "Single Bed",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_finish": {
+     "pred": "White Painted",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Warm Lamp Glow",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Blackout Roller Blind",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "82d8e077ba695d35",
+   "answer": {
+    "bed_type": "Single Bed",
+    "furniture_finish": "White Painted",
+    "lighting_scheme": "Warm Lamp Glow",
+    "window_treatment": "Blackout Roller Blind"
+   },
+   "prompt_tokens": 982,
+   "completion_tokens": 46
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 5,
+   "narrative_words": 116,
+   "query_sentences": 3,
+   "narrative_for_current_persona": true,
+   "stated_n": 4,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Kenji prefers a restrained, low-drama room that supports sleep and quiet hobbies without distraction. g7’s minimal surfaces, closed storage, muted window treatment, and composed mood fit his methodical style extremely well.",
+  "persona_index": 13,
+  "call": "v4_assign_children_room_c2"
+ }
+}

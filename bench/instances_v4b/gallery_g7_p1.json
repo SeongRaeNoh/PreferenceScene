@@ -1,0 +1,193 @@
+{
+ "instance_id": "gallery_g7_p1",
+ "room_type": "gallery",
+ "split": "dev",
+ "profile_id": "gallery_g7",
+ "query": "I’d like the gallery to feel calm, measured, and very well put together, with no unnecessary visual noise. A restrained layout with clear sightlines would work beautifully.",
+ "persona": {
+  "name": "Mara Feld",
+  "age": 42,
+  "occupation": "Corporate lawyer",
+  "lifestyle": "She works long hours but makes time for exhibitions and photography books. At home she likes clear surfaces, good proportion, and rooms that let her switch off mentally.",
+  "personality_traits": [
+   "analytical",
+   "tasteful",
+   "self-possessed"
+  ],
+  "living_situation": "She lives with her partner in a high-floor apartment overlooking the river.",
+  "desires": [
+   "She wants a room with a measured, architectural calm and very little visual friction.",
+   "She likes photographs presented with precision, a pale backdrop, and a sense of order that feels thoughtful rather than sterile.",
+   "She prefers a few plants and a restrained furniture arrangement that keeps the room breathable."
+  ],
+  "dislikes": [
+   "She dislikes clutter, especially when objects compete with the art.",
+   "She avoids rooms that feel overly sentimental or overly dark.",
+   "She is put off by heavy ornament and anything that looks overstuffed."
+  ]
+ },
+ "hidden_profile": {
+  "hanging_style": "Hung from Rail",
+  "art_type": "Black-and-White Photographs",
+  "wall_color": "Gallery White",
+  "feature_wall": "Wood Panelling",
+  "flooring_type": "Large Format Tile",
+  "display_fixtures": "Freestanding Partitions",
+  "seating_integration": "Simple Benches",
+  "furniture_arrangement": "Two Separate Groups",
+  "lighting_scheme": "Picture Lights in the Dark",
+  "decor_theme": "Floor Plants"
+ },
+ "revealed_attributes": [],
+ "taste_narrative": "I prefer a room that feels calm, contemporary, and carefully proportioned. The works should hang on thin wires from a rail along the top of the wall, and they should be black-and-white photographs in thin black frames with white borders. I want clean bright white walls, a back wall clad in wooden panels with visible grain, and large plain light tiles with thin grout lines underfoot. Free-standing partition walls can carry the art, with one or two plain backless benches nearby, but everything should be split into two distant groups with a wide empty aisle between them. The ceiling lights should be off, each photograph lit by its own small lamp, and several large potted plants should bring some softness without clutter.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-02",
+  "calls": [
+   "v4_assign_gallery_c4",
+   "v4_write_gallery_c4",
+   "v4_narratives_gallery_c2",
+   "v4_write_gallery_c5",
+   "v4_write_gallery_c6"
+  ],
+  "revisions": 2,
+  "query_call": "v4_q_gallery_c2"
+ },
+ "checks": {
+  "derived_from": "instances_v4",
+  "narrative_jev": {
+   "version": 2,
+   "results": {
+    "hanging_style": {
+     "pred": "Hung from Rail",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sparse Single Row": 0.0,
+      "Salon Hang": 0.0,
+      "Symmetrical Grid": 0.0,
+      "Hung from Rail": 1.0
+     }
+    },
+    "art_type": {
+     "pred": "Black-and-White Photographs",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Abstract Paintings": 0.0,
+      "Black-and-White Photographs": 1.0,
+      "Classical Paintings": 0.0,
+      "Textile Hangings": 0.0
+     }
+    },
+    "wall_color": {
+     "pred": "Gallery White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Gallery White": 1.0,
+      "Terracotta": 0.0,
+      "Deep Red": 0.0,
+      "Navy Blue": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Wood Panelling",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Exposed Brick": 0.0,
+      "Wood Panelling": 1.0,
+      "Raw Concrete": 0.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Large Format Tile",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Polished Concrete": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Large Format Tile": 1.0,
+      "Terrazzo": 0.0
+     }
+    },
+    "display_fixtures": {
+     "pred": "Freestanding Partitions",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "White Plinths": 0.0,
+      "Glass Vitrines": 0.0,
+      "Freestanding Partitions": 1.0
+     }
+    },
+    "seating_integration": {
+     "pred": "Simple Benches",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Seating": 0.0,
+      "Simple Benches": 1.0,
+      "Lounge Sofas": 0.0
+     }
+    },
+    "furniture_arrangement": {
+     "pred": "Two Separate Groups",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Along the Walls": 0.0,
+      "One Central Group": 0.0,
+      "Two Separate Groups": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Picture Lights in the Dark",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Warm Lamp Glow": 0.0,
+      "Picture Lights in the Dark": 1.0,
+      "Cool Bright Overhead": 0.0
+     }
+    },
+    "decor_theme": {
+     "pred": "Floor Plants",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "No Decor": 0.0,
+      "Floor Plants": 1.0,
+      "Floor Sculptures": 0.0,
+      "Clock, Trunk & Globe": 0.0,
+      "Video Screens": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2309
+  }
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Mara wants measured calm, precise presentation, and a pale backdrop that lets photographs read clearly without visual friction. This quiet modernist profile offers the restrained architecture, order, and breathability she prefers.",
+  "persona_index": 12,
+  "call": "v4_assign_gallery_c4"
+ }
+}

@@ -1,0 +1,538 @@
+{
+ "instance_id": "dining_room_g6_p1",
+ "room_type": "dining_room",
+ "split": "dev",
+ "profile_id": "dining_room_g6",
+ "query": "I’d like the room to feel crisp and architectural, with soft warm white walls and a raw concrete back wall. Please keep the polished concrete floor, use wall lamps for the evening light, and bring in glossy white furniture with open shelves rather than clutter.",
+ "persona": {
+  "name": "Elias Chen",
+  "age": 46,
+  "occupation": "Architectural photographer and lecturer",
+  "lifestyle": "He splits his time between shoots, teaching, and quietly editing images late into the night. He values restraint at home, preferring a room that lets light, form, and proportion do most of the work.",
+  "personality_traits": [
+   "precise",
+   "calm",
+   "aesthetic"
+  ],
+  "living_situation": "He lives alone in a compact apartment and keeps most of his belongings carefully edited.",
+  "desires": [
+   "He wants a crisp, modern room with soft warm white walls and a raw concrete back wall that feels architectural rather than busy.",
+   "He likes polished concrete underfoot, wall lamps that cast calm pools of light, and glossy white furniture with very simple lines.",
+   "He would appreciate open shelves holding plates and glasses neatly, while the dining table itself stays bare."
+  ],
+  "dislikes": [
+   "He dislikes decorative excess, crowded surfaces, and anything that distracts from the room’s structure.",
+   "He avoids heavy fabric, ornate furniture, and overly busy wall treatments.",
+   "He does not want a dining room that feels messy, overworked, or visually noisy."
+  ]
+ },
+ "hidden_profile": {
+  "wall_color": "Warm White",
+  "feature_wall": "Raw Concrete",
+  "flooring_type": "Polished Concrete",
+  "lighting_scheme": "Wall Sconces",
+  "furniture_style": "Contemporary",
+  "table_shape": "Square Table",
+  "seating_arrangement": "Chairs All Around",
+  "storage_solution": "Open Plate Shelves",
+  "window_treatment": "Wooden Shutters",
+  "table_setting": "Bare Table"
+ },
+ "revealed_attributes": [
+  "wall_color",
+  "lighting_scheme",
+  "furniture_style",
+  "storage_solution"
+ ],
+ "taste_narrative": "I’m happiest when a room lets structure and light do the talking. I want the walls painted a soft creamy white, but the back wall should be bare cast concrete with visible formwork marks. The floor should be smooth polished concrete, and at night I prefer lamps mounted on the walls, casting pools of light while the windows stay dark. The furniture should be glossy white with chrome legs and glass tabletops in flat, plain shapes. I want a square table for four in the middle, matching chairs on every side, wall shelves holding rows of plates, bowls and glasses, white louvred shutter panels at the windows, and nothing at all on the table.",
+ "generator": {
+  "model": "gpt-5.4-mini",
+  "api": "OpenAI chat completions, reasoning_effort=medium",
+  "date": "2026-11-03",
+  "calls": [
+   "v4_assign_dining_room_c1",
+   "v4_write_dining_room_c1",
+   "v4_narratives_dining_room_c1"
+  ],
+  "revisions": 0
+ },
+ "checks": {
+  "label_hits_persona": [
+   {
+    "attribute": "wall_color",
+    "value": "Warm White",
+    "match": "warm white"
+   },
+   {
+    "attribute": "feature_wall",
+    "value": "Raw Concrete",
+    "match": "raw concrete"
+   },
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "label_hits_query": [
+   {
+    "attribute": "wall_color",
+    "value": "Warm White",
+    "match": "warm white"
+   },
+   {
+    "attribute": "feature_wall",
+    "value": "Raw Concrete",
+    "match": "raw concrete"
+   },
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   }
+  ],
+  "label_hits_narrative": [
+   {
+    "attribute": "flooring_type",
+    "value": "Polished Concrete",
+    "match": "polished concrete"
+   },
+   {
+    "attribute": "table_shape",
+    "value": "Square Table",
+    "match": "square table"
+   }
+  ],
+  "narrative_words": 115,
+  "query_sentences": 2,
+  "narrative_jev": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Warm White": 1.0,
+      "Dusty Blue": 0.0,
+      "Terracotta": 0.0,
+      "Deep Green": 0.0,
+      "Charcoal": 0.0,
+      "Blush Pink": 0.0
+     }
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Plain Paint": 0.0,
+      "Patterned Wallpaper": 0.0,
+      "Wood Panelling": 0.0,
+      "Exposed Brick": 0.0,
+      "Raw Concrete": 1.0
+     }
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Wide Plank Hardwood": 0.0,
+      "Herringbone Parquet": 0.0,
+      "Marble Checkerboard": 0.0,
+      "Terracotta Tiles": 0.0,
+      "Polished Concrete": 1.0
+     }
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bright Daylight": 0.0,
+      "Statement Chandelier": 0.0,
+      "Pendant Row": 0.0,
+      "Wall Sconces": 1.0,
+      "Warm Lamp Glow": 0.0
+     }
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Scandinavian": 0.0,
+      "Industrial": 0.0,
+      "Mid-Century Modern": 0.0,
+      "Traditional": 0.0,
+      "Art Deco": 0.0,
+      "Contemporary": 1.0
+     }
+    },
+    "table_shape": {
+     "pred": "Square Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Long Rectangular Table": 0.0,
+      "Oval Table": 0.0,
+      "Round Table": 0.0,
+      "Square Table": 1.0
+     }
+    },
+    "seating_arrangement": {
+     "pred": "Chairs All Around",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Chairs All Around": 1.0,
+      "Bench and Chairs": 0.0,
+      "Corner Banquette": 0.0,
+      "Window Banquette": 0.0
+     }
+    },
+    "storage_solution": {
+     "pred": "Open Plate Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Low Sideboard": 0.0,
+      "Glass-Front Cabinet": 0.0,
+      "Open Plate Shelves": 1.0,
+      "Wine Rack Wall": 0.0
+     }
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Sheer Curtains": 0.0,
+      "Linen Side Panels": 0.0,
+      "Heavy Velvet Drapes": 0.0,
+      "Venetian Blinds": 0.0,
+      "Wooden Shutters": 1.0
+     }
+    },
+    "table_setting": {
+     "pred": "Bare Table",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0,
+     "probs": {
+      "Bare Table": 1.0,
+      "White Tablecloth": 0.0,
+      "Full Place Settings": 0.0,
+      "Flower Centrepiece": 0.0
+     }
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 2598
+  },
+  "stated_jev": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    },
+    "storage_solution": {
+     "pred": "Open Plate Shelves",
+     "p_true": 1.0,
+     "correct": true,
+     "confidence": 1.0
+    }
+   },
+   "model": "jev-1.13.0",
+   "input_tokens": 1579
+  },
+  "narrative_qwen": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_shape": {
+     "pred": "Square Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Chairs All Around",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Open Plate Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_setting": {
+     "pred": "Bare Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "2b83546543762e8d",
+   "answer": {
+    "wall_color": "Warm White",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Wall Sconces",
+    "furniture_style": "Contemporary",
+    "table_shape": "Square Table",
+    "seating_arrangement": "Chairs All Around",
+    "storage_solution": "Open Plate Shelves",
+    "window_treatment": "Wooden Shutters",
+    "table_setting": "Bare Table"
+   },
+   "prompt_tokens": 1694,
+   "completion_tokens": 110
+  },
+  "stated_qwen": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Open Plate Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "qwen3.8-27b-fp8",
+   "role": "user",
+   "input_sha": "62638af5a988b242",
+   "answer": {
+    "wall_color": "Warm White",
+    "lighting_scheme": "Wall Sconces",
+    "furniture_style": "Contemporary",
+    "storage_solution": "Open Plate Shelves"
+   },
+   "prompt_tokens": 1102,
+   "completion_tokens": 46
+  },
+  "narrative_glm": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "feature_wall": {
+     "pred": "Raw Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "flooring_type": {
+     "pred": "Polished Concrete",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_shape": {
+     "pred": "Square Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "seating_arrangement": {
+     "pred": "Chairs All Around",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Open Plate Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "window_treatment": {
+     "pred": "Wooden Shutters",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "table_setting": {
+     "pred": "Bare Table",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "2b83546543762e8d",
+   "answer": {
+    "wall_color": "Warm White",
+    "feature_wall": "Raw Concrete",
+    "flooring_type": "Polished Concrete",
+    "lighting_scheme": "Wall Sconces",
+    "furniture_style": "Contemporary",
+    "table_shape": "Square Table",
+    "seating_arrangement": "Chairs All Around",
+    "storage_solution": "Open Plate Shelves",
+    "window_treatment": "Wooden Shutters",
+    "table_setting": "Bare Table"
+   },
+   "prompt_tokens": 1627,
+   "completion_tokens": 109
+  },
+  "stated_glm": {
+   "version": 0,
+   "results": {
+    "wall_color": {
+     "pred": "Warm White",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "lighting_scheme": {
+     "pred": "Wall Sconces",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "furniture_style": {
+     "pred": "Contemporary",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    },
+    "storage_solution": {
+     "pred": "Open Plate Shelves",
+     "p_true": null,
+     "correct": true,
+     "confidence": null
+    }
+   },
+   "model": "glm-4.6v-flash",
+   "role": "judge",
+   "input_sha": "62638af5a988b242",
+   "answer": {
+    "wall_color": "Warm White",
+    "lighting_scheme": "Wall Sconces",
+    "furniture_style": "Contemporary",
+    "storage_solution": "Open Plate Shelves"
+   },
+   "prompt_tokens": 1045,
+   "completion_tokens": 45
+  },
+  "gates": {
+   "fields_ok": true,
+   "label_hits": 8,
+   "narrative_words": 115,
+   "query_sentences": 2,
+   "narrative_for_current_persona": true,
+   "stated_n": 4,
+   "narr_correct": 10,
+   "narr_missed": [],
+   "stated_missed": [],
+   "passed": true
+  },
+  "gate_exception": null
+ },
+ "profile_kind": "coherent",
+ "persona_match": {
+  "reasoning": "Elias prefers restraint, clean geometry, and an almost gallery-like sense of order, making this minimal contemporary room an excellent fit. The bare surfaces, wall sconces, and uncluttered layout echo his precise, architectural eye.",
+  "persona_index": 10,
+  "call": "v4_assign_dining_room_c1"
+ }
+}
