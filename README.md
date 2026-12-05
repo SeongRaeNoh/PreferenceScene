@@ -95,7 +95,7 @@ The method asks its multiple-choice questions (Sec. 4.2) to a decision model.
 The renderer reads the assets from `data/assets/` (`PREFSCENE_ROOT=data`); retrieval reads
 `data/open_retrieval/open_features_v1.npz`. `data/README.md` lists the layout.
 
-1. Materials, HDRIs, curtains and rugs (CC0; 3.8 GB, md5 `6f8f64cc337572e5f91f2f44e470547e`):
+1. Materials, HDRIs, curtains and rugs (CC0; 3.8 GB, md5 `e720e6fbc04edc949d76de3c13dd6aa5`):
    [preferencescene_assets_cc0.zip](https://drive.google.com/file/d/1I1xYjHp8GXkMmoiJNnsBzc9pQ6dTKFZG/view?usp=sharing). Unzip it into
    `data/`:
 
